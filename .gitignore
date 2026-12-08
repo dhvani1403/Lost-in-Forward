@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.env
+.DS_Store
+# Regenerated exactly by `python src/render_images.py` (about 300 MB)
+data/images/
+# Regenerated exactly by `python src/render_realistic.py --all` (about 200 MB)
+data/images_real/
+# Downloaded by setup.sh
+tessdata/
+# Regenerated exactly by `LITF_SET=script python src/render_images.py`
+data/images_script/
+.playwright-mcp/
+
+# Earlier and incomplete runs (plain-card experiment, Sonnet, pilots, old paper draft).
+# Kept on disk, not published; see the note in archive/README.md
+archive/
+.vercel/

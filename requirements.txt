@@ -1,0 +1,8 @@
+# Python 3.10+ (developed on 3.14)
+pillow==13.0.0        # drawing the images; needs libraqm/fribidi for Hindi (see setup.sh)
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+jiwer==4.0.0          # character error rate
+pytesseract==0.3.13   # Python wrapper for the Tesseract OCR program
+requests==2.34.2      # OpenRouter API calls
