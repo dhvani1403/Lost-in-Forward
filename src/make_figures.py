@@ -154,9 +154,41 @@ def confident_figure():
     save(fig, "confident")
 
 
+def lettersize_figure():
+    """Share of images read well against letter size, with the fitted curves (extra_analysis.py)."""
+    import json
+    cells = pd.read_csv(FINAL / "letter_size_cells.csv")
+    cells = cells[cells["n_forwards"] > 0]
+    fits = json.loads((FINAL / "letter_size_fits.json").read_text())
+    models = [m for m in MODELS if m != "Tesseract"]
+    xs = np.linspace(np.log2(3.5), np.log2(20), 200)
+    fig, axes = plt.subplots(1, len(models), figsize=(7.0, 1.9), sharey=True)
+    for ax, model in zip(axes, models):
+        for lang in LANG:
+            a, b = fits[f"{model}|{lang}"]
+            ax.plot(2 ** xs, 1 / (1 + np.exp(-(a + b * xs))), color=COLOUR[lang], lw=1.3)
+            c = cells[(cells["model"] == model) & (cells["lang"] == lang)]
+            ax.scatter(c["px"], c["read_well"], s=10, color=COLOUR[lang], zorder=3, label=NAME[lang])
+        ax.set_xscale("log")
+        ax.set_xticks([4, 8, 16], ["4", "8", "16"])
+        ax.minorticks_off()
+        ax.set_xlim(3.4, 21)
+        ax.set_ylim(-0.03, 1.03)
+        ax.grid(axis="y", color="#eeeeee", lw=0.5)
+        ax.set_title(model, loc="left", fontsize=7.5)
+        ax.set_xlabel("letter size (px)")
+    axes[0].set_ylabel("images read well")
+    axes[0].set_yticks([0, 0.5, 1], ["0", "50%", "100%"])
+    h, l = axes[0].get_legend_handles_labels()
+    fig.legend(h, l, loc="upper center", ncol=2, bbox_to_anchor=(0.5, 1.12))
+    save(fig, "lettersize")
+
+
 if __name__ == "__main__":
     templates_figure()
     forwards_figure()
     curves_figure()
     heat_figure()
     confident_figure()
+    if (FINAL / "letter_size_fits.json").exists():
+        lettersize_figure()
