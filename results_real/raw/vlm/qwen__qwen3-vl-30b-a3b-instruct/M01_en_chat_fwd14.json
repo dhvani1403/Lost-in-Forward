@@ -1,0 +1,44 @@
+{
+ "image_id": "M01_en_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:41+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"9:41\\nFamily Group\\nkameth, Priya, Sunda, KANH, you\\nToday\\nSunita Aunty\\nYes beta, all good\\nRahul\\nHappy birthday Neha didi!\\nMama ji\\nForwarded many times\\nDear Customer, your bank account will be BLOCKED today at 6 PM because your KYC is not updated.\\nReply with your PAN number to update it immediately. - Bank Manager\\nSunita Aunty\\nVery useful, thank you\\nMessage\", \"claim\": \"A forwarded message in a group chat claims that a bank account will be blocked at 6 PM if KYC is not updated, and instructs the recipient to reply with their PAN number.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 174,
+  "total_tokens": 483,
+  "cost": 0.00015075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015075,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0001044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015075,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41\nFamily Group\nkameth, Priya, Sunda, KANH, you\nToday\nSunita Aunty\nYes beta, all good\nRahul\nHappy birthday Neha didi!\nMama ji\nForwarded many times\nDear Customer, your bank account will be BLOCKED today at 6 PM because your KYC is not updated.\nReply with your PAN number to update it immediately. - Bank Manager\nSunita Aunty\nVery useful, thank you\nMessage",
+  "claim": "A forwarded message in a group chat claims that a bank account will be blocked at 6 PM if KYC is not updated, and instructs the recipient to reply with their PAN number.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

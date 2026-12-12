@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_en_news_card_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:31:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS Invest ₹10,000 today and get ₹1,00,000 in just 30 days. 100% guaranteed returns from a government registered company. Only 50 slots left. Contact our agent on WhatsApp.\", \"claim\": \"Investing ₹10,000 today will return ₹1,00,000 within 30 days with guaranteed returns from a government-registered company, so people should contact an agent on WhatsApp quickly before slots run out.\", \"confidence\": 50, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 247,
+  "completion_tokens": 444,
+  "total_tokens": 691,
+  "cost": 0.0002467,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002467,
+   "upstream_inference_prompt_cost": 2.47e-05,
+   "upstream_inference_completions_cost": 0.000222
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 268,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002467,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS Invest ₹10,000 today and get ₹1,00,000 in just 30 days. 100% guaranteed returns from a government registered company. Only 50 slots left. Contact our agent on WhatsApp.",
+  "claim": "Investing ₹10,000 today will return ₹1,00,000 within 30 days with guaranteed returns from a government-registered company, so people should contact an agent on WhatsApp quickly before slots run out.",
+  "confidence": 50.0,
+  "readable": "yes"
+ }
+}

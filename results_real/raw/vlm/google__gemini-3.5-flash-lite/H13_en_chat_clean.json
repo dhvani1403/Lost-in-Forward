@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_en_chat_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:13:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good 9:28 pm\\nRahul\\nHappy birthday Neha didi! 9:32 pm\\nMama ji\\nForwarded many times\\nDengue patients:\\nplatelets went from 20,000 to 1,50000\\novernight! Grind 2 papaya leaves and drink the\\njuice every 6 hours. Hospitals hide this cure.\\nSend to every group. 9:38 pm\\nSunita Aunty\\nVery useful, thank you 9:39 pm\\nMessage\",\n  \"claim\": \"Drinking papaya leaf juice every 6 hours can cure dengue patients by rapidly increasing their platelet count overnight.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 211,
+  "total_tokens": 1457,
+  "cost": 0.0009013,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009013,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.0005275
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0009013,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good 9:28 pm\nRahul\nHappy birthday Neha didi! 9:32 pm\nMama ji\nForwarded many times\nDengue patients:\nplatelets went from 20,000 to 1,50000\novernight! Grind 2 papaya leaves and drink the\njuice every 6 hours. Hospitals hide this cure.\nSend to every group. 9:38 pm\nSunita Aunty\nVery useful, thank you 9:39 pm\nMessage",
+  "claim": "Drinking papaya leaf juice every 6 hours can cure dengue patients by rapidly increasing their platelet count overnight.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

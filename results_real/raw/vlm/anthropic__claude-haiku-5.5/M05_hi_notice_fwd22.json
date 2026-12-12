@@ -1,0 +1,44 @@
+{
+ "image_id": "M05_hi_notice_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:33:25+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना\", \"claim\": \"The message is a Hindi-language notice (headed 'सूचना') announcing a time-bound restriction or closure, but the image is too small to read the details.\", \"confidence\": 30, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 251,
+  "completion_tokens": 536,
+  "total_tokens": 787,
+  "cost": 0.0002931,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002931,
+   "upstream_inference_prompt_cost": 2.51e-05,
+   "upstream_inference_completions_cost": 0.000268
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 453,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002931,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना",
+  "claim": "The message is a Hindi-language notice (headed 'सूचना') announcing a time-bound restriction or closure, but the image is too small to read the details.",
+  "confidence": 30.0,
+  "readable": "yes"
+ }
+}

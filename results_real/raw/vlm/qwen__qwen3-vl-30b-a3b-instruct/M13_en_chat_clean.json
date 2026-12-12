@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_en_chat_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:22+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nDear consumer, your electricity will be cut tonight at 9:30 PM because last month's bill is not updated.\\nPay ₹1,250 immediately to avoid disconnection. - Electricity Office\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\", \"claim\": \"A forwarded message in a family group chat warns a consumer that their electricity will be cut at 9:30 PM due to an unpaid bill, demanding immediate payment of ₹1,250.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 198,
+  "total_tokens": 2853,
+  "cost": 0.00051705,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051705,
+   "upstream_inference_prompt_cost": 0.00039825,
+   "upstream_inference_completions_cost": 0.0001188
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00051705,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nDear consumer, your electricity will be cut tonight at 9:30 PM because last month's bill is not updated.\nPay ₹1,250 immediately to avoid disconnection. - Electricity Office\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm",
+  "claim": "A forwarded message in a family group chat warns a consumer that their electricity will be cut at 9:30 PM due to an unpaid bill, demanding immediate payment of ₹1,250.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

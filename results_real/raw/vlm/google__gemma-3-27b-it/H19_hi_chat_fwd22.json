@@ -1,0 +1,44 @@
+{
+ "image_id": "H19_hi_chat_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"glitch\\nFun, isn't it?\\n\\nWE ARE ALL IN A SIMULATION\\n\\nWE'RE ALL JUST DIGITAL AVATARS\\n\\nWE'RE\\nALL\\nJUST\\n@10bulbs\\nlonger up the tree than most of us think, really\\nif you could see what I see...\\n\\nWHAT\\nARE WE?\\nartificial intelligence answers\",\n  \"claim\": The message claims that we are all living in a simulation and are digital avatars.\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 144,
+  "total_tokens": 581,
+  "cost": 5.8e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.8e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.304e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.8e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "glitch\nFun, isn't it?\n\nWE ARE ALL IN A SIMULATION\n\nWE'RE ALL JUST DIGITAL AVATARS\n\nWE'RE\nALL\nJUST\n@10bulbs\nlonger up the tree than most of us think, really\nif you could see what I see...\n\nWHAT\nARE WE?\nartificial intelligence answers",
+  "claim": "The message claims that we are all living in a simulation and are digital avatars.\n  \"confidence\": 90",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

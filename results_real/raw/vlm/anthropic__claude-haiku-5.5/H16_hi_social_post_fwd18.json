@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_hi_social_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:27:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुबह 10 बजे से पहले 10 मिलाकर पानी पी लीजिए, हिंदी में मोचाता कमी रोगोंगिटी नहीं होती। इस तरह की दो चीज़ें के 2 लगाम... और जानें\", \"claim\": \"Drinking a specific water mixture before 10 a.m. cures or controls diabetes, a claim that is unverified and presented as a health tip.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 723,
+  "total_tokens": 1002,
+  "cost": 0.0003894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003894,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.0003615
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 555,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003894,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुबह 10 बजे से पहले 10 मिलाकर पानी पी लीजिए, हिंदी में मोचाता कमी रोगोंगिटी नहीं होती। इस तरह की दो चीज़ें के 2 लगाम... और जानें",
+  "claim": "Drinking a specific water mixture before 10 a.m. cures or controls diabetes, a claim that is unverified and presented as a health tip.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M10_hi_social_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:47+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मनी गुरु @moneyguru_official 2 घंटे पहले यार बेटे काम: जितने YouTube वीडियो लाइक करते महीने के ₹50,000 कमाए रह लड़के के ₹150, रोज UPN में भुगतान गुरिल्लियों और चाय में जुड़ सकते हैं। वेबसाइट निचे हैं\", \"claim\": \"You can earn ₹50,000 per month by liking YouTube videos, with daily payments of ₹150 through UPN, and you can join by visiting the website below.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 229,
+  "total_tokens": 482,
+  "cost": 0.00017535,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017535,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001374
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017535,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु @moneyguru_official 2 घंटे पहले यार बेटे काम: जितने YouTube वीडियो लाइक करते महीने के ₹50,000 कमाए रह लड़के के ₹150, रोज UPN में भुगतान गुरिल्लियों और चाय में जुड़ सकते हैं। वेबसाइट निचे हैं",
+  "claim": "You can earn ₹50,000 per month by liking YouTube videos, with daily payments of ₹150 through UPN, and you can join by visiting the website below.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

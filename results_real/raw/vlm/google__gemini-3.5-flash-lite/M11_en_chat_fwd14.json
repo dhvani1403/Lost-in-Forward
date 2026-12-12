@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_en_chat_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:25+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"9:41 49% Family Group Ramesh, Priya, Sunita, Rahul, you Today Sunita Aunty Yes beta, all good Rahul Happy birthday Neha didi! Mama Ji Forwarded many times Income Tax Department: Your refund of ₹15,490 has been approved but is pending. Send your bank account number and ATM PIN to this number within 24 hours to receive it. Sunita Aunty Very useful, thank you Message\",\n  \"claim\": \"The Income Tax Department is asking for bank account details and an ATM PIN to release a pending refund.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 153,
+  "total_tokens": 1399,
+  "cost": 0.0007563,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007563,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.0003825
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007563,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41 49% Family Group Ramesh, Priya, Sunita, Rahul, you Today Sunita Aunty Yes beta, all good Rahul Happy birthday Neha didi! Mama Ji Forwarded many times Income Tax Department: Your refund of ₹15,490 has been approved but is pending. Send your bank account number and ATM PIN to this number within 24 hours to receive it. Sunita Aunty Very useful, thank you Message",
+  "claim": "The Income Tax Department is asking for bank account details and an ATM PIN to release a pending refund.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

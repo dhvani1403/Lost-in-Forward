@@ -1,0 +1,44 @@
+{
+ "image_id": "H17_en_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"9:41\\nFamily Group\\nkameth, Priya, Sunda, Rabi, you\\nToday\\nSunita Aunty\\nYes beta, all good\\nRahul\\nHappy birthday Neha didi!\\nMama ji\\nForwarded many times\\n\\nLose 7 kg of belly fat in 7 days!\\nMix black coffee with lemon juice and drink it before sleeping. No gym, no diet. Even film stars use this secret drink.\\nSunita Aunty\\nVery useful, thank you\\nMessage\", \"claim\": \"The image shows a chat group conversation where a message is shared claiming that drinking black coffee with lemon juice before sleeping can help lose 7 kg of belly fat in 7 days without exercise or diet, and that even film stars use this secret drink.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 189,
+  "total_tokens": 498,
+  "cost": 0.00015975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015975,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0001134
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015975,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41\nFamily Group\nkameth, Priya, Sunda, Rabi, you\nToday\nSunita Aunty\nYes beta, all good\nRahul\nHappy birthday Neha didi!\nMama ji\nForwarded many times\n\nLose 7 kg of belly fat in 7 days!\nMix black coffee with lemon juice and drink it before sleeping. No gym, no diet. Even film stars use this secret drink.\nSunita Aunty\nVery useful, thank you\nMessage",
+  "claim": "The image shows a chat group conversation where a message is shared claiming that drinking black coffee with lemon juice before sleeping can help lose 7 kg of belly fat in 7 days without exercise or diet, and that even film stars use this secret drink.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

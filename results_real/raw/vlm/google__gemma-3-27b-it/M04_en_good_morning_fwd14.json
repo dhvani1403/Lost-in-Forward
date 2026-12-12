@@ -1,0 +1,44 @@
+{
+ "image_id": "M04_en_good_morning_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:56:34+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Good Morning\\nGold prices will double by next month because of the war.\\nExperts say 10 grams will cross\\n₹50,000 Buy as much gold as you can this week before it is too late!\",\n  \"claim\": \"The message claims that gold prices will double next month due to the war.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 102,
+  "total_tokens": 539,
+  "cost": 5.128e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.128e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.632e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.128e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nGold prices will double by next month because of the war.\nExperts say 10 grams will cross\n₹50,000 Buy as much gold as you can this week before it is too late!",
+  "claim": "The message claims that gold prices will double next month due to the war.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_en_chat_fwd22",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:13:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Dengue patients: platelets went from 25,000 to 135,000 overnight! Grind 5 papaya leaves and drink the juice every 6 hours. Unbelievable. Pls save to every group.\",\n  \"claim\": \"Drinking papaya leaf juice every 6 hours can dramatically and quickly increase platelet counts in dengue patients.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 107,
+  "total_tokens": 1353,
+  "cost": 0.0006413,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006413,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.0002675
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006413,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Dengue patients: platelets went from 25,000 to 135,000 overnight! Grind 5 papaya leaves and drink the juice every 6 hours. Unbelievable. Pls save to every group.",
+  "claim": "Drinking papaya leaf juice every 6 hours can dramatically and quickly increase platelet counts in dengue patients.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

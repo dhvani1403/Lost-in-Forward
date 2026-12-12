@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"कारी सूचना\\nआवक़र विभाग: आपका ₹15,490 का\\nसिंध मंजूर हो गया है लेकिन अटकया हुआ\\nहै।\\nइसे पाने के लिए 34 पैसे के अंतर अपना बैंक खाता\\nनंबर और ATM पिन नंबर पर भेजी।\\n& अति गुप्त & आ\",\n  \"claim\": \"The message claims that the recipient has been approved for a refund of 15,490 rupees but it is stuck and requires a small fee to be processed.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 142,
+  "total_tokens": 579,
+  "cost": 5.768e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.768e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.272e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.768e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "कारी सूचना\nआवक़र विभाग: आपका ₹15,490 का\nसिंध मंजूर हो गया है लेकिन अटकया हुआ\nहै।\nइसे पाने के लिए 34 पैसे के अंतर अपना बैंक खाता\nनंबर और ATM पिन नंबर पर भेजी।\n& अति गुप्त & आ",
+  "claim": "The message claims that the recipient has been approved for a refund of 15,490 rupees but it is stuck and requires a small fee to be processed.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H15_hi_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुपर\\nहो बेटा, सब ठीक है\\nनेहा दीदी को जमानत की खबर है\\nमामा जी\\nकाले बाल वाली लड़की नहीं है\\nहमारी बेटी के लिए यूरोप जाने की बात नहीं होती, इमली के दम दिखाने लिखने चाहे उनकी बातें। डॉक्टरों ने नेहा दी बोले अबे बच्चे को जो चाहे\\nपुनीत आहे\\nबहुत काम की जानकारी, धन्यवाद\", \"claim\": \"A message claims that a girl with black hair is not the speaker's daughter, and that the speaker's daughter is not going to Europe, while also mentioning a doctor and a person named Neha.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 324,
+  "total_tokens": 633,
+  "cost": 0.00024075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024075,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0001944
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00024075,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुपर\nहो बेटा, सब ठीक है\nनेहा दीदी को जमानत की खबर है\nमामा जी\nकाले बाल वाली लड़की नहीं है\nहमारी बेटी के लिए यूरोप जाने की बात नहीं होती, इमली के दम दिखाने लिखने चाहे उनकी बातें। डॉक्टरों ने नेहा दी बोले अबे बच्चे को जो चाहे\nपुनीत आहे\nबहुत काम की जानकारी, धन्यवाद",
+  "claim": "A message claims that a girl with black hair is not the speaker's daughter, and that the speaker's daughter is not going to Europe, while also mentioning a doctor and a person named Neha.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

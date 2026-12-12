@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_hi_photo_post_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:17+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"अलर्ट ⚠️\\nप्रिय उपभोक्ता, पिछले महीने का बिल अपडेट\\nन होने के कारण आज रात 9:30 बजे आपकी\\nबिजली काट दी जाएगी।\\nकनेक्शन कटने से बचाने के लिए तुरंत ₹1,250 जमा\\nकरें। - बिजली विभाग\\n⚠️ कभी चूक में न करें⚠️\",\n  \"claim\": \"Your electricity will be cut off tonight at 9:30 PM if you haven't updated your bill from last month, and you can prevent this by paying ₹1,250 immediately.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 151,
+  "total_tokens": 588,
+  "cost": 5.912e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.912e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.416e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.912e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "अलर्ट ⚠️\nप्रिय उपभोक्ता, पिछले महीने का बिल अपडेट\nन होने के कारण आज रात 9:30 बजे आपकी\nबिजली काट दी जाएगी।\nकनेक्शन कटने से बचाने के लिए तुरंत ₹1,250 जमा\nकरें। - बिजली विभाग\n⚠️ कभी चूक में न करें⚠️",
+  "claim": "Your electricity will be cut off tonight at 9:30 PM if you haven't updated your bill from last month, and you can prevent this by paying ₹1,250 immediately.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

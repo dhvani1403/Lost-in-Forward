@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"बेकिंग न्यूज़\\nपूरी लेटेस्ट योजना 2026:\\n18 से 25 साल के हर नौजवान को सरकार की तरफ से पुनः टेम्पलिंग मिलेगा। बेकार बंद होने से पहले रजिस्टर करें। फिर 2 दिन बाकी\", \"claim\": \"The government will provide re-templating to every young person aged 18 to 25 under the latest scheme 2026, and people should register before it ends in 2 days.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 215,
+  "total_tokens": 452,
+  "cost": 0.00016455,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016455,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.000129
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016455,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "बेकिंग न्यूज़\nपूरी लेटेस्ट योजना 2026:\n18 से 25 साल के हर नौजवान को सरकार की तरफ से पुनः टेम्पलिंग मिलेगा। बेकार बंद होने से पहले रजिस्टर करें। फिर 2 दिन बाकी",
+  "claim": "The government will provide re-templating to every young person aged 18 to 25 under the latest scheme 2026, and people should register before it ends in 2 days.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

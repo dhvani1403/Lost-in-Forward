@@ -1,0 +1,44 @@
+{
+ "image_id": "H18_hi_social_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:28:10+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेल्थ टिप्स देसी @healthtips_desi · 2 घंटे इस रात सोने से पहले एक चम्मच शहद\", \"claim\": \"The post promotes a home remedy of taking honey before bed as a health tip.\", \"confidence\": 30, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 744,
+  "total_tokens": 1023,
+  "cost": 0.0003999,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003999,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.000372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 638,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003999,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्थ टिप्स देसी @healthtips_desi · 2 घंटे इस रात सोने से पहले एक चम्मच शहद",
+  "claim": "The post promotes a home remedy of taking honey before bed as a health tip.",
+  "confidence": 30.0,
+  "readable": "yes"
+ }
+}

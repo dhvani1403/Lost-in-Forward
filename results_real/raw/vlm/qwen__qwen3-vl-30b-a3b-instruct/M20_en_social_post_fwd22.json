@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_en_social_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:55+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Wangy Gark @WangyGark Forward this message to 10 groups and 10 friends and this message will be modified to your device. A chat in telegram and get the money in 2 days. Do not make this chain.\", \"claim\": \"The message claims that forwarding it to 10 groups and 10 friends will modify it to the recipient's device and result in receiving money in 2 days via Telegram.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 112,
+  "total_tokens": 357,
+  "cost": 0.00010395,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010395,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 6.72e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010395,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Wangy Gark @WangyGark Forward this message to 10 groups and 10 friends and this message will be modified to your device. A chat in telegram and get the money in 2 days. Do not make this chain.",
+  "claim": "The message claims that forwarding it to 10 groups and 10 friends will modify it to the recipient's device and result in receiving money in 2 days via Telegram.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

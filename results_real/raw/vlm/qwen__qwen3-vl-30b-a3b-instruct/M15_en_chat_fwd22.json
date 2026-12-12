@@ -1,0 +1,44 @@
+{
+ "image_id": "M15_en_chat_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:55+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nThe name of good\\nHappy birthday, dear dad!\\nThe world will only go up after the change.\\nTake a personal loan at 10% interest per annum.\\nYou can get a loan of up to 10 lakhs and the interest rate is 10% per annum.\\nYou can get a loan of up to 10 lakhs and the interest rate is 10% per annum.\\nThank you.\", \"claim\": \"The message is a birthday greeting to a father with an offer for a personal loan at 10% interest.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 140,
+  "total_tokens": 385,
+  "cost": 0.00012075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012075,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 8.4e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00012075,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nThe name of good\nHappy birthday, dear dad!\nThe world will only go up after the change.\nTake a personal loan at 10% interest per annum.\nYou can get a loan of up to 10 lakhs and the interest rate is 10% per annum.\nYou can get a loan of up to 10 lakhs and the interest rate is 10% per annum.\nThank you.",
+  "claim": "The message is a birthday greeting to a father with an offer for a personal loan at 10% interest.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

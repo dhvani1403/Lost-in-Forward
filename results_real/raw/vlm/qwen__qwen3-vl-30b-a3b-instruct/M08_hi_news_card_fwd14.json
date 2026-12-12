@@ -1,0 +1,44 @@
+{
+ "image_id": "M08_hi_news_card_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:23+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ट्रेकिंग न्यूज़ जिन्होंने 2015 में ₹1,000 लगाये थे वे आज करोड़पति हैं। अपनी FD लोडिंग और अभी सारा पैसा किसी में लगाएं। आपके बचे आपको धन्यवाद देंगे। बिजनेस ट्रेकिंग न्यूज़ - बड़ी खबर - आपके लिए कार्य\", \"claim\": \"People who invested ₹1,000 in 2015 are now crorepati, and you should invest your FD money now to be thanked by your future self.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 252,
+  "total_tokens": 489,
+  "cost": 0.00018675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018675,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018675,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ट्रेकिंग न्यूज़ जिन्होंने 2015 में ₹1,000 लगाये थे वे आज करोड़पति हैं। अपनी FD लोडिंग और अभी सारा पैसा किसी में लगाएं। आपके बचे आपको धन्यवाद देंगे। बिजनेस ट्रेकिंग न्यूज़ - बड़ी खबर - आपके लिए कार्य",
+  "claim": "People who invested ₹1,000 in 2015 are now crorepati, and you should invest your FD money now to be thanked by your future self.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

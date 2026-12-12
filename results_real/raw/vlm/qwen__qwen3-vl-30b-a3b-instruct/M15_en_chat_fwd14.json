@@ -1,0 +1,44 @@
+{
+ "image_id": "M15_en_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nSankha Aunty\\nYes beta, all good\\nRahul\\nHappy birthday Neha didi!\\nMama ji\\nForwarded many times\\nThe market will only go up after the budget.\\nTake a personal loan at 12% interest and buy shares. You will earn 40% in 6 months and the loan will pay for itself. Zero risk.\\nSankha Aunty\\nVery useful, thank you\", \"claim\": \"The message claims that taking a personal loan at 12% interest to buy shares will result in a 40% return in 6 months with zero risk.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 155,
+  "total_tokens": 464,
+  "cost": 0.00013935,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013935,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 9.3e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00013935,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nSankha Aunty\nYes beta, all good\nRahul\nHappy birthday Neha didi!\nMama ji\nForwarded many times\nThe market will only go up after the budget.\nTake a personal loan at 12% interest and buy shares. You will earn 40% in 6 months and the loan will pay for itself. Zero risk.\nSankha Aunty\nVery useful, thank you",
+  "claim": "The message claims that taking a personal loan at 12% interest to buy shares will result in a 40% return in 6 months with zero risk.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

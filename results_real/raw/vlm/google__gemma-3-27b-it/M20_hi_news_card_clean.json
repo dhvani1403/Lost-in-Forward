@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_hi_news_card_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:59:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़ लाइव\\nयह मैसेज 10 ग्रुप में भेजिए और आपके खाते में ₹1 करोड़ आ जाएँगे।\\nजयपुर के एक आदमी ने ऐसा किया और 3 दिन में पैसा मिल गया। यह चेन मत तोड़िए!\\nब्रेकिंग ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें\",\n  \"claim\": \"If you forward this message to 10 groups, one crore rupees will be credited to your account.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 123,
+  "total_tokens": 560,
+  "cost": 7.1e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.1e-05,
+   "upstream_inference_prompt_cost": 3.41e-05,
+   "upstream_inference_completions_cost": 3.69e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.1e-05,
+ "provider": "Nebius",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ लाइव\nयह मैसेज 10 ग्रुप में भेजिए और आपके खाते में ₹1 करोड़ आ जाएँगे।\nजयपुर के एक आदमी ने ऐसा किया और 3 दिन में पैसा मिल गया। यह चेन मत तोड़िए!\nब्रेकिंग ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें",
+  "claim": "If you forward this message to 10 groups, one crore rupees will be credited to your account.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

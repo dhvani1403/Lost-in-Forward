@@ -1,0 +1,44 @@
+{
+ "image_id": "M14_hi_news_card_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:35+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"आज तक\\nबह नया ऐप हर UP पेमेंट को तुरंत दोगुना\\nकर देता है।\\n₹2,000 मेंटिग और 5 मिनट में ₹4,000 वापस\\nपाए। हजारों लोग पहले ही कमा रहे हैं। देर होने से\\nपहले डाउनलोड करें\",\n  \"claim\": \"A new app supposedly doubles every UP payment instantly.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 113,
+  "total_tokens": 550,
+  "cost": 7.956e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.956e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 2.712e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.956e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "आज तक\nबह नया ऐप हर UP पेमेंट को तुरंत दोगुना\nकर देता है।\n₹2,000 मेंटिग और 5 मिनट में ₹4,000 वापस\nपाए। हजारों लोग पहले ही कमा रहे हैं। देर होने से\nपहले डाउनलोड करें",
+  "claim": "A new app supposedly doubles every UP payment instantly.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

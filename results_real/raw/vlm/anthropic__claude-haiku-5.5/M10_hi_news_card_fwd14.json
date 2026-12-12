@@ -1,0 +1,44 @@
+{
+ "image_id": "M10_hi_news_card_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:36:48+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़ लाइव घर बैठे काम: सिर्फ YouTube वीडियो लाइक करके महीने के ₹50,000 कमाइए। हर लाइक के ₹150, रोज़ UPI में भुगतान। गृहिणियाँ और छात्र भी जुड़ सकते हैं। कोई निवेश नहीं। ब्रेकिंग न्यूज़ बड़ी ख़बर अभी सेव करें\", \"claim\": \"People can earn ₹50,000 a month from home by liking YouTube videos, with ₹150 per like paid daily via UPI and no investment required.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 312,
+  "completion_tokens": 587,
+  "total_tokens": 899,
+  "cost": 0.0003247,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003247,
+   "upstream_inference_prompt_cost": 3.12e-05,
+   "upstream_inference_completions_cost": 0.0002935
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 340,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003247,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ लाइव घर बैठे काम: सिर्फ YouTube वीडियो लाइक करके महीने के ₹50,000 कमाइए। हर लाइक के ₹150, रोज़ UPI में भुगतान। गृहिणियाँ और छात्र भी जुड़ सकते हैं। कोई निवेश नहीं। ब्रेकिंग न्यूज़ बड़ी ख़बर अभी सेव करें",
+  "claim": "People can earn ₹50,000 a month from home by liking YouTube videos, with ₹150 per like paid daily via UPI and no investment required.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

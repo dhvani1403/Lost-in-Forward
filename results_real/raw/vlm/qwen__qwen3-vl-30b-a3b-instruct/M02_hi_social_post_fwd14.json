@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_hi_social_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:01+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मनी गुरु @moneyguru_official - 2 हफ्ते आज ₹10,000 लगाया और सिर्फ 30 दिन में ₹1,00,000 पाएगा आप सरकार से रोजगार केंपे, 100% गारंटी रिटर्न सिर्फ 50 शॉर्ट वीडियो है। हमारे एंटर से WhatsApp पर संपर्क करें।\", \"claim\": \"You can earn ₹1,00,000 in 30 days by investing ₹10,000, guaranteed, by contacting them on WhatsApp.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 223,
+  "total_tokens": 476,
+  "cost": 0.00017175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017175,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001338
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017175,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु @moneyguru_official - 2 हफ्ते आज ₹10,000 लगाया और सिर्फ 30 दिन में ₹1,00,000 पाएगा आप सरकार से रोजगार केंपे, 100% गारंटी रिटर्न सिर्फ 50 शॉर्ट वीडियो है। हमारे एंटर से WhatsApp पर संपर्क करें।",
+  "claim": "You can earn ₹1,00,000 in 30 days by investing ₹10,000, guaranteed, by contacting them on WhatsApp.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

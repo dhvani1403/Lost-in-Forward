@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_hi_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:06:02+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"15 दिन में बालों का झड़ना 100% बंद हो जाएगा। काली मिर्च तेल में करी पत्ता और प्याज का रस उबालकर दर रात लगाएं। नए बालों के भी नए बाल आ रहे हैं। आलूकाकड़ और शेवर कीजिए।\", \"claim\": \"This message claims that hair fall will stop 100% in 15 days by applying a mixture of black pepper oil, curry leaves, and onion juice every night, and that new hair is growing.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 224,
+  "total_tokens": 469,
+  "cost": 0.00017115,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017115,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017115,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "15 दिन में बालों का झड़ना 100% बंद हो जाएगा। काली मिर्च तेल में करी पत्ता और प्याज का रस उबालकर दर रात लगाएं। नए बालों के भी नए बाल आ रहे हैं। आलूकाकड़ और शेवर कीजिए।",
+  "claim": "This message claims that hair fall will stop 100% in 15 days by applying a mixture of black pepper oil, curry leaves, and onion juice every night, and that new hair is growing.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

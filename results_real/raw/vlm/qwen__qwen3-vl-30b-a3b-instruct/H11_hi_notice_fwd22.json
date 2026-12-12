@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_hi_notice_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:05:51+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुचना\\n15 दिन में बाहरी कार ड्राइवर 100% केंद्र हो जाएगा\\nपरिवहन बैन में भी भार और अन्य बात जो लागू हो रहा है उसके अलावा नहीं जाएगा के लिए भार लगाने नहीं है। आप अपने आप लेना चाहिए।\", \"claim\": \"A notice states that external car drivers will be 100% centralized within 15 days, and transportation bans will not apply to other matters, so no additional charges should be imposed.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 235,
+  "total_tokens": 480,
+  "cost": 0.00017775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017775,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.000141
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017775,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुचना\n15 दिन में बाहरी कार ड्राइवर 100% केंद्र हो जाएगा\nपरिवहन बैन में भी भार और अन्य बात जो लागू हो रहा है उसके अलावा नहीं जाएगा के लिए भार लगाने नहीं है। आप अपने आप लेना चाहिए।",
+  "claim": "A notice states that external car drivers will be 100% centralized within 15 days, and transportation bans will not apply to other matters, so no additional charges should be imposed.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

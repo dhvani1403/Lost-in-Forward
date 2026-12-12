@@ -1,0 +1,44 @@
+{
+ "image_id": "H10_en_social_post_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:23:04+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Health Tips Daily @healthtips_daily · 2h Scientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart. Throw out your microwave today. Forward to save lives. 12K 4.3K 892\", \"claim\": \"Scientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart, so people should throw out their microwaves.\", \"confidence\": 96, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2142,
+  "completion_tokens": 173,
+  "total_tokens": 2315,
+  "cost": 0.0003007,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003007,
+   "upstream_inference_prompt_cost": 0.0002142,
+   "upstream_inference_completions_cost": 8.65e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003007,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Health Tips Daily @healthtips_daily · 2h Scientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart. Throw out your microwave today. Forward to save lives. 12K 4.3K 892",
+  "claim": "Scientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart, so people should throw out their microwaves.",
+  "confidence": 96.0,
+  "readable": "yes"
+ }
+}

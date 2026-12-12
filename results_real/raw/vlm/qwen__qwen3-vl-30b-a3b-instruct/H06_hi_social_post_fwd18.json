@@ -1,0 +1,44 @@
+{
+ "image_id": "H06_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:02:28+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देश दिवस डेटोरी ने नमक जल की चिकित्सा के बारे में बताया है जिसके लिए आपको एक गिलास पानी में 4 चम्मच नमक डालकर गुनगुना पानी पीना होता है, 7 दिन में आपकी चुभन अलगाव और बालों में अच्छाई होती है\", \"claim\": \"The message claims that drinking warm water with four teaspoons of salt for seven days can improve hair health and reduce scalp irritation.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 227,
+  "total_tokens": 472,
+  "cost": 0.00017295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017295,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001362
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017295,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देश दिवस डेटोरी ने नमक जल की चिकित्सा के बारे में बताया है जिसके लिए आपको एक गिलास पानी में 4 चम्मच नमक डालकर गुनगुना पानी पीना होता है, 7 दिन में आपकी चुभन अलगाव और बालों में अच्छाई होती है",
+  "claim": "The message claims that drinking warm water with four teaspoons of salt for seven days can improve hair health and reduce scalp irritation.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

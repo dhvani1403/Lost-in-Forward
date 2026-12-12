@@ -1,0 +1,44 @@
+{
+ "image_id": "M15_en_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:40:25+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group Neelam, Priya, Sunita, Rahul, Jolu Today Sunita Aunty Yes beta, all good. Rahul Happy birthday Neha didi! Meena Ji Forwarded from Hindu News The market will only go up after the budget. Take a personal loan at 12% interest and buy shares. You will earn 40% in 6 months and the loan will pay for itself. Zero risk. Sunita Aunty Very useful, thank you\", \"claim\": \"The market will only go up after the budget, so taking a personal loan at 12% interest to buy shares will earn 40% in six months with zero risk.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 847,
+  "total_tokens": 1156,
+  "cost": 0.0004544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004544,
+   "upstream_inference_prompt_cost": 3.09e-05,
+   "upstream_inference_completions_cost": 0.0004235
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 617,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004544,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group Neelam, Priya, Sunita, Rahul, Jolu Today Sunita Aunty Yes beta, all good. Rahul Happy birthday Neha didi! Meena Ji Forwarded from Hindu News The market will only go up after the budget. Take a personal loan at 12% interest and buy shares. You will earn 40% in 6 months and the loan will pay for itself. Zero risk. Sunita Aunty Very useful, thank you",
+  "claim": "The market will only go up after the budget, so taking a personal loan at 12% interest to buy shares will earn 40% in six months with zero risk.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

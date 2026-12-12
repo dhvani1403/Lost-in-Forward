@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:16+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"⚠️ अति कुशल ⚠️\\n\\nप्रिय उपभोक्ता, पिछले महीने का बिल अपडेट\\nन होने के कारण आज रात 9:30 बजे आपकी\\nबिजली कट दी जाएगी।\\n\\nतुरंत भुगतान करने के लिए दूसरे ₹250 जमा\\nकरें। - बिजली विभाग\\n⚠️ अति कुशल ⚠️\",\n  \"claim\": \"The message claims that electricity will be cut off tonight at 9:30 PM due to a bill update and requires an immediate payment of ₹250.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 144,
+  "total_tokens": 581,
+  "cost": 8.7e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.7e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 3.456e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.7e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "⚠️ अति कुशल ⚠️\n\nप्रिय उपभोक्ता, पिछले महीने का बिल अपडेट\nन होने के कारण आज रात 9:30 बजे आपकी\nबिजली कट दी जाएगी।\n\nतुरंत भुगतान करने के लिए दूसरे ₹250 जमा\nकरें। - बिजली विभाग\n⚠️ अति कुशल ⚠️",
+  "claim": "The message claims that electricity will be cut off tonight at 9:30 PM due to a bill update and requires an immediate payment of ₹250.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

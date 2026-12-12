@@ -1,0 +1,44 @@
+{
+ "image_id": "H09_en_chat_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:53:41+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Good morning\\nTuesdays at 8pm(pst)\\nAnyone interested in joining?\\n\\nMoments of pleasure before sleep\\n\\nSometimes I think about your smile, the way you looked at me. \\nAnd I can't stop getting a little excited, even when I know it's wrong to feel this way. It's like a magnet that keeps pulling me back. \\n\\nI'm missing you.\\n\\nText me tonight.\\n\\nSee Austin tonight dgs.\",\n  \"claim\": \"The message expresses longing for someone and suggests meeting up with them tonight.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 162,
+  "total_tokens": 599,
+  "cost": 0.00010274,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010274,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 7.29e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010274,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good morning\nTuesdays at 8pm(pst)\nAnyone interested in joining?\n\nMoments of pleasure before sleep\n\nSometimes I think about your smile, the way you looked at me. \nAnd I can't stop getting a little excited, even when I know it's wrong to feel this way. It's like a magnet that keeps pulling me back. \n\nI'm missing you.\n\nText me tonight.\n\nSee Austin tonight dgs.",
+  "claim": "The message expresses longing for someone and suggests meeting up with them tonight.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

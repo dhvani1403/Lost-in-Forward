@@ -1,0 +1,44 @@
+{
+ "image_id": "H10_hi_social_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:05:27+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेल्प रिट्वीट डेली 2 मिनट जर्नी के डेजाफिकेशन में जाया कि माइक्रोवेव में गरम किया जाना अपने 97% डिटॉक्सिफाइंग सो देता है और डिटॉक्सिफाइंग लिस्ट में नुकसानदायक बन जाता है। अगर ही माइक्रोवेव हटा दीजिए। रिट्वीट करने के लिए अपने फ्रेंड्स\", \"claim\": \"Microwaving food for 2 minutes can detoxify it by 97% and make it harmful if not removed from the microwave.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 270,
+  "total_tokens": 523,
+  "cost": 0.00019995,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019995,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.000162
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00019995,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्प रिट्वीट डेली 2 मिनट जर्नी के डेजाफिकेशन में जाया कि माइक्रोवेव में गरम किया जाना अपने 97% डिटॉक्सिफाइंग सो देता है और डिटॉक्सिफाइंग लिस्ट में नुकसानदायक बन जाता है। अगर ही माइक्रोवेव हटा दीजिए। रिट्वीट करने के लिए अपने फ्रेंड्स",
+  "claim": "Microwaving food for 2 minutes can detoxify it by 97% and make it harmful if not removed from the microwave.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

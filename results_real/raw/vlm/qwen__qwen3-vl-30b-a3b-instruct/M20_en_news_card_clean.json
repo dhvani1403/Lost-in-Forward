@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_en_news_card_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS\\nForward this message to 10 groups and ₹1 crore will be credited to your account.\\nA man in Jaipur did this and got the money in 3 days. Do not break the chain!\\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW\", \"claim\": \"A message claims that forwarding it to 10 groups will result in ₹1 crore being credited to your account, citing a man in Jaipur who allegedly received the money in 3 days.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1329,
+  "completion_tokens": 121,
+  "total_tokens": 1450,
+  "cost": 0.00027195,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027195,
+   "upstream_inference_prompt_cost": 0.00019935,
+   "upstream_inference_completions_cost": 7.26e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00027195,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS\nForward this message to 10 groups and ₹1 crore will be credited to your account.\nA man in Jaipur did this and got the money in 3 days. Do not break the chain!\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW",
+  "claim": "A message claims that forwarding it to 10 groups will result in ₹1 crore being credited to your account, citing a man in Jaipur who allegedly received the money in 3 days.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

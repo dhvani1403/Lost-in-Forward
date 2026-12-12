@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_en_news_card_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:41:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS LIVE Loan approved without a CIBIL check! Get ₹50,000 in your account in 10 minutes. Just pay a ₹499 processing fee by UPI to unlock your loan. Offer valid today only. BREAKING BREAKING NEWS • BIG NEWS • SHARE NOW\", \"claim\": \"A ₹50,000 loan approved without a CIBIL check will be deposited within 10 minutes if you first pay a ₹499 processing fee by UPI.\", \"confidence\": 93, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1752,
+  "completion_tokens": 194,
+  "total_tokens": 1946,
+  "cost": 0.0002722,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002722,
+   "upstream_inference_prompt_cost": 0.0001752,
+   "upstream_inference_completions_cost": 9.7e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002722,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS LIVE Loan approved without a CIBIL check! Get ₹50,000 in your account in 10 minutes. Just pay a ₹499 processing fee by UPI to unlock your loan. Offer valid today only. BREAKING BREAKING NEWS • BIG NEWS • SHARE NOW",
+  "claim": "A ₹50,000 loan approved without a CIBIL check will be deposited within 10 minutes if you first pay a ₹499 processing fee by UPI.",
+  "confidence": 93.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_hi_notice_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:22+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना अगले सोमवार से RBI ₹2,000 से ऊपर के हर UPI पेमेंट पर 18% टैक्स लगाएगा। ऐसा बयान के लिए नकल निकालिए और UPI बंद कीजिए। ड्रॉइंग न्यूज़, जल्दी आगे भेजें\", \"claim\": \"A message claims that starting next Monday, RBI will impose an 18% tax on all UPI payments above ₹2,000, urging people to stop UPI and share the message.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 206,
+  "total_tokens": 451,
+  "cost": 0.00016035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016035,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001236
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016035,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना अगले सोमवार से RBI ₹2,000 से ऊपर के हर UPI पेमेंट पर 18% टैक्स लगाएगा। ऐसा बयान के लिए नकल निकालिए और UPI बंद कीजिए। ड्रॉइंग न्यूज़, जल्दी आगे भेजें",
+  "claim": "A message claims that starting next Monday, RBI will impose an 18% tax on all UPI payments above ₹2,000, urging people to stop UPI and share the message.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

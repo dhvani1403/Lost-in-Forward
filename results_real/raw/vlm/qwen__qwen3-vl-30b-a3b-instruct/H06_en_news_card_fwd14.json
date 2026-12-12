@@ -1,0 +1,44 @@
+{
+ "image_id": "H06_en_news_card_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:02:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS\\nKidney stone up to 8 mm?\\nNo operation needed. Drink warm lemon water with rock salt 4 times a day and the stone will dissolve in 7 days. My uncle has tried it.\\nLIVE\\nBREAKING BREAKING NEWS - BIG NEWS - SHARE NOW\", \"claim\": \"A kidney stone up to 8 mm can be dissolved by drinking warm lemon water with rock salt four times a day, according to an unverified claim from the sender's uncle.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 121,
+  "total_tokens": 358,
+  "cost": 0.00010815,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010815,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 7.26e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010815,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS\nKidney stone up to 8 mm?\nNo operation needed. Drink warm lemon water with rock salt 4 times a day and the stone will dissolve in 7 days. My uncle has tried it.\nLIVE\nBREAKING BREAKING NEWS - BIG NEWS - SHARE NOW",
+  "claim": "A kidney stone up to 8 mm can be dissolved by drinking warm lemon water with rock salt four times a day, according to an unverified claim from the sender's uncle.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

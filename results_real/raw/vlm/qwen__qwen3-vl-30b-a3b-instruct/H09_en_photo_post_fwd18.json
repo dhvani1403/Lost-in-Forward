@@ -1,0 +1,44 @@
+{
+ "image_id": "H09_en_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:04:44+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"IMPORTANT MESSAGE\\nMothers please note: sleeping with wet hair lets the cold enter the brain and causes pneumonia within 24 hours. A 12-year-old girl in Pune died this way. Tell your daughters. ▲ Share in all groups ▲\", \"claim\": \"A 12-year-old girl in Pune died from pneumonia caused by sleeping with wet hair, and mothers are urged to warn their daughters.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 104,
+  "total_tokens": 349,
+  "cost": 9.915e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.915e-05,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 6.24e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.915e-05,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE\nMothers please note: sleeping with wet hair lets the cold enter the brain and causes pneumonia within 24 hours. A 12-year-old girl in Pune died this way. Tell your daughters. ▲ Share in all groups ▲",
+  "claim": "A 12-year-old girl in Pune died from pneumonia caused by sleeping with wet hair, and mothers are urged to warn their daughters.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

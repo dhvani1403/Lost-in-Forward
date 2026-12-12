@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_hi_photo_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:06:02+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जरूरी सूचना 15 दिन में बालों का झड़ना 100% बंद हो जाएगा। नारियल तेल में करी पत्ता और प्याज का रस उबालकर हर रात लगाए। नज़र लोगों के भी नए बाल आ रहे हैं। आजमाइए और शेयर कीजिए। कभी भी में भेजें\", \"claim\": \"Applying a mixture of coconut oil, curry leaves, and onion juice every night for 15 days will stop hair fall by 100% and promote new hair growth.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 241,
+  "total_tokens": 494,
+  "cost": 0.00018255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018255,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001446
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018255,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना 15 दिन में बालों का झड़ना 100% बंद हो जाएगा। नारियल तेल में करी पत्ता और प्याज का रस उबालकर हर रात लगाए। नज़र लोगों के भी नए बाल आ रहे हैं। आजमाइए और शेयर कीजिए। कभी भी में भेजें",
+  "claim": "Applying a mixture of coconut oil, curry leaves, and onion juice every night for 15 days will stop hair fall by 100% and promote new hair growth.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

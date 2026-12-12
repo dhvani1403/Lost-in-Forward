@@ -1,0 +1,44 @@
+{
+ "image_id": "M10_hi_good_morning_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:37:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात घर बैठे काम: YouTube वीडियो लाइक करके महीने के ₹30,000 कमाएं। कोई निवेश नहीं।\", \"claim\": \"You can earn ₹30,000 a month from home by liking YouTube videos, with no investment required.\", \"confidence\": 50, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 734,
+  "total_tokens": 1013,
+  "cost": 0.0003949,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003949,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.000367
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 612,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003949,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात घर बैठे काम: YouTube वीडियो लाइक करके महीने के ₹30,000 कमाएं। कोई निवेश नहीं।",
+  "claim": "You can earn ₹30,000 a month from home by liking YouTube videos, with no investment required.",
+  "confidence": 50.0,
+  "readable": "yes"
+ }
+}

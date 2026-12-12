@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_en_good_morning_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Good Morning\\nDrink 10 glasses of water before\\n10 AM and acidity will never\\ncome back in your life.\\nThis Japanese water therapy has cured\\n5 lakh people. Must read and forward.\",\n  \"claim\": \"Drinking ten glasses of water before 10 AM will cure acidity, according to a Japanese water therapy that has cured five lakh people.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 113,
+  "total_tokens": 550,
+  "cost": 8.069e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.069e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.085e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.069e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nDrink 10 glasses of water before\n10 AM and acidity will never\ncome back in your life.\nThis Japanese water therapy has cured\n5 lakh people. Must read and forward.",
+  "claim": "Drinking ten glasses of water before 10 AM will cure acidity, according to a Japanese water therapy that has cured five lakh people.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

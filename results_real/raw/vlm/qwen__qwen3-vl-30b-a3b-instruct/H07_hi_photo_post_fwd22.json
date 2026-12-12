@@ -1,0 +1,44 @@
+{
+ "image_id": "H07_hi_photo_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:03:04+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"पानी खाने के बाद कभी दांत नहीं ब्रश करें अगर आपके दांत दर्द कर रहे हैं, तो दांत ब्रश करने से आपके दांत और दर्द कर सकते हैं। इसलिए आपको दांत नहीं ब्रश करना चाहिए। अगर आपके दांत दर्द कर रहे हैं, तो आपको दांत नहीं ब्रश करना चाहिए। A. अंकुश जी.\", \"claim\": \"You should not brush your teeth after drinking water if your teeth are hurting.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 262,
+  "total_tokens": 507,
+  "cost": 0.00019395,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019395,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001572
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00019395,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "पानी खाने के बाद कभी दांत नहीं ब्रश करें अगर आपके दांत दर्द कर रहे हैं, तो दांत ब्रश करने से आपके दांत और दर्द कर सकते हैं। इसलिए आपको दांत नहीं ब्रश करना चाहिए। अगर आपके दांत दर्द कर रहे हैं, तो आपको दांत नहीं ब्रश करना चाहिए। A. अंकुश जी.",
+  "claim": "You should not brush your teeth after drinking water if your teeth are hurting.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M08_en_good_morning_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Good Morning\\nCrypto can never fall in the long run.\\nPeople who put ₹1,000 in it in 2015 are crorepati's today. Break your FD and put all your money in crypto now. Your children will thank you.\",\n  \"claim\": \"Investing in cryptocurrency will make you rich, as people who invested a small amount in 2015 are now millionaires.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 121,
+  "total_tokens": 558,
+  "cost": 8.148e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.148e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 2.904e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.148e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nCrypto can never fall in the long run.\nPeople who put ₹1,000 in it in 2015 are crorepati's today. Break your FD and put all your money in crypto now. Your children will thank you.",
+  "claim": "Investing in cryptocurrency will make you rich, as people who invested a small amount in 2015 are now millionaires.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

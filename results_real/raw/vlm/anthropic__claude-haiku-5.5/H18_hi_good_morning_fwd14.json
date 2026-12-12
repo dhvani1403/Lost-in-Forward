@@ -1,0 +1,44 @@
+{
+ "image_id": "H18_hi_good_morning_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:28:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात हर रात दोनों आँखों में शुद्ध शहद की बूंद डालिए। नज़र इतनी तेज़ हो जाएगी कि महीने में चश्मा उतर जाएगा। आयुर्वेद का पुराना रहस्य!\", \"claim\": \"Putting a drop of pure honey in both eyes every night will sharpen vision enough to remove the need for glasses within a few months, an old Ayurvedic secret.\", \"confidence\": 65, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 339,
+  "completion_tokens": 779,
+  "total_tokens": 1118,
+  "cost": 0.0004234,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004234,
+   "upstream_inference_prompt_cost": 3.39e-05,
+   "upstream_inference_completions_cost": 0.0003895
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 597,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004234,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात हर रात दोनों आँखों में शुद्ध शहद की बूंद डालिए। नज़र इतनी तेज़ हो जाएगी कि महीने में चश्मा उतर जाएगा। आयुर्वेद का पुराना रहस्य!",
+  "claim": "Putting a drop of pure honey in both eyes every night will sharpen vision enough to remove the need for glasses within a few months, an old Ayurvedic secret.",
+  "confidence": 65.0,
+  "readable": "yes"
+ }
+}

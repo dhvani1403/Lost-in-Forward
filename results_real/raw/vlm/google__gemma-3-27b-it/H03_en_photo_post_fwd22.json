@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_en_photo_post_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:52:47+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"A wormcast enriched\\nTake vitamin D3 now a day for\\nweakness\\nThis food kills energy which is good news, through bad fungi. This was in China several thousands of people daily were found to ➡️ overgifts even.\\nA clean up of worms.\",\n  \"claim\": \"This food kills energy and was found to cause overgifts in China.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 109,
+  "total_tokens": 546,
+  "cost": 5.24e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.24e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.744e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.24e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "A wormcast enriched\nTake vitamin D3 now a day for\nweakness\nThis food kills energy which is good news, through bad fungi. This was in China several thousands of people daily were found to ➡️ overgifts even.\nA clean up of worms.",
+  "claim": "This food kills energy and was found to cause overgifts in China.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

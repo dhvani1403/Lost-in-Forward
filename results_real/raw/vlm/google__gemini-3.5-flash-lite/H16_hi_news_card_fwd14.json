@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_hi_news_card_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज लाइव सुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, जिंदगी में दोबारा कभी एसडिटी नहीं होगी। इस जापानी वॉटर थेरेपी से 5 लाख लोग ठीक हो चुके हैं। ज़रूर पढ़ें और आगे भेजें।\",\n  \"claim\": \"Drinking 10 glasses of water before 10 AM cures acidity permanently.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 107,
+  "total_tokens": 1364,
+  "cost": 0.0006446,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006446,
+   "upstream_inference_prompt_cost": 0.0003771,
+   "upstream_inference_completions_cost": 0.0002675
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006446,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज लाइव सुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, जिंदगी में दोबारा कभी एसडिटी नहीं होगी। इस जापानी वॉटर थेरेपी से 5 लाख लोग ठीक हो चुके हैं। ज़रूर पढ़ें और आगे भेजें।",
+  "claim": "Drinking 10 glasses of water before 10 AM cures acidity permanently.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

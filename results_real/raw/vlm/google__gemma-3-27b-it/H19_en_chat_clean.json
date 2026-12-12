@@ -1,0 +1,44 @@
+{
+ "image_id": "H19_en_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:36+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nBP patients:\\nwalk barefoot on wet grass for 20 minutes every morning. The earth’s energy brings blood pressure to normal and you can stop BP tablets in 1 month.\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\\nMessage\",\n  \"claim\": \"Walking barefoot on wet grass for 20 minutes every morning can normalize blood pressure and allow people to stop taking blood pressure medication within a month.\",\n  \"confidence\": 99,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 203,
+  "total_tokens": 640,
+  "cost": 0.00012119,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012119,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 9.135e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00012119,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nBP patients:\nwalk barefoot on wet grass for 20 minutes every morning. The earth’s energy brings blood pressure to normal and you can stop BP tablets in 1 month.\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm\nMessage",
+  "claim": "Walking barefoot on wet grass for 20 minutes every morning can normalize blood pressure and allow people to stop taking blood pressure medication within a month.",
+  "confidence": 99.0,
+  "readable": "yes"
+ }
+}

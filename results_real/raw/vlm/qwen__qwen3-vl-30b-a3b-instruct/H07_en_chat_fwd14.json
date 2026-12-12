@@ -1,0 +1,44 @@
+{
+ "image_id": "H07_en_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:03:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Sunita Aunty\\nYes beta, all good\\nKahul\\nHappy birthday Neha didi!\\nMama ji\\nForwarded many times\\nNever drink cold water after eating!\\nIt freezes the oil in your food, which sticks to your intestines and turns into cancer. Drink warm water instead. Very important message, please share.\\nSunita Aunty\\nVery useful, thank you\", \"claim\": \"The message claims that drinking cold water after eating freezes oil in food, causing it to stick to the intestines and turn into cancer, and advises drinking warm water instead.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 144,
+  "total_tokens": 453,
+  "cost": 0.00013275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013275,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 8.64e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00013275,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Sunita Aunty\nYes beta, all good\nKahul\nHappy birthday Neha didi!\nMama ji\nForwarded many times\nNever drink cold water after eating!\nIt freezes the oil in your food, which sticks to your intestines and turns into cancer. Drink warm water instead. Very important message, please share.\nSunita Aunty\nVery useful, thank you",
+  "claim": "The message claims that drinking cold water after eating freezes oil in food, causing it to stick to the intestines and turn into cancer, and advises drinking warm water instead.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

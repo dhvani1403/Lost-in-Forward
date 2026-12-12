@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_photo_post_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ज़रूरी सूचना आयकर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटका हुआ है। इसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें। 🙏 सभी ग्रुप में भेजें 🙏 @daily_updates\", \"claim\": \"The Income Tax Department has approved a ₹15,490 refund, but it is stuck and can be received by sending bank account number and ATM PIN within 24 hours.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 239,
+  "total_tokens": 1840,
+  "cost": 0.00038355,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038355,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.0001434
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00038355,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ज़रूरी सूचना आयकर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटका हुआ है। इसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें। 🙏 सभी ग्रुप में भेजें 🙏 @daily_updates",
+  "claim": "The Income Tax Department has approved a ₹15,490 refund, but it is stuck and can be received by sending bank account number and ATM PIN within 24 hours.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

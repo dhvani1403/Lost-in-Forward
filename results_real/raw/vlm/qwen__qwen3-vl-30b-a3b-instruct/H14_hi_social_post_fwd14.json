@@ -1,0 +1,44 @@
+{
+ "image_id": "H14_hi_social_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:30+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेल्प टिप्स डेली • 2 घंटे रात को खाने के मौके में क्रम ड्रा यात्रा रख रही है। यह पैर के रास्ते खुजली और कीटाणु शीघ्र लेता है और सुबह तक खुजली उठ जाता है। पुराना नुस्खा, सच में काम करता है!\", \"claim\": \"A traditional remedy using socks and coins at night helps with foot itching and infections.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 210,
+  "total_tokens": 463,
+  "cost": 0.00016395,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016395,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.000126
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016395,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्प टिप्स डेली • 2 घंटे रात को खाने के मौके में क्रम ड्रा यात्रा रख रही है। यह पैर के रास्ते खुजली और कीटाणु शीघ्र लेता है और सुबह तक खुजली उठ जाता है। पुराना नुस्खा, सच में काम करता है!",
+  "claim": "A traditional remedy using socks and coins at night helps with foot itching and infections.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

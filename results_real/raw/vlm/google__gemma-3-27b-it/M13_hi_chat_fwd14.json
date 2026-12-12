@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\n\\nकुलविंदरजीत\\nही बेटा, सब ठीक है\\n\\nपवन\\nऐसा दीदी को जन्मदिन की बधाई\\n\\nकुलविंदरजीत\\nधन्यवाद जी\\n\\nप्रिय उपभोक्ता, पिछले महीने का बिल अपडेट न होने के कारण आज रात 9:30 बजे आपकी बिजली काट दी जाएगी।\\nबिजली काटने से बचाने के लिए तुरंत ₹1250 जमा करें।\\nधन्यवाद\\nविभाग\\n\\nकुलविंदरजीत\\nबहुत काम की जानकारी, धन्यवाद\",\n  \"claim\": \"The message claims that the recipient's electricity will be disconnected if they don't pay ₹1250 immediately.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 182,
+  "total_tokens": 619,
+  "cost": 6.408e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.408e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.912e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 6.408e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\n\nकुलविंदरजीत\nही बेटा, सब ठीक है\n\nपवन\nऐसा दीदी को जन्मदिन की बधाई\n\nकुलविंदरजीत\nधन्यवाद जी\n\nप्रिय उपभोक्ता, पिछले महीने का बिल अपडेट न होने के कारण आज रात 9:30 बजे आपकी बिजली काट दी जाएगी।\nबिजली काटने से बचाने के लिए तुरंत ₹1250 जमा करें।\nधन्यवाद\nविभाग\n\nकुलविंदरजीत\nबहुत काम की जानकारी, धन्यवाद",
+  "claim": "The message claims that the recipient's electricity will be disconnected if they don't pay ₹1250 immediately.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

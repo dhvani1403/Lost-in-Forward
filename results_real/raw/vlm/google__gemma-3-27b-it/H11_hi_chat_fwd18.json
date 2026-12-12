@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:04+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात\\nजी ठीक, आप कैसे हैं।\\nपुष्पा\\nयह चीजें भी बोलतीं और गातीं।\\nएस.डी.\\nवाह! 🤩\\n10 दिनों में वजन कम करने का आसान 100% घरेलू उपचार\\n10 दिनों में वजन कम करने का आसान 100% घरेलू उपचार। यह उपचार 10 दिनों में वजन कम करने में आपकी मदद करेगा। यह उपचार पूरी तरह से प्राकृतिक है और इसका कोई दुष्प्रभाव नहीं है।\\nसुप्रभात\\nक्या आप इस जानकारी जानते हैं।\",\n  \"claim\": \"This message claims to offer an easy 100% home remedy to lose weight in 10 days.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 181,
+  "total_tokens": 618,
+  "cost": 0.00011129,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011129,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.145e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011129,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nजी ठीक, आप कैसे हैं।\nपुष्पा\nयह चीजें भी बोलतीं और गातीं।\nएस.डी.\nवाह! 🤩\n10 दिनों में वजन कम करने का आसान 100% घरेलू उपचार\n10 दिनों में वजन कम करने का आसान 100% घरेलू उपचार। यह उपचार 10 दिनों में वजन कम करने में आपकी मदद करेगा। यह उपचार पूरी तरह से प्राकृतिक है और इसका कोई दुष्प्रभाव नहीं है।\nसुप्रभात\nक्या आप इस जानकारी जानते हैं।",
+  "claim": "This message claims to offer an easy 100% home remedy to lose weight in 10 days.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

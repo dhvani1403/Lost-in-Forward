@@ -1,0 +1,44 @@
+{
+ "image_id": "H14_hi_social_post_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"हेल्थ टिप्स डेली\\n@healthtips_daily • 2 घंटे\\nरात को बच्चे के मोज़ों में कटा हुआ प्याज रख दीजिए।\\nयह पैर के रास्ते बुखार और कीटाणु खींच लेता है और सुबह तक बुखार उतर जाता है। पुराना नुस्खा, सब में काम करता है।\",\n  \"claim\": \"Placing cut onions in a child's socks overnight will draw out fever and germs.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 122,
+  "total_tokens": 559,
+  "cost": 5.448e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.448e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.952e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.448e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्थ टिप्स डेली\n@healthtips_daily • 2 घंटे\nरात को बच्चे के मोज़ों में कटा हुआ प्याज रख दीजिए।\nयह पैर के रास्ते बुखार और कीटाणु खींच लेता है और सुबह तक बुखार उतर जाता है। पुराना नुस्खा, सब में काम करता है।",
+  "claim": "Placing cut onions in a child's socks overnight will draw out fever and germs.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

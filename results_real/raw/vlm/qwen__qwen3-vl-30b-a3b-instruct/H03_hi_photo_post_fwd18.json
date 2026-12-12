@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_hi_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:16+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अमरी बुलेटिन\\nदिन में 8 बार छिड़कना भारत सरकार\\nनारियल के तेल, नारियल और फेंकड़ी के सारे लाभ घर पर आते हैं। चीन के डॉक्टरों ने इसकी तरह ताज़ा लहसुन को डिक\\nअ. अमरी बुलेटिन A\", \"claim\": \"The message claims that applying coconut oil, coconut, and garlic 8 times a day brings all the benefits of these ingredients to your home, as stated by Chinese doctors.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 223,
+  "total_tokens": 468,
+  "cost": 0.00017055,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017055,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001338
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017055,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "अमरी बुलेटिन\nदिन में 8 बार छिड़कना भारत सरकार\nनारियल के तेल, नारियल और फेंकड़ी के सारे लाभ घर पर आते हैं। चीन के डॉक्टरों ने इसकी तरह ताज़ा लहसुन को डिक\nअ. अमरी बुलेटिन A",
+  "claim": "The message claims that applying coconut oil, coconut, and garlic 8 times a day brings all the benefits of these ingredients to your home, as stated by Chinese doctors.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

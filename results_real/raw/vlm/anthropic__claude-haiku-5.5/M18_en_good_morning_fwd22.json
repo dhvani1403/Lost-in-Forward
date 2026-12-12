@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_en_good_morning_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:42:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning\\nLoan approved without a CIBIL check!\\nGet loan in your account in minutes. Just pay processing fee by UPI to unlock your loan.\", \"claim\": \"A loan is approved without a CIBIL credit check and can be unlocked by paying an upfront processing fee via UPI, which is a common loan scam pattern.\", \"confidence\": 45, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 251,
+  "completion_tokens": 515,
+  "total_tokens": 766,
+  "cost": 0.0002826,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002826,
+   "upstream_inference_prompt_cost": 2.51e-05,
+   "upstream_inference_completions_cost": 0.0002575
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 378,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002826,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nLoan approved without a CIBIL check!\nGet loan in your account in minutes. Just pay processing fee by UPI to unlock your loan.",
+  "claim": "A loan is approved without a CIBIL credit check and can be unlocked by paying an upfront processing fee via UPI, which is a common loan scam pattern.",
+  "confidence": 45.0,
+  "readable": "yes"
+ }
+}

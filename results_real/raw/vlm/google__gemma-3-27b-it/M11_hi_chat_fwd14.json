@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:42+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nखोज, सिमरन, कुलविंदर, गगन, मान\\nकुलविंदर\\nही बेटा, सब ठीक है\\nगगन\\nमेरा दीदी को जन्मदिन की बधाई\\nमान\\nही जी और परिवारिक मिलकर गए\\nआयककर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटकना हुमा है।\\nइस पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजी।\",\n  \"claim\": \"The message claims that a tax refund has been approved but is held up and requires the recipient to send their bank account number and ATM PIN.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 180,
+  "total_tokens": 617,
+  "cost": 0.00011084,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011084,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.1e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011084,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nखोज, सिमरन, कुलविंदर, गगन, मान\nकुलविंदर\nही बेटा, सब ठीक है\nगगन\nमेरा दीदी को जन्मदिन की बधाई\nमान\nही जी और परिवारिक मिलकर गए\nआयककर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटकना हुमा है।\nइस पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजी।",
+  "claim": "The message claims that a tax refund has been approved but is held up and requires the recipient to send their bank account number and ATM PIN.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

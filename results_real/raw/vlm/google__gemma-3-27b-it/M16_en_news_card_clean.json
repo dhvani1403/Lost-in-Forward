@@ -1,0 +1,44 @@
+{
+ "image_id": "M16_en_news_card_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:55+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"BREAKING NEWS\\nImportant for policyholders:\\nif you pay your insurance premium by\\nUPI, your claim will be rejected.\\nInsurance companies accept only cash or\\ncheque. Share with all family members.\\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW\",\n  \"claim\": \"Paying your insurance premium with UPI will result in your claim being rejected, and insurance companies only accept cash or cheque.\",\n  \"confidence\": 99,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 120,
+  "total_tokens": 557,
+  "cost": 8.384e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.384e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.4e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.384e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS\nImportant for policyholders:\nif you pay your insurance premium by\nUPI, your claim will be rejected.\nInsurance companies accept only cash or\ncheque. Share with all family members.\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW",
+  "claim": "Paying your insurance premium with UPI will result in your claim being rejected, and insurance companies only accept cash or cheque.",
+  "confidence": 99.0,
+  "readable": "yes"
+ }
+}

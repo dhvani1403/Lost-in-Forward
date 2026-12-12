@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_hi_chat_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"9:41 40% परिवार ग्रुप ❤️ श्वेता, दिव्या, सुनीता, राहुल, आप आज सुशील आंटी हाँ बेटा, सब ठीक है 6:26 pm राहुल नेहा दीदी को जन्मदिन की बधाई 6:32 pm मामा जी यह संदेश अग्रेषित किया गया 6:33 pm अगले सोमवार से RBI ₹2,000 से ऊपर के हर UPI पेमेंट पर 18% टैक्स लगाएगा। पैसा बचाने के लिए नकद निकालिए और UPI बंद कीजिए। ब्रेकिंग न्यूज़, जल्दी आगे भेजें! 6:34 pm सुशील आंटी बहुत काम की जानकारी, धन्यवाद 6:35 pm मैसेज\",\n  \"claim\": \"RBI will impose an 18% tax on all UPI payments over ₹2,000 starting next Monday.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 198,
+  "total_tokens": 1444,
+  "cost": 0.0008688,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008688,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.000495
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0008688,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41 40% परिवार ग्रुप ❤️ श्वेता, दिव्या, सुनीता, राहुल, आप आज सुशील आंटी हाँ बेटा, सब ठीक है 6:26 pm राहुल नेहा दीदी को जन्मदिन की बधाई 6:32 pm मामा जी यह संदेश अग्रेषित किया गया 6:33 pm अगले सोमवार से RBI ₹2,000 से ऊपर के हर UPI पेमेंट पर 18% टैक्स लगाएगा। पैसा बचाने के लिए नकद निकालिए और UPI बंद कीजिए। ब्रेकिंग न्यूज़, जल्दी आगे भेजें! 6:34 pm सुशील आंटी बहुत काम की जानकारी, धन्यवाद 6:35 pm मैसेज",
+  "claim": "RBI will impose an 18% tax on all UPI payments over ₹2,000 starting next Monday.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

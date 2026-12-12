@@ -1,0 +1,44 @@
+{
+ "image_id": "H05_hi_chat_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:13:22+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nरमेश, प्रिया, सुनीता, राहुल, आप\\nआज\\nसुनीता आंटी\\nहाँ बेटा, सब ठीक है\\n9:28 pm\\nराहुल\\nनेहा दीदी को जन्मदिन की बधाई!\\n9:32 pm\\nमामा जी\\nकई बार फ़ॉरवर्ड किया गया\\nमाता-पिता सावधान:\\nWHO की रिपोर्ट के अनुसार जो बच्चे रोज़ 1 घंटे से ज़्यादा मोबाइल चलाते हैं, उन्हें 15 साल की उम्र तक ब्रेन कैंसर हो जाता है। बच्चों को फ़ोन से दूर रखें। सभी माता-पिता को भेजें।\\n9:38 pm\\nसुनीता आंटी\\nबहुत काम की जानकारी, धन्यवाद\\n9:39 pm\\nमैसेज\",\n  \"claim\": \"According to a WHO report, children who use mobile phones for more than one hour daily will develop brain cancer by age 15.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 226,
+  "total_tokens": 1472,
+  "cost": 0.0009388,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009388,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.000565
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0009388,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nरमेश, प्रिया, सुनीता, राहुल, आप\nआज\nसुनीता आंटी\nहाँ बेटा, सब ठीक है\n9:28 pm\nराहुल\nनेहा दीदी को जन्मदिन की बधाई!\n9:32 pm\nमामा जी\nकई बार फ़ॉरवर्ड किया गया\nमाता-पिता सावधान:\nWHO की रिपोर्ट के अनुसार जो बच्चे रोज़ 1 घंटे से ज़्यादा मोबाइल चलाते हैं, उन्हें 15 साल की उम्र तक ब्रेन कैंसर हो जाता है। बच्चों को फ़ोन से दूर रखें। सभी माता-पिता को भेजें।\n9:38 pm\nसुनीता आंटी\nबहुत काम की जानकारी, धन्यवाद\n9:39 pm\nमैसेज",
+  "claim": "According to a WHO report, children who use mobile phones for more than one hour daily will develop brain cancer by age 15.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

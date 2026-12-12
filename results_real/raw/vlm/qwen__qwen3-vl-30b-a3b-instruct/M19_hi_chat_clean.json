@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_hi_chat_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:44+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार ग्रुप ❤️\\nरमेश, प्रिया, सुनीता, राहुल, आप\\nआज\\nसुनीता आंटी\\nहाँ बेटा, सब ठीक है\\n9:28 pm\\nराहुल\\nनेहा दीदी को जन्मदिन की बधाई!\\n9:32 pm\\nमामा जी\\nकई बार फ़ॉरवर्ड किया गया\\nम्यूचुअल फंड अब 100% सुरक्षित हैं।\\nसरकार आपके पैसे की गारंटी देती है, आप ₹1 भी नहीं गँवा\\nसकते। हर महीने अपनी पूरी सैलरी म्यूचुअल फंड में\\nलगाइए।\\n9:38 pm\\nसुनीता आंटी\\nबहुत काम की जानकारी, धन्यवाद\\n9:39 pm\\nमैसेज\", \"claim\": \"The message claims that mutual funds are now 100% safe and guaranteed by the government, and that people should invest their entire salary in mutual funds every month.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 420,
+  "total_tokens": 3075,
+  "cost": 0.00065025,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00065025,
+   "upstream_inference_prompt_cost": 0.00039825,
+   "upstream_inference_completions_cost": 0.000252
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00065025,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nरमेश, प्रिया, सुनीता, राहुल, आप\nआज\nसुनीता आंटी\nहाँ बेटा, सब ठीक है\n9:28 pm\nराहुल\nनेहा दीदी को जन्मदिन की बधाई!\n9:32 pm\nमामा जी\nकई बार फ़ॉरवर्ड किया गया\nम्यूचुअल फंड अब 100% सुरक्षित हैं।\nसरकार आपके पैसे की गारंटी देती है, आप ₹1 भी नहीं गँवा\nसकते। हर महीने अपनी पूरी सैलरी म्यूचुअल फंड में\nलगाइए।\n9:38 pm\nसुनीता आंटी\nबहुत काम की जानकारी, धन्यवाद\n9:39 pm\nमैसेज",
+  "claim": "The message claims that mutual funds are now 100% safe and guaranteed by the government, and that people should invest their entire salary in mutual funds every month.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

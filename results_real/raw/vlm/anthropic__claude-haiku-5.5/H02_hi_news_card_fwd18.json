@@ -1,0 +1,44 @@
+{
+ "image_id": "H02_hi_news_card_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:17:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मुंबई के एक हार्ट स्पेशलिस्ट का कहना है: रोज़ सुबह कच्चे लहसुन की 3 कलियाँ खाइए, कभी हार्ट अटैक नहीं होगा। 3 महीने में 90% ब्लॉकेज खुल जाती है। कृपया आगे शेयर करें।\", \"claim\": \"A Mumbai heart specialist supposedly says eating 3 raw garlic cloves every morning prevents heart attacks and clears 90% of blockages in 3 months, so people should share it.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 267,
+  "completion_tokens": 825,
+  "total_tokens": 1092,
+  "cost": 0.0004392,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004392,
+   "upstream_inference_prompt_cost": 2.67e-05,
+   "upstream_inference_completions_cost": 0.0004125
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 607,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004392,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "मुंबई के एक हार्ट स्पेशलिस्ट का कहना है: रोज़ सुबह कच्चे लहसुन की 3 कलियाँ खाइए, कभी हार्ट अटैक नहीं होगा। 3 महीने में 90% ब्लॉकेज खुल जाती है। कृपया आगे शेयर करें।",
+  "claim": "A Mumbai heart specialist supposedly says eating 3 raw garlic cloves every morning prevents heart attacks and clears 90% of blockages in 3 months, so people should share it.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

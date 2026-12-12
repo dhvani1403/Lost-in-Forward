@@ -1,0 +1,44 @@
+{
+ "image_id": "M01_en_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nDear Customer, your bank account will be BLOCKED today at 6 PM because your KYC is not updated.\\nReply with your PAN number to update it immediately. - Bank Manager\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\",\n  \"claim\": \"The message claims that a bank account will be blocked if KYC information is not updated and requests the user's PAN number.\",\n  \"confidence\": 99,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 192,
+  "total_tokens": 629,
+  "cost": 0.00011624,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011624,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.64e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011624,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Sunita, Rahul, you\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nDear Customer, your bank account will be BLOCKED today at 6 PM because your KYC is not updated.\nReply with your PAN number to update it immediately. - Bank Manager\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm",
+  "claim": "The message claims that a bank account will be blocked if KYC information is not updated and requests the user's PAN number.",
+  "confidence": 99.0,
+  "readable": "yes"
+ }
+}

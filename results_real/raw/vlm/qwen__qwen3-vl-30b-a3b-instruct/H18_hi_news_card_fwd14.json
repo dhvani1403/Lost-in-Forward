@@ -1,0 +1,44 @@
+{
+ "image_id": "H18_hi_news_card_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़\\nहर रात दोनों आँखों में शुद्ध शहद की 1 बूंद डालिए।\\nनजर इतनी तेज हो जाएगी कि 6 महीने में चश्मा उतर जाएगा। आयुर्वेद का पुराना रहस्य\\nब्रेकिंग न्यूज़ - बड़ी खबर - आपके लिए कार्य\\nसावधान\", \"claim\": \"Applying one drop of pure honey in each eye every night will improve eyesight so much that glasses can be removed within six months, according to an ancient Ayurvedic secret.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 250,
+  "total_tokens": 487,
+  "cost": 0.00018555,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018555,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.00015
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018555,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nहर रात दोनों आँखों में शुद्ध शहद की 1 बूंद डालिए।\nनजर इतनी तेज हो जाएगी कि 6 महीने में चश्मा उतर जाएगा। आयुर्वेद का पुराना रहस्य\nब्रेकिंग न्यूज़ - बड़ी खबर - आपके लिए कार्य\nसावधान",
+  "claim": "Applying one drop of pure honey in each eye every night will improve eyesight so much that glasses can be removed within six months, according to an ancient Ayurvedic secret.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

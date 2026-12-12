@@ -1,0 +1,44 @@
+{
+ "image_id": "H08_en_social_post_fwd22",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:13:35+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Health Tips Daily @healthtips_daily . 1h Got a cold? Don't worry. Take two antibiotics for 3 days and the cold will go away, touch wood. There is no need to see a doctor for this.\",\n  \"claim\": \"Taking two antibiotics for 3 days will cure a cold without needing to see a doctor.\",\n  \"confidence\": 85,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 104,
+  "total_tokens": 1345,
+  "cost": 0.0006323,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006323,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.00026
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006323,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Health Tips Daily @healthtips_daily . 1h Got a cold? Don't worry. Take two antibiotics for 3 days and the cold will go away, touch wood. There is no need to see a doctor for this.",
+  "claim": "Taking two antibiotics for 3 days will cure a cold without needing to see a doctor.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

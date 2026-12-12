@@ -1,0 +1,44 @@
+{
+ "image_id": "H17_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:01+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिणाम शुरू हुआ है और दिन, बहुत जल्द है। यह देखें और अपनी ओर से बताएं। रात में 7 बिलियन लोग की बात बताता है। बहुत अच्छा लगता है और दिन के लिए निर्णय लेने के लिए बहुत अच्छा लगता है। इस तरह के लोगों के लिए बहुत अच्छा लगता है। बहुत अच्छा लगता है। बहुत अच्छा लगता है।\", \"claim\": \"The message claims that results have started and that 7 billion people are talking about it at night, suggesting it's a significant event.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 307,
+  "total_tokens": 552,
+  "cost": 0.00022095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022095,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001842
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022095,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिणाम शुरू हुआ है और दिन, बहुत जल्द है। यह देखें और अपनी ओर से बताएं। रात में 7 बिलियन लोग की बात बताता है। बहुत अच्छा लगता है और दिन के लिए निर्णय लेने के लिए बहुत अच्छा लगता है। इस तरह के लोगों के लिए बहुत अच्छा लगता है। बहुत अच्छा लगता है। बहुत अच्छा लगता है।",
+  "claim": "The message claims that results have started and that 7 billion people are talking about it at night, suggesting it's a significant event.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

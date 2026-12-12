@@ -1,0 +1,44 @@
+{
+ "image_id": "M05_hi_notice_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:47+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुचना\\nकल सुबह, कल रात 12 बजे से\\n₹500 के नोट बंद हो जाएंगे।\\nनकदी में भी पैसे बैंक में जमा कराना\\nहोगा जब तक नई नोट जारी नहीं हो जाते।\", \"claim\": \"The ₹500 note will be banned from tomorrow morning, starting at 12 midnight, and cash must be deposited in the bank until new notes are issued.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 182,
+  "total_tokens": 427,
+  "cost": 0.00014595,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00014595,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001092
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00014595,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुचना\nकल सुबह, कल रात 12 बजे से\n₹500 के नोट बंद हो जाएंगे।\nनकदी में भी पैसे बैंक में जमा कराना\nहोगा जब तक नई नोट जारी नहीं हो जाते।",
+  "claim": "The ₹500 note will be banned from tomorrow morning, starting at 12 midnight, and cash must be deposited in the bank until new notes are issued.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

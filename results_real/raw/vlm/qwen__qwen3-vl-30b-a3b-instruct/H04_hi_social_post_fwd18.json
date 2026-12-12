@@ -1,0 +1,44 @@
+{
+ "image_id": "H04_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेम रिया डेली ट्रांसलेशन के बारे में अभी ओलिविया बेन स्टीव रिया ने बताया कि एक बार उनके गुरु ने उन्हें 30 दिन में एक गुरु फीलिंग देने वाली अनाज की रेसिपी बताई थी। अनाज के साथ उन्होंने एक ट्रांसलेशन बनाई जो बहुत अच्छी लगी।\", \"claim\": \"Olivia Ben Steve shared a recipe for a grain-based drink that her guru gave her, which made her feel like a guru in 30 days.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 266,
+  "total_tokens": 511,
+  "cost": 0.00019635,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019635,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001596
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00019635,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेम रिया डेली ट्रांसलेशन के बारे में अभी ओलिविया बेन स्टीव रिया ने बताया कि एक बार उनके गुरु ने उन्हें 30 दिन में एक गुरु फीलिंग देने वाली अनाज की रेसिपी बताई थी। अनाज के साथ उन्होंने एक ट्रांसलेशन बनाई जो बहुत अच्छी लगी।",
+  "claim": "Olivia Ben Steve shared a recipe for a grain-based drink that her guru gave her, which made her feel like a guru in 30 days.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

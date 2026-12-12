@@ -1,0 +1,44 @@
+{
+ "image_id": "H10_en_news_card_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:05:28+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS\\nLIVE\\nScientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart.\\nThrow out your microwave today.\\nForward to save lives.\\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW\", \"claim\": \"Scientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1329,
+  "completion_tokens": 106,
+  "total_tokens": 1435,
+  "cost": 0.00026295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026295,
+   "upstream_inference_prompt_cost": 0.00019935,
+   "upstream_inference_completions_cost": 6.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00026295,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS\nLIVE\nScientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart.\nThrow out your microwave today.\nForward to save lives.\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW",
+  "claim": "Scientists in Germany found that food heated in a microwave loses 97% of its vitamins and becomes harmful for the heart.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

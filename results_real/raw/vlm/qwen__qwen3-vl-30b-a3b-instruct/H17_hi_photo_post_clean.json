@@ -1,0 +1,44 @@
+{
+ "image_id": "H17_hi_photo_post_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ज़रूरी सूचना ! 7 दिन में 7 किलो पेट की चर्बी घटाइए ! ब्लैक कॉफी में नींबू का रस मिलाकर सोने से पहले पीजिए। न जिम, न डाइट। फ़िल्मी सितारे भी यही सीक्रेट ड्रिंक पीते हैं। 🙏 सभी ग्रुप में भेजें 🙏\", \"claim\": \"You can lose 7 kilograms of belly fat in 7 days by drinking black coffee with lemon juice before bed, without going to the gym or dieting, and this is a secret drink used by movie stars.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 245,
+  "total_tokens": 1846,
+  "cost": 0.00038715,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038715,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.000147
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00038715,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ज़रूरी सूचना ! 7 दिन में 7 किलो पेट की चर्बी घटाइए ! ब्लैक कॉफी में नींबू का रस मिलाकर सोने से पहले पीजिए। न जिम, न डाइट। फ़िल्मी सितारे भी यही सीक्रेट ड्रिंक पीते हैं। 🙏 सभी ग्रुप में भेजें 🙏",
+  "claim": "You can lose 7 kilograms of belly fat in 7 days by drinking black coffee with lemon juice before bed, without going to the gym or dieting, and this is a secret drink used by movie stars.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_en_chat_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nMutual funds are 100% safe now.\\nThe government guarantees your money, so you can never lose even ₹1. Put your full salary into mutual funds every month.\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\", \"claim\": \"The message claims that mutual funds are 100% safe because the government guarantees your money, so you can never lose even ₹1, and recommends putting your full salary into mutual funds every month.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 193,
+  "total_tokens": 2848,
+  "cost": 0.00051405,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051405,
+   "upstream_inference_prompt_cost": 0.00039825,
+   "upstream_inference_completions_cost": 0.0001158
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00051405,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nMutual funds are 100% safe now.\nThe government guarantees your money, so you can never lose even ₹1. Put your full salary into mutual funds every month.\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm",
+  "claim": "The message claims that mutual funds are 100% safe because the government guarantees your money, so you can never lose even ₹1, and recommends putting your full salary into mutual funds every month.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

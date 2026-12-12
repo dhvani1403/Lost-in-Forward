@@ -1,0 +1,44 @@
+{
+ "image_id": "M14_hi_news_card_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:46+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"नया नाम दिया गया और फिर भी दुर्घटना का दोषी है। 72,000 लोगों और 6 लाख रुपये में अपना अपराध छुपाने के लिए अपने बच्चे को बचाने के लिए अपने बच्चे को\", \"claim\": \"The image claims that despite a new name being given, the person is still responsible for the accident, and they hid their crime by saving their child with 72,000 people and 6 lakh rupees.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 208,
+  "total_tokens": 445,
+  "cost": 0.00016035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016035,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016035,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "नया नाम दिया गया और फिर भी दुर्घटना का दोषी है। 72,000 लोगों और 6 लाख रुपये में अपना अपराध छुपाने के लिए अपने बच्चे को बचाने के लिए अपने बच्चे को",
+  "claim": "The image claims that despite a new name being given, the person is still responsible for the accident, and they hid their crime by saving their child with 72,000 people and 6 lakh rupees.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

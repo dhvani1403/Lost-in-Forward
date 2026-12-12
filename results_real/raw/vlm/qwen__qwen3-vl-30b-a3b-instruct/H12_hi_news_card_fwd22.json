@@ -1,0 +1,44 @@
+{
+ "image_id": "H12_hi_news_card_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:06:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"• इस वीडियो को देखिए, और इसे अपने दोस्तों, रिश्तेदारों और बेहतर दोस्त तक जरूर भेजिए आपके जैसे लोगों के लिए यह अनमोल ज्ञान है।\", \"claim\": \"The video contains valuable knowledge for people like you and should be shared with friends, relatives, and close friends.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 171,
+  "total_tokens": 408,
+  "cost": 0.00013815,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013815,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001026
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00013815,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "• इस वीडियो को देखिए, और इसे अपने दोस्तों, रिश्तेदारों और बेहतर दोस्त तक जरूर भेजिए आपके जैसे लोगों के लिए यह अनमोल ज्ञान है।",
+  "claim": "The video contains valuable knowledge for people like you and should be shared with friends, relatives, and close friends.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

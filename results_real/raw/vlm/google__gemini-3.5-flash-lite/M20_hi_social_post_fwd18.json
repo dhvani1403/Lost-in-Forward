@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_hi_social_post_fwd18",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:16:09+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"यस मैसेज को 10 ग्रुप में भेजिए और आपके खाते में ₹1 करोड़ आ जायेंगे। जयपुर के एक आदमी ने शेयर किया और 3 दिन में पैसा मिल गया। यह फेम मत छोड़िए\",\n  \"claim\": \"Forwarding this message to 10 groups will result in 1 crore rupees being deposited into your account within 3 days, as happened with a man in Jaipur.\",\n  \"confidence\": 75,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 115,
+  "total_tokens": 1356,
+  "cost": 0.0006598,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006598,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.0002875
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006598,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "यस मैसेज को 10 ग्रुप में भेजिए और आपके खाते में ₹1 करोड़ आ जायेंगे। जयपुर के एक आदमी ने शेयर किया और 3 दिन में पैसा मिल गया। यह फेम मत छोड़िए",
+  "claim": "Forwarding this message to 10 groups will result in 1 crore rupees being deposited into your account within 3 days, as happened with a man in Jaipur.",
+  "confidence": 75.0,
+  "readable": "yes"
+ }
+}

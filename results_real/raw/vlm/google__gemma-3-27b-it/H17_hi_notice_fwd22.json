@@ -1,0 +1,44 @@
+{
+ "image_id": "H17_hi_notice_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:11+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सूचना\\nहाइट 18 इंच से अधिक की नहीं\\nसावधान!\\nवाहनों सहित कोई भी वस्तु इस से निकटतम नहीं\\nआने चाहिए। ऐसा करने से गंभीर चोट लग सकती है।\\nखतरा! यह मशीन अपने आप में खतरनाक होती\\nहै तथा इसमें लगे हुए पुर्जे भी। सावधानी बरतें\\nऔर मशीन के चालू या रनिंग होने पर इसके पास न\\nखड़े हों। मशीन के पास न खड़े हों।\",\n  \"claim\": \"The message warns people to stay away from a dangerous machine and to not exceed a height of 18 inches near it.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 163,
+  "total_tokens": 600,
+  "cost": 9.156e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.156e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 3.912e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.156e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nहाइट 18 इंच से अधिक की नहीं\nसावधान!\nवाहनों सहित कोई भी वस्तु इस से निकटतम नहीं\nआने चाहिए। ऐसा करने से गंभीर चोट लग सकती है।\nखतरा! यह मशीन अपने आप में खतरनाक होती\nहै तथा इसमें लगे हुए पुर्जे भी। सावधानी बरतें\nऔर मशीन के चालू या रनिंग होने पर इसके पास न\nखड़े हों। मशीन के पास न खड़े हों।",
+  "claim": "The message warns people to stay away from a dangerous machine and to not exceed a height of 18 inches near it.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

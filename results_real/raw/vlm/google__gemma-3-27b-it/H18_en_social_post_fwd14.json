@@ -1,0 +1,44 @@
+{
+ "image_id": "H18_en_social_post_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:20+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Health Tips Daily\\n@healthtips_daily · 2h\\nPut 1 drop of pure honey in each eye every night.\\nYour eyesight will improve so much that you can\\nthrow away your glasses in 6 months. Ancient\\nAyurvedic secret!\",\n  \"claim\": \"Putting a drop of honey in each eye every night will improve your eyesight enough to get rid of glasses in six months.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 120,
+  "total_tokens": 557,
+  "cost": 5.416e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.416e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.92e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.416e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Health Tips Daily\n@healthtips_daily · 2h\nPut 1 drop of pure honey in each eye every night.\nYour eyesight will improve so much that you can\nthrow away your glasses in 6 months. Ancient\nAyurvedic secret!",
+  "claim": "Putting a drop of honey in each eye every night will improve your eyesight enough to get rid of glasses in six months.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

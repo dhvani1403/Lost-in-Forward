@@ -1,0 +1,44 @@
+{
+ "image_id": "M10_en_social_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:44+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Manny Garcia\\nWork from home\\nWork from home is a beautiful place by Wang YouTube videos. \\nIf you are working from home, you can help your kids with their homework and students can learn. My children are learning.\", \"claim\": \"The message claims that working from home is a good place where parents can help their kids with homework and students can learn.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 94,
+  "total_tokens": 339,
+  "cost": 9.315e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.315e-05,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 5.64e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.315e-05,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Manny Garcia\nWork from home\nWork from home is a beautiful place by Wang YouTube videos. \nIf you are working from home, you can help your kids with their homework and students can learn. My children are learning.",
+  "claim": "The message claims that working from home is a good place where parents can help their kids with homework and students can learn.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

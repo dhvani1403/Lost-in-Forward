@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_hi_good_morning_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:00+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"गुणवत्ता\\nउपरोक्त 4 वर्षों 📸Phone की 📱\\nअधिक, विस्तृत & ठीक तलो सहित\\nउपरोक्त चित्र एक उत्कृष्ट 📸Phone की तरह है जो कि हमारी जीवन का एक अनिवार्य हिस्सा है।\\n人\",\n  \"claim\": \"The image promotes a phone with high quality and detailed features, suggesting it is an essential part of modern life.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 112,
+  "total_tokens": 549,
+  "cost": 5.288e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.288e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.792e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.288e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "गुणवत्ता\nउपरोक्त 4 वर्षों 📸Phone की 📱\nअधिक, विस्तृत & ठीक तलो सहित\nउपरोक्त चित्र एक उत्कृष्ट 📸Phone की तरह है जो कि हमारी जीवन का एक अनिवार्य हिस्सा है।\n人",
+  "claim": "The image promotes a phone with high quality and detailed features, suggesting it is an essential part of modern life.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

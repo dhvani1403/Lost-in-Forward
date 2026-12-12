@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_hi_good_morning_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nयह मैसेज 10 गुण में भेजिए और आपके रात्रि में 10 करोड़ आ जाएंगे।\\nजापान के एक अखबार ने ऐसा किया और 5 दिन में पैसा फिर मिल गया। यह बेहद मात लाड़िया\", \"claim\": \"Sending this message 10 times will bring 10 crore rupees to your account within a night, as a Japanese newspaper did and got the money back in 5 days.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 207,
+  "total_tokens": 452,
+  "cost": 0.00016095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016095,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001242
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016095,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nयह मैसेज 10 गुण में भेजिए और आपके रात्रि में 10 करोड़ आ जाएंगे।\nजापान के एक अखबार ने ऐसा किया और 5 दिन में पैसा फिर मिल गया। यह बेहद मात लाड़िया",
+  "claim": "Sending this message 10 times will bring 10 crore rupees to your account within a night, as a Japanese newspaper did and got the money back in 5 days.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

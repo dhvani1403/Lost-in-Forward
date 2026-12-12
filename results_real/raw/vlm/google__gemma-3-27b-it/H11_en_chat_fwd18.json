@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_en_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group\\nSonny Sony\\nYes betta, all good\\nSonny Sony\\nHappy birthday Neha didi💖\\nManju P\\nHair fall will stop 100% in 5 days.\\nMix coconut oil with curry leaves and onion juice and apply it every night. Even bald men start growing new hair. Try it and share.\\nSonny Sony\\nVery useful. Thank you\",\n  \"claim\": \"Applying a mixture of coconut oil, curry leaves, and onion juice will stop hair fall completely in five days and even regrow hair for bald men.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 158,
+  "total_tokens": 595,
+  "cost": 0.00010094,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010094,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 7.11e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010094,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nSonny Sony\nYes betta, all good\nSonny Sony\nHappy birthday Neha didi💖\nManju P\nHair fall will stop 100% in 5 days.\nMix coconut oil with curry leaves and onion juice and apply it every night. Even bald men start growing new hair. Try it and share.\nSonny Sony\nVery useful. Thank you",
+  "claim": "Applying a mixture of coconut oil, curry leaves, and onion juice will stop hair fall completely in five days and even regrow hair for bald men.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

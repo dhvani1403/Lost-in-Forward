@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nरमेश, प्रिया, सुनीता, राहुल, आप\\nसुनीता आंटी\\nहाँ बेटा, सब ठीक है\\n9:28 pm\\nराहुल\\nनेहा दीदी को जन्मदिन की बधाई!\\n9:32 pm\\nमामा जी\\nकार्ड बार फॉरवर्ड किया गया\\nआयकर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन आपका अटकना हुआ है।\\nइसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें।\\nसुनीता आंटी\\nबहुत काम की जानकारी, धन्यवाद\\n9:38 pm\\nमेसेज\\n9:39 pm\",\n  \"claim\": \"The message claims that a refund of ₹15,490 has been approved but is stuck, and requests the recipient's bank account number and ATM PIN to release it.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 232,
+  "total_tokens": 669,
+  "cost": 7.208e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.208e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 3.712e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.208e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nरमेश, प्रिया, सुनीता, राहुल, आप\nसुनीता आंटी\nहाँ बेटा, सब ठीक है\n9:28 pm\nराहुल\nनेहा दीदी को जन्मदिन की बधाई!\n9:32 pm\nमामा जी\nकार्ड बार फॉरवर्ड किया गया\nआयकर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन आपका अटकना हुआ है।\nइसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें।\nसुनीता आंटी\nबहुत काम की जानकारी, धन्यवाद\n9:38 pm\nमेसेज\n9:39 pm",
+  "claim": "The message claims that a refund of ₹15,490 has been approved but is stuck, and requests the recipient's bank account number and ATM PIN to release it.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

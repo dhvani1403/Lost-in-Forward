@@ -1,0 +1,44 @@
+{
+ "image_id": "M03_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:20+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"महिला पुरुष एक दूसरे को बात कर रहे हैं। ये देखिए जो अंग्रेजी की बातें हो रही हैं। बाहर जाने वाली बातें अंग्रेजी में भी बात कर रहे हैं। अंग्रेजी में बात करने वाले लोगों के लिए यह बात बहुत अच्छी है। अंग्रेजी में बात करने वाले लोगों के लिए यह बात बहुत अच्छी है।\", \"claim\": \"The image shows a conversation in Hindi where people are discussing the benefits of speaking English.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 283,
+  "total_tokens": 528,
+  "cost": 0.00020655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020655,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001698
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00020655,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "महिला पुरुष एक दूसरे को बात कर रहे हैं। ये देखिए जो अंग्रेजी की बातें हो रही हैं। बाहर जाने वाली बातें अंग्रेजी में भी बात कर रहे हैं। अंग्रेजी में बात करने वाले लोगों के लिए यह बात बहुत अच्छी है। अंग्रेजी में बात करने वाले लोगों के लिए यह बात बहुत अच्छी है।",
+  "claim": "The image shows a conversation in Hindi where people are discussing the benefits of speaking English.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

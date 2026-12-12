@@ -1,0 +1,44 @@
+{
+ "image_id": "H02_en_good_morning_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:00:16+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning\\nA heart specialist from Mumbai says:\\neat 2 cloves of raw garlic every morning and you will never get a heart attack. It opens 90% of blocked arteries in 3 months. Please forward.\", \"claim\": \"A heart specialist from Mumbai says eating two cloves of raw garlic every morning will prevent heart attacks and open 90% of blocked arteries in three months.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 99,
+  "total_tokens": 1700,
+  "cost": 0.00056329,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00056329,
+   "upstream_inference_prompt_cost": 0.00046429,
+   "upstream_inference_completions_cost": 9.9e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00056329,
+ "provider": "SiliconFlow",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nA heart specialist from Mumbai says:\neat 2 cloves of raw garlic every morning and you will never get a heart attack. It opens 90% of blocked arteries in 3 months. Please forward.",
+  "claim": "A heart specialist from Mumbai says eating two cloves of raw garlic every morning will prevent heart attacks and open 90% of blocked arteries in three months.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

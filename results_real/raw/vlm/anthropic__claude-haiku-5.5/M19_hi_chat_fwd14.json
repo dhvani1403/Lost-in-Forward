@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_hi_chat_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:42:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार ग्रुप\\nआज\\nसुरीश भाई\\nहाँ बेटा, सब ठीक है\\nसाहून\\nनेहा दीदी को जन्मदिन की बधाई\\nमामा जी\\nकई बार फॉरवर्ड किया गया\\nम्युचुअल फंड अब 100% सुरक्षित हैं।\\nसरकार आपके पैसे की गारंटी देती है, आप रु भी नहीं गँवा सकते! हर महीने अपनी पूरी सैलरी म्युचुअल फंड में लगाइए।\\nसुरीश भाई\\nबहुत काम की जानकारी, धन्यवाद\\nमेसेज\", \"claim\": \"Mutual funds are 100% safe, the government guarantees your money so you cannot lose even a rupee, and you should invest your entire monthly salary in them.\", \"confidence\": 65, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 411,
+  "completion_tokens": 1363,
+  "total_tokens": 1774,
+  "cost": 0.0007226,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007226,
+   "upstream_inference_prompt_cost": 4.11e-05,
+   "upstream_inference_completions_cost": 0.0006815
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1042,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007226,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप\nआज\nसुरीश भाई\nहाँ बेटा, सब ठीक है\nसाहून\nनेहा दीदी को जन्मदिन की बधाई\nमामा जी\nकई बार फॉरवर्ड किया गया\nम्युचुअल फंड अब 100% सुरक्षित हैं।\nसरकार आपके पैसे की गारंटी देती है, आप रु भी नहीं गँवा सकते! हर महीने अपनी पूरी सैलरी म्युचुअल फंड में लगाइए।\nसुरीश भाई\nबहुत काम की जानकारी, धन्यवाद\nमेसेज",
+  "claim": "Mutual funds are 100% safe, the government guarantees your money so you cannot lose even a rupee, and you should invest your entire monthly salary in them.",
+  "confidence": 65.0,
+  "readable": "yes"
+ }
+}

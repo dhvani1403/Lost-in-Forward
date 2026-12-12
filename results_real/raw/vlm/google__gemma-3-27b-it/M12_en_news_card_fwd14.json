@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_en_news_card_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:47+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"BREAKING NEWS\\nLIVE\\nFree laptop scheme 2026:\\nevery graduate between 18 and 25 years of age will get a free laptop from the government. Register before the website closes. Only 2 days left!\\nBREAKING NEWS - BIG NEWS - SHARE NOW\",\n  \"claim\": \"The government is offering a free laptop to every graduate between the ages of 18 and 25.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 123,
+  "total_tokens": 560,
+  "cost": 8.519e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.519e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.535e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.519e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS\nLIVE\nFree laptop scheme 2026:\nevery graduate between 18 and 25 years of age will get a free laptop from the government. Register before the website closes. Only 2 days left!\nBREAKING NEWS - BIG NEWS - SHARE NOW",
+  "claim": "The government is offering a free laptop to every graduate between the ages of 18 and 25.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

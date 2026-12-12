@@ -1,0 +1,44 @@
+{
+ "image_id": "H20_en_good_morning_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:29:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning\\nNever eat curd after sunset!\\nIt makes cold mucus in the lungs and causes lifelong asthma out of 10 asthma patients ate curd at night.\\nPlease share this warning.\", \"claim\": \"Eating curd after sunset causes cold mucus and lifelong asthma, so people should share this warning.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 523,
+  "total_tokens": 802,
+  "cost": 0.0002894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002894,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.0002615
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 388,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002894,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nNever eat curd after sunset!\nIt makes cold mucus in the lungs and causes lifelong asthma out of 10 asthma patients ate curd at night.\nPlease share this warning.",
+  "claim": "Eating curd after sunset causes cold mucus and lifelong asthma, so people should share this warning.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

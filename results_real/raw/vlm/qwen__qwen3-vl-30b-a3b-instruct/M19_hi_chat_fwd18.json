@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:41+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार पूरा दुनिया का एक बड़ा घर है। जहाँ बच्चे और अन्य लोगों के बीच बातचीत होती है। न्यूज़ अपडेट बहुत ज़रूरी है। अगर आपके पास ऐसा न्यूज़ अपडेट है, तो आप इसे यहाँ भेज सकते हैं।\", \"claim\": \"The image shows a chat message in Hindi discussing the importance of family and news updates, with a request to share news updates.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 227,
+  "total_tokens": 472,
+  "cost": 0.00017295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017295,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001362
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017295,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार पूरा दुनिया का एक बड़ा घर है। जहाँ बच्चे और अन्य लोगों के बीच बातचीत होती है। न्यूज़ अपडेट बहुत ज़रूरी है। अगर आपके पास ऐसा न्यूज़ अपडेट है, तो आप इसे यहाँ भेज सकते हैं।",
+  "claim": "The image shows a chat message in Hindi discussing the importance of family and news updates, with a request to share news updates.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

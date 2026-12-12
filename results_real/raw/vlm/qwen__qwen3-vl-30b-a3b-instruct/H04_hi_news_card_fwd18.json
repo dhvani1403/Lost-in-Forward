@@ -1,0 +1,44 @@
+{
+ "image_id": "H04_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:44+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देशभक्ति मुद्रा डायबिटीज के मरीज अपनी गोलियां बंद करें तेज रूप करने में यह वाला एक अप इस्तेमाल दूध पीने से शिक्षा 30 दिन से शुरू करना हो जाती है आयुर्वेद से साबित है इस डायबिटीज में नियंत्रण को बेहतर\", \"claim\": \"The image claims that diabetics can stop their medication and improve their condition by drinking milk with a specific remedy for 30 days, as proven by Ayurveda.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 244,
+  "total_tokens": 481,
+  "cost": 0.00018195,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018195,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018195,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देशभक्ति मुद्रा डायबिटीज के मरीज अपनी गोलियां बंद करें तेज रूप करने में यह वाला एक अप इस्तेमाल दूध पीने से शिक्षा 30 दिन से शुरू करना हो जाती है आयुर्वेद से साबित है इस डायबिटीज में नियंत्रण को बेहतर",
+  "claim": "The image claims that diabetics can stop their medication and improve their condition by drinking milk with a specific remedy for 30 days, as proven by Ayurveda.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

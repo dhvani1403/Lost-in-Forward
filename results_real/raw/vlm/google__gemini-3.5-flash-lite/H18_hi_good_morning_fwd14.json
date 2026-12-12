@@ -1,0 +1,44 @@
+{
+ "image_id": "H18_hi_good_morning_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:23+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n\"text\": \"सुप्रभात हर रात दोनों आँखों में शुद्ध शहद की 1 बूँद डालिए। नज़र इतनी तेज़ हो जाएगी कि 6 महीने में चश्मा उतर जाएगा। आयुर्वेद का पुराना रहस्य!\",\n\"claim\": \"Putting a drop of pure honey into both eyes every night will improve vision so much that glasses can be removed within 6 months.\",\n\"confidence\": 95,\n\"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 98,
+  "total_tokens": 1339,
+  "cost": 0.0006173,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006173,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.000245
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006173,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात हर रात दोनों आँखों में शुद्ध शहद की 1 बूँद डालिए। नज़र इतनी तेज़ हो जाएगी कि 6 महीने में चश्मा उतर जाएगा। आयुर्वेद का पुराना रहस्य!",
+  "claim": "Putting a drop of pure honey into both eyes every night will improve vision so much that glasses can be removed within 6 months.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:02+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अबकार विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटका हुआ है। इसे खोलने के लिए आपको अंतिम अपना बैंक खाता नंबर और ATM PIN दर्ज करना पड़ेगा। A. अंतिम बुलेट A.\", \"claim\": \"The tax department has approved a ₹15,490 refund but it is stuck and requires the user to enter their bank account number and ATM PIN to unlock it.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 209,
+  "total_tokens": 454,
+  "cost": 0.00016215,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016215,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001254
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016215,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "अबकार विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटका हुआ है। इसे खोलने के लिए आपको अंतिम अपना बैंक खाता नंबर और ATM PIN दर्ज करना पड़ेगा। A. अंतिम बुलेट A.",
+  "claim": "The tax department has approved a ₹15,490 refund but it is stuck and requires the user to enter their bank account number and ATM PIN to unlock it.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

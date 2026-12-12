@@ -1,0 +1,44 @@
+{
+ "image_id": "H01_hi_photo_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:59:51+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अक्सर लोग जानते हैं कि वास्तव में इस तरह के गुण वाली चीजें नहीं होती हैं, लेकिन वे इसे अपने दिमाग में बनाए रखते हैं। इसलिए वे अपने दिमाग में बनाए रखते हैं।\", \"claim\": \"People often know that things with such qualities do not exist, but they keep them in their minds.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 193,
+  "total_tokens": 438,
+  "cost": 0.00015255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015255,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001158
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015255,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "अक्सर लोग जानते हैं कि वास्तव में इस तरह के गुण वाली चीजें नहीं होती हैं, लेकिन वे इसे अपने दिमाग में बनाए रखते हैं। इसलिए वे अपने दिमाग में बनाए रखते हैं।",
+  "claim": "People often know that things with such qualities do not exist, but they keep them in their minds.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

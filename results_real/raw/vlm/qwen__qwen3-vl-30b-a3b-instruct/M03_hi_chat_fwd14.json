@@ -1,0 +1,44 @@
+{
+ "image_id": "M03_hi_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुपर\\nमोदी, किशन, सुरेश, शाहद, बाबा\\nमुझे आती है दी बेटा, सब ठीक है\\nनेहा दीदी को जमानत की खबर है\\nबड़ी घोषणा नई क्वालिफिकेशन योजना के तहत केंद्र सरकार जमा 9 से 12 के हर छात्र को ₹5,000 दे रही है। आयोजन की आधिकारिक तारीख 31 दिसंबर है। सभी छात्रों को भेजें।\\nमुझे आती है बड़ा काम की जानकारी, धन्यवाद\", \"claim\": \"The central government is giving ₹5,000 to every student from class 9 to 12 under a new qualification scheme, with the official date being December 31.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 342,
+  "total_tokens": 651,
+  "cost": 0.00025155,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025155,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0002052
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00025155,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुपर\nमोदी, किशन, सुरेश, शाहद, बाबा\nमुझे आती है दी बेटा, सब ठीक है\nनेहा दीदी को जमानत की खबर है\nबड़ी घोषणा नई क्वालिफिकेशन योजना के तहत केंद्र सरकार जमा 9 से 12 के हर छात्र को ₹5,000 दे रही है। आयोजन की आधिकारिक तारीख 31 दिसंबर है। सभी छात्रों को भेजें।\nमुझे आती है बड़ा काम की जानकारी, धन्यवाद",
+  "claim": "The central government is giving ₹5,000 to every student from class 9 to 12 under a new qualification scheme, with the official date being December 31.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

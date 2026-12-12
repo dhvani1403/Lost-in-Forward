@@ -1,0 +1,44 @@
+{
+ "image_id": "H05_hi_photo_post_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:02:01+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ज़रूरी सूचना\\nमाता-पिता सावधान:\\nWHO की रिपोर्ट के अनुसार जो बच्चे रोज़ 1 घंटे से ज़्यादा मोबाइल चलाते हैं, उन्हें 15 साल की उम्र तक ब्रेन कैंसर हो जाता है। बच्चों को फ़ोन से दूर रखें। सभी माता-पिता को भेजें।\\nसभी ग्रुप में भेजें\", \"claim\": \"A report by WHO states that children who use mobile phones for more than one hour a day are at risk of developing brain cancer by the age of 15, and parents should keep children away from phones.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 281,
+  "total_tokens": 1882,
+  "cost": 0.00040875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040875,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.0001686
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00040875,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ज़रूरी सूचना\nमाता-पिता सावधान:\nWHO की रिपोर्ट के अनुसार जो बच्चे रोज़ 1 घंटे से ज़्यादा मोबाइल चलाते हैं, उन्हें 15 साल की उम्र तक ब्रेन कैंसर हो जाता है। बच्चों को फ़ोन से दूर रखें। सभी माता-पिता को भेजें।\nसभी ग्रुप में भेजें",
+  "claim": "A report by WHO states that children who use mobile phones for more than one hour a day are at risk of developing brain cancer by the age of 15, and parents should keep children away from phones.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

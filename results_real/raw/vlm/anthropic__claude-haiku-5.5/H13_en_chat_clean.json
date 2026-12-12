@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_en_chat_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:24:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"9:41\\n4G\\n78%\\nFamily Group\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nDengue patients:\\nplatelets went from 20,000 to 1,50,000 overnight! Grind 2 papaya leaves and drink the juice every 6 hours. Hospitals hide this cure. Send to every group.\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\\nMessage\", \"claim\": \"Drinking juice from crushed papaya leaves every 6 hours cures dengue and raises platelets overnight, and hospitals are hiding this cure.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3507,
+  "completion_tokens": 734,
+  "total_tokens": 4241,
+  "cost": 0.0007177,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007177,
+   "upstream_inference_prompt_cost": 0.0003507,
+   "upstream_inference_completions_cost": 0.000367
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 427,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007177,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41\n4G\n78%\nFamily Group\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nDengue patients:\nplatelets went from 20,000 to 1,50,000 overnight! Grind 2 papaya leaves and drink the juice every 6 hours. Hospitals hide this cure. Send to every group.\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm\nMessage",
+  "claim": "Drinking juice from crushed papaya leaves every 6 hours cures dengue and raises platelets overnight, and hospitals are hiding this cure.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

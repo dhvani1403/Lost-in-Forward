@@ -1,0 +1,44 @@
+{
+ "image_id": "M09_en_photo_post_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:35:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"IMPORTANT MESSAGE\\nNew rule from 1 January:\\nbanks will seize all fixed deposits above [unclear] to recover bad loans. Withdraw your money now. My friend works in a bank, this news is confirmed.\\nShare it with groups\", \"claim\": \"Banks will seize all fixed deposits above a certain amount from 1 January to recover bad loans, so people should withdraw their money now.\", \"confidence\": 45, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 251,
+  "completion_tokens": 458,
+  "total_tokens": 709,
+  "cost": 0.0002541,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002541,
+   "upstream_inference_prompt_cost": 2.51e-05,
+   "upstream_inference_completions_cost": 0.000229
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 296,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002541,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE\nNew rule from 1 January:\nbanks will seize all fixed deposits above [unclear] to recover bad loans. Withdraw your money now. My friend works in a bank, this news is confirmed.\nShare it with groups",
+  "claim": "Banks will seize all fixed deposits above a certain amount from 1 January to recover bad loans, so people should withdraw their money now.",
+  "confidence": 45.0,
+  "readable": "yes"
+ }
+}

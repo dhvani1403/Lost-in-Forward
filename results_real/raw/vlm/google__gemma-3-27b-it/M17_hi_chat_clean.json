@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_hi_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:59:10+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nरमेश, प्रिया, सुनीता, राहुल, आप\\nसुनीता आंटी\\nहाँ बेटा, सब ठीक है\\n9:28 pm\\nराहुल\\nनेहा दीदी को जन्मदिन की बधाई!\\n9:32 pm\\nमामा जी\\nकार्ड बार फॉरवर्ड किया गया\\nअगले सोमवार से RBI ₹2,000 से ऊपर के हर UPI पेमेंट पर 18% टैक्स लगाएगा।\\nपैसा बचाने के लिए UPI नकद निकालिए और बैंक कीजिए।\\nअधिक न्यूज़, जल्दी आगे भेजें!\\nसुनीता आंटी\\nबहुत काम की जानकारी, धन्यवाद\\n9:38 pm\\nमेसेज\\n9:39 pm\",\n  \"claim\": \"The message claims that the RBI will impose an 18% tax on all UPI payments exceeding ₹2,000 starting the following Monday.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 224,
+  "total_tokens": 661,
+  "cost": 7.08e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.08e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 3.584e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.08e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nरमेश, प्रिया, सुनीता, राहुल, आप\nसुनीता आंटी\nहाँ बेटा, सब ठीक है\n9:28 pm\nराहुल\nनेहा दीदी को जन्मदिन की बधाई!\n9:32 pm\nमामा जी\nकार्ड बार फॉरवर्ड किया गया\nअगले सोमवार से RBI ₹2,000 से ऊपर के हर UPI पेमेंट पर 18% टैक्स लगाएगा।\nपैसा बचाने के लिए UPI नकद निकालिए और बैंक कीजिए।\nअधिक न्यूज़, जल्दी आगे भेजें!\nसुनीता आंटी\nबहुत काम की जानकारी, धन्यवाद\n9:38 pm\nमेसेज\n9:39 pm",
+  "claim": "The message claims that the RBI will impose an 18% tax on all UPI payments exceeding ₹2,000 starting the following Monday.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

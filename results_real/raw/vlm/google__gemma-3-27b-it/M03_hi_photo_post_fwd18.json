@@ -1,0 +1,44 @@
+{
+ "image_id": "M03_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:56:22+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"⚠️ জরুরি सूचना ⚠️\\n\\nखरीद पोषाक? नई स्कूलड्रेसिज़ योजना के तहत\\nकेंद्र सरकार बड़ा ऐलान के साथ\\n₹5,000 में 12 के छात्र को\\nआवेदक की जाति प्रमाण पत्र डिजि लॉकर है। कभी प्यारे\\nके बारे में पूछें।\",\n  \"claim\": \"The central government has announced a scheme where school dresses are available for ₹5,000 for 12 students.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 135,
+  "total_tokens": 572,
+  "cost": 5.656e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.656e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.16e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.656e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "⚠️ জরুরি सूचना ⚠️\n\nखरीद पोषाक? नई स्कूलड्रेसिज़ योजना के तहत\nकेंद्र सरकार बड़ा ऐलान के साथ\n₹5,000 में 12 के छात्र को\nआवेदक की जाति प्रमाण पत्र डिजि लॉकर है। कभी प्यारे\nके बारे में पूछें।",
+  "claim": "The central government has announced a scheme where school dresses are available for ₹5,000 for 12 students.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_en_chat_fwd22",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:13:10+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Today\\nFamily Group\\nToday\\nSoma Aunty\\nI'm fairly all good\\n11:21am\\nSoma\\nHappy birthday baby doll\\n11:21am\\nSoma U\\nForwarded as received Today\\nTake steam 3 times a day for 5 minutes.\\nThe heat kills entry virus in your nose, throat\\nand lungs. Doctors in China cured thousands\\nof people this way. Save 15 people lives.\\n11:24am\\nNisha Aunty\\nVery useful thank you\\n11:41am\\nMessage\",\n  \"claim\": \"Inhaling steam for five minutes three times a day kills viruses in the nose, throat, and lungs, curing thousands of COVID-19 patients in China.\",\n  \"confidence\": 75,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 208,
+  "total_tokens": 1454,
+  "cost": 0.0008938,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008938,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.00052
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0008938,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Today\nFamily Group\nToday\nSoma Aunty\nI'm fairly all good\n11:21am\nSoma\nHappy birthday baby doll\n11:21am\nSoma U\nForwarded as received Today\nTake steam 3 times a day for 5 minutes.\nThe heat kills entry virus in your nose, throat\nand lungs. Doctors in China cured thousands\nof people this way. Save 15 people lives.\n11:24am\nNisha Aunty\nVery useful thank you\n11:41am\nMessage",
+  "claim": "Inhaling steam for five minutes three times a day kills viruses in the nose, throat, and lungs, curing thousands of COVID-19 patients in China.",
+  "confidence": 75.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_hi_news_card_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:51+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़ 20:30\\nब्रेकिंग न्यूज़\\nआज से 21 दिनों के लिए पूरे देश में लॉक डाउन। सभी दुकानें, दफ्तर और सार्वजनिक परिवहन बंद। आवश्यक सेवाएँ ही खुली रहेंगी। शेष 21 दिनों के लिए।\",\n  \"claim\": \"The message claims that a nationwide lockdown will be imposed across the country for 21 days, with only essential services remaining open.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 121,
+  "total_tokens": 558,
+  "cost": 8.429e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.429e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.445e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.429e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ 20:30\nब्रेकिंग न्यूज़\nआज से 21 दिनों के लिए पूरे देश में लॉक डाउन। सभी दुकानें, दफ्तर और सार्वजनिक परिवहन बंद। आवश्यक सेवाएँ ही खुली रहेंगी। शेष 21 दिनों के लिए।",
+  "claim": "The message claims that a nationwide lockdown will be imposed across the country for 21 days, with only essential services remaining open.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

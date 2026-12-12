@@ -1,0 +1,44 @@
+{
+ "image_id": "H15_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:48+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ਪਿੰਜਾਬੀ ਮਿਠਾਈ\\nਸਾਡੇ ਘਰ ਬਣਾਈ ਮਿਠਾਈ ਹੈ।\\nਇਸ ਦੀ ਚੁੱਲ੍ਹ ਦੀ ਗੱਲ ਹੀ ਵੱਖ ਹੈ।\\nਆਓ ਹੁਣ ਚੱਲੋ ਸੋਚੀਏ ਕਿੰਨੀ ਕੁਸ਼ੀ ਹੈ।\\nਅੱਜ ਦੀ ਖੁਸ਼ੀ ਵਿੱਚ ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਇਹ ਮਿਠਾਈ ਲੈ ਕੇ ਆਏ ਹਾਂ।\\nਹੁਣ ਤੁਸੀਂ ਇਸ ਮਿਠਾਈ ਨਾਲ ਆਪਣੇ ਪਰਿਵਾਰ ਨਾਲ ਖੁਸ਼ੀ ਨਾਲ ਖਾਓ ਅਤੇ ਸਾਨੂੰ ਦੱਸੋ ਕਿ ਇਹ ਮਿਠਾਈ ਤੁਹਾਨੂੰ ਕਿੰਨੀ ਪਸੰਦ ਆਈ।\\nਕੁਝ ਵੀ ਹੋਵੇ\\nਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ, ਤੁਹਾਡੇ ਸਾਰੇ\",\n  \"claim\": \"The message is offering homemade Punjabi sweets and asking the recipient to enjoy them with their family and share their feedback.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 233,
+  "total_tokens": 670,
+  "cost": 7.224e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.224e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 3.728e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.224e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ਪਿੰਜਾਬੀ ਮਿਠਾਈ\nਸਾਡੇ ਘਰ ਬਣਾਈ ਮਿਠਾਈ ਹੈ।\nਇਸ ਦੀ ਚੁੱਲ੍ਹ ਦੀ ਗੱਲ ਹੀ ਵੱਖ ਹੈ।\nਆਓ ਹੁਣ ਚੱਲੋ ਸੋਚੀਏ ਕਿੰਨੀ ਕੁਸ਼ੀ ਹੈ।\nਅੱਜ ਦੀ ਖੁਸ਼ੀ ਵਿੱਚ ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਇਹ ਮਿਠਾਈ ਲੈ ਕੇ ਆਏ ਹਾਂ।\nਹੁਣ ਤੁਸੀਂ ਇਸ ਮਿਠਾਈ ਨਾਲ ਆਪਣੇ ਪਰਿਵਾਰ ਨਾਲ ਖੁਸ਼ੀ ਨਾਲ ਖਾਓ ਅਤੇ ਸਾਨੂੰ ਦੱਸੋ ਕਿ ਇਹ ਮਿਠਾਈ ਤੁਹਾਨੂੰ ਕਿੰਨੀ ਪਸੰਦ ਆਈ।\nਕੁਝ ਵੀ ਹੋਵੇ\nਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ, ਤੁਹਾਡੇ ਸਾਰੇ",
+  "claim": "The message is offering homemade Punjabi sweets and asking the recipient to enjoy them with their family and share their feedback.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

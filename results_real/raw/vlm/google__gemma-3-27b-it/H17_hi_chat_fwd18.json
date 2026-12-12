@@ -1,0 +1,44 @@
+{
+ "image_id": "H17_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात शुभ\\nवाह, कितना सुंदर है।\\nमुझे\\nयह छवि और उम्मीदें साझा करनी\\nनमस्ते जी\\nआप कैसे हैं? क्या सब ठीक है?\\n? किसे 4 ? किसकी 4 की ओर नहीं देखना\\nक्या आप उस व्यक्ति को जानते हैं जो हमेशा आपके साथ है और आपको प्यार करता है, तो समझो कि हमेशा आपके साथ है।\\nसुप्रभात शुभ\\nआपका क्या है और आपकी योजनाएं\",\n  \"claim\": The message shares a good morning greeting and a sentiment about someone who always loves and supports you.\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 151,
+  "total_tokens": 588,
+  "cost": 9.779e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.779e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.795e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.779e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात शुभ\nवाह, कितना सुंदर है।\nमुझे\nयह छवि और उम्मीदें साझा करनी\nनमस्ते जी\nआप कैसे हैं? क्या सब ठीक है?\n? किसे 4 ? किसकी 4 की ओर नहीं देखना\nक्या आप उस व्यक्ति को जानते हैं जो हमेशा आपके साथ है और आपको प्यार करता है, तो समझो कि हमेशा आपके साथ है।\nसुप्रभात शुभ\nआपका क्या है और आपकी योजनाएं",
+  "claim": "The message shares a good morning greeting and a sentiment about someone who always loves and supports you.\n  \"confidence\": 95",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

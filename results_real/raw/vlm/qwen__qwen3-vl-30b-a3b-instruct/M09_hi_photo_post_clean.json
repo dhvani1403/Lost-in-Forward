@@ -1,0 +1,44 @@
+{
+ "image_id": "M09_hi_photo_post_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ज़रूरी सूचना 1 जनवरी से नया नियम: बैंक बैड लोन की वसूली के लिए ₹5 लाख से ज़्यादा की सारी FD ज़ब्त कर लेंगे। अभी अपना पैसा निकाल लीजिए। मेरा दोस्त बैंक में काम करता है, खबर पक्की है। 🙏 सभी ग्रुप में भेजें 🙏\", \"claim\": \"A new rule starting January 1st will allow banks to seize all fixed deposits over 5 lakh rupees to recover bad loans, and the sender claims this is true because their friend works at a bank.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 263,
+  "total_tokens": 1864,
+  "cost": 0.00039795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00039795,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.0001578
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00039795,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ज़रूरी सूचना 1 जनवरी से नया नियम: बैंक बैड लोन की वसूली के लिए ₹5 लाख से ज़्यादा की सारी FD ज़ब्त कर लेंगे। अभी अपना पैसा निकाल लीजिए। मेरा दोस्त बैंक में काम करता है, खबर पक्की है। 🙏 सभी ग्रुप में भेजें 🙏",
+  "claim": "A new rule starting January 1st will allow banks to seize all fixed deposits over 5 lakh rupees to recover bad loans, and the sender claims this is true because their friend works at a bank.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

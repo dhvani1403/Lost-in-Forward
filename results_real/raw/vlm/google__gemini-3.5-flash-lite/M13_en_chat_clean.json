@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_en_chat_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"9:41\\n4G 78%\\nFamily Group\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nDear consumer, your electricity will be cut tonight at 9:30 PM because last month's bill is not updated.\\nPay ₹1,250 immediately to avoid disconnection. - Electricity Office\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\\nMessage\",\n  \"claim\": \"The consumer's electricity will be disconnected tonight at 9:30 PM unless an immediate payment of ₹1,250 is made for an outdated bill.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 225,
+  "total_tokens": 1471,
+  "cost": 0.0009363,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009363,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.0005625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0009363,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41\n4G 78%\nFamily Group\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nDear consumer, your electricity will be cut tonight at 9:30 PM because last month's bill is not updated.\nPay ₹1,250 immediately to avoid disconnection. - Electricity Office\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm\nMessage",
+  "claim": "The consumer's electricity will be disconnected tonight at 9:30 PM unless an immediate payment of ₹1,250 is made for an outdated bill.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

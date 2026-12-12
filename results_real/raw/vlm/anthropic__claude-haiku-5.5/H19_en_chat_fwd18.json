@@ -1,0 +1,44 @@
+{
+ "image_id": "H19_en_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:28:55+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group ❤ Today Sneha Aunty Yes beta, all good Rahul Happy birthday Neha didi Forwarded BP patients: walk barefoot on wet grass for 20 minutes every morning. The earth's energy brings blood pressure to normal and you can stop BP tablets in 1 month. Sneha Aunty Very useful, thank you. Message\", \"claim\": \"Walking barefoot on wet grass for 20 minutes every morning brings blood pressure to normal, so BP patients can stop their tablets within a month.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 729,
+  "total_tokens": 1038,
+  "cost": 0.0003954,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003954,
+   "upstream_inference_prompt_cost": 3.09e-05,
+   "upstream_inference_completions_cost": 0.0003645
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 525,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003954,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤ Today Sneha Aunty Yes beta, all good Rahul Happy birthday Neha didi Forwarded BP patients: walk barefoot on wet grass for 20 minutes every morning. The earth's energy brings blood pressure to normal and you can stop BP tablets in 1 month. Sneha Aunty Very useful, thank you. Message",
+  "claim": "Walking barefoot on wet grass for 20 minutes every morning brings blood pressure to normal, so BP patients can stop their tablets within a month.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

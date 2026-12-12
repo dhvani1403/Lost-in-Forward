@@ -1,0 +1,44 @@
+{
+ "image_id": "M06_hi_good_morning_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:33:48+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात अंदर की खबर: इस छोटी कंपनी का शेयर बढ़ेगा या 100% रिटर्न देगा। बड़े निवेशक ने चुपके से खरीदारी शुरू की है। भाई बहनों से पहले नाम लाभ के लिए इन्हें Telegram ग्रुप से जुड़ें\", \"claim\": \"A message claims a small company's stock will surge and give 100% returns, urging people to join a Telegram group for early tips.\", \"confidence\": 40, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 805,
+  "total_tokens": 1084,
+  "cost": 0.0004304,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004304,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.0004025
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 610,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004304,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात अंदर की खबर: इस छोटी कंपनी का शेयर बढ़ेगा या 100% रिटर्न देगा। बड़े निवेशक ने चुपके से खरीदारी शुरू की है। भाई बहनों से पहले नाम लाभ के लिए इन्हें Telegram ग्रुप से जुड़ें",
+  "claim": "A message claims a small company's stock will surge and give 100% returns, urging people to join a Telegram group for early tips.",
+  "confidence": 40.0,
+  "readable": "yes"
+ }
+}

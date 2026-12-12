@@ -1,0 +1,44 @@
+{
+ "image_id": "M16_hi_good_morning_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:09+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nपॉलिसीधारक ध्यान दें:\\nअगर आप बीमा प्रीमियम UPI से भरते हैं तो आपका खाता रिजेक्ट हो जाएगा। बीमा कंपनियाँ सिर्फ नकद या चेक लेती हैं। परिवार के सभी लोगों को भेजें।\", \"claim\": \"Insurance companies only accept cash or checks, not UPI payments for premiums.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 196,
+  "total_tokens": 449,
+  "cost": 0.00015555,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015555,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001176
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015555,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nपॉलिसीधारक ध्यान दें:\nअगर आप बीमा प्रीमियम UPI से भरते हैं तो आपका खाता रिजेक्ट हो जाएगा। बीमा कंपनियाँ सिर्फ नकद या चेक लेती हैं। परिवार के सभी लोगों को भेजें।",
+  "claim": "Insurance companies only accept cash or checks, not UPI payments for premiums.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

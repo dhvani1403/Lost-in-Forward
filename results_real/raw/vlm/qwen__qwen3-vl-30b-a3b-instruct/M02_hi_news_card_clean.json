@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_hi_news_card_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़\\nलाइव\\nआज ₹10,000 लगाइए और सिर्फ 30 दिन\\nमें ₹1,00,000 पाइए।\\nसरकार से रजिस्टर्ड कंपनी, 100% गारंटीड रिटर्न।\\nसिर्फ 50 स्लॉट बचे हैं। हमारे एजेंट से WhatsApp\\nपर संपर्क करें।\\nब्रेकिंग\\nब्रेकिंग न्यूज़ • बड़ी खबर • अभी शेयर करें\", \"claim\": \"You can invest ₹10,000 today and earn ₹1,00,000 in 30 days through a government-registered company with 100% guaranteed returns, but only 50 slots are available; contact their agent on WhatsApp.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1329,
+  "completion_tokens": 301,
+  "total_tokens": 1630,
+  "cost": 0.00037995,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037995,
+   "upstream_inference_prompt_cost": 0.00019935,
+   "upstream_inference_completions_cost": 0.0001806
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00037995,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nलाइव\nआज ₹10,000 लगाइए और सिर्फ 30 दिन\nमें ₹1,00,000 पाइए।\nसरकार से रजिस्टर्ड कंपनी, 100% गारंटीड रिटर्न।\nसिर्फ 50 स्लॉट बचे हैं। हमारे एजेंट से WhatsApp\nपर संपर्क करें।\nब्रेकिंग\nब्रेकिंग न्यूज़ • बड़ी खबर • अभी शेयर करें",
+  "claim": "You can invest ₹10,000 today and earn ₹1,00,000 in 30 days through a government-registered company with 100% guaranteed returns, but only 50 slots are available; contact their agent on WhatsApp.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

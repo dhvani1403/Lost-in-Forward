@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_en_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:52:42+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\n\\nSunita Aunty\\nYes beta, all good 9:28 pm\\n\\nRahul\\nHappy birthday Neha didi! 9:32 pm\\n\\nMama ji\\nForwarded many times\\n\\nTake steam 3 times a day for 5 minutes.\\nThe heat kills every virus in your nose, throat and lungs. Doctors in China cured thousands of people this way. Send to 10 people now. 9:38 pm\\n\\nSunita Aunty\\nVery useful, thank you 9:39 pm\\n\\nMessage\",\n  \"claim\": \"Taking steam three times a day for five minutes will kill every virus in your nose, throat, and lungs.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 208,
+  "total_tokens": 645,
+  "cost": 0.00010236,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010236,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 4.992e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010236,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Sunita, Rahul, you\n\nSunita Aunty\nYes beta, all good 9:28 pm\n\nRahul\nHappy birthday Neha didi! 9:32 pm\n\nMama ji\nForwarded many times\n\nTake steam 3 times a day for 5 minutes.\nThe heat kills every virus in your nose, throat and lungs. Doctors in China cured thousands of people this way. Send to 10 people now. 9:38 pm\n\nSunita Aunty\nVery useful, thank you 9:39 pm\n\nMessage",
+  "claim": "Taking steam three times a day for five minutes will kill every virus in your nose, throat, and lungs.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

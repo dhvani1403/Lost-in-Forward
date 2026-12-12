@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_hi_good_morning_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:30+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात बिना CIBIL चेक के लोन मंजूर! 10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ्रीस UPI से भरिए। ऑफर सिर्फ आज के लिए।\", \"claim\": \"You can get a loan of ₹50,000 in 10 minutes without a CIBIL check, with only a ₹499 processing fee paid via UPI, and the offer is only valid today.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 198,
+  "total_tokens": 1799,
+  "cost": 0.00035895,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035895,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.0001188
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00035895,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात बिना CIBIL चेक के लोन मंजूर! 10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ्रीस UPI से भरिए। ऑफर सिर्फ आज के लिए।",
+  "claim": "You can get a loan of ₹50,000 in 10 minutes without a CIBIL check, with only a ₹499 processing fee paid via UPI, and the offer is only valid today.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

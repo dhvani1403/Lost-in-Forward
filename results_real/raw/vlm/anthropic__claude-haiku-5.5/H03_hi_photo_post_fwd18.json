@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:18:46+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अगली सुबह\\nदिन में 1 बार 5 मिनट भाप लीजिए।\\nसर्दी में नाक, गले और फेफड़ों के सारे कीटाणु साफ करने का सबसे सस्ता और सरल तरीका है। यह डॉक्टर्स ने इसी तरह सलाह दी है कि रोगों से बचाव के लिए रोज़ भाप लेनी चाहिए।\", \"claim\": \"Inhaling steam for 5 minutes once a day is a cheap and simple way to clear germs from the nose, throat, and lungs in winter.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 650,
+  "total_tokens": 929,
+  "cost": 0.0003529,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003529,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.000325
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 422,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003529,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "अगली सुबह\nदिन में 1 बार 5 मिनट भाप लीजिए।\nसर्दी में नाक, गले और फेफड़ों के सारे कीटाणु साफ करने का सबसे सस्ता और सरल तरीका है। यह डॉक्टर्स ने इसी तरह सलाह दी है कि रोगों से बचाव के लिए रोज़ भाप लेनी चाहिए।",
+  "claim": "Inhaling steam for 5 minutes once a day is a cheap and simple way to clear germs from the nose, throat, and lungs in winter.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

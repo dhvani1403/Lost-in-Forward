@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_hi_notice_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:25:19+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना\\nडेंगू के मरीज़:\\nरातों-रात प्लेटलेट्स 20,000 से 1,50,000 हो गईं! पपीते के 2 पत्ते पीसकर हर 6 घंटे में रस पिलाइए। अस्पताल यह इलाज छिपाते हैं। हर ग्रुप में भेजें।\", \"claim\": \"Papaya leaf juice given every 6 hours rapidly raises platelets in dengue patients from 20,000 to 1,50,000, hospitals are hiding this cure, and people should forward it to groups.\", \"confidence\": 93, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2142,
+  "completion_tokens": 469,
+  "total_tokens": 2611,
+  "cost": 0.0004487,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004487,
+   "upstream_inference_prompt_cost": 0.0002142,
+   "upstream_inference_completions_cost": 0.0002345
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 244,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004487,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nडेंगू के मरीज़:\nरातों-रात प्लेटलेट्स 20,000 से 1,50,000 हो गईं! पपीते के 2 पत्ते पीसकर हर 6 घंटे में रस पिलाइए। अस्पताल यह इलाज छिपाते हैं। हर ग्रुप में भेजें।",
+  "claim": "Papaya leaf juice given every 6 hours rapidly raises platelets in dengue patients from 20,000 to 1,50,000, hospitals are hiding this cure, and people should forward it to groups.",
+  "confidence": 93.0,
+  "readable": "yes"
+ }
+}

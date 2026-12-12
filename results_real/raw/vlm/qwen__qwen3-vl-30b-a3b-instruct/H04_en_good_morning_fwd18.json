@@ -1,0 +1,44 @@
+{
+ "image_id": "H04_en_good_morning_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:23+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning\\nDiabetes patients, stop your tablets!\\nOne cup of turmeric milk with black pepper every night brings sugar to normal in just 21 days. Proven by Ayurveda. Share with every diabetic you know.\", \"claim\": \"Drinking turmeric milk with black pepper every night can normalize sugar levels in 21 days for diabetes patients, according to Ayurveda.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 100,
+  "total_tokens": 345,
+  "cost": 9.675e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.675e-05,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 6e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.675e-05,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nDiabetes patients, stop your tablets!\nOne cup of turmeric milk with black pepper every night brings sugar to normal in just 21 days. Proven by Ayurveda. Share with every diabetic you know.",
+  "claim": "Drinking turmeric milk with black pepper every night can normalize sugar levels in 21 days for diabetes patients, according to Ayurveda.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

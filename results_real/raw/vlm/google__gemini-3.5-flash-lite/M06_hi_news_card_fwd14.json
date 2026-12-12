@@ -1,0 +1,44 @@
+{
+ "image_id": "M06_hi_news_card_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:58+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़\\nलाइव\\nअंदर की ख़बर:\\nइस छोटी कंपनी का शेयर 2 महीने में 300% रिटर्न देगा। बड़े निवेशक चुपचाप खरीद रहे हैं। भाव बढ़ने से पहले नाम जानने के लिए हमारे Telegram ग्रुप से जुड़ें।\\nब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें\",\n  \"claim\": \"A small company's stock will give 300% returns in 2 months, and users are invited to join a Telegram group to learn its name before the price goes up.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 143,
+  "total_tokens": 1400,
+  "cost": 0.0007346,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007346,
+   "upstream_inference_prompt_cost": 0.0003771,
+   "upstream_inference_completions_cost": 0.0003575
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007346,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nलाइव\nअंदर की ख़बर:\nइस छोटी कंपनी का शेयर 2 महीने में 300% रिटर्न देगा। बड़े निवेशक चुपचाप खरीद रहे हैं। भाव बढ़ने से पहले नाम जानने के लिए हमारे Telegram ग्रुप से जुड़ें।\nब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें",
+  "claim": "A small company's stock will give 300% returns in 2 months, and users are invited to join a Telegram group to learn its name before the price goes up.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

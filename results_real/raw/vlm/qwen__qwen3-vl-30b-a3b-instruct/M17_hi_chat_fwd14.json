@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_hi_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:19+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुपर\\nहाँ बेटा, रात रोकी है\\nनया रीटी तो जमातीन की खाताई\\nमान जी\\nअगले सोमवार से RBI ₹2,000 से ऊपर के हर UPN पेंट पर 18% टैक्स लगाएगा। ऐसा वाला के लिए नकद निकालिए और UPN बंद कीजिए। ड्रॉइंग न्यूज़, जल्दी आप भेजें\\nमुलीन आलो\\nबहुत काम की जानकारी, धन्यवाद\", \"claim\": \"The message claims that from the next Monday, RBI will impose an 18% tax on all UPN payments above ₹2,000, and people should withdraw cash and stop using UPN.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 302,
+  "total_tokens": 611,
+  "cost": 0.00022755,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022755,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0001812
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022755,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुपर\nहाँ बेटा, रात रोकी है\nनया रीटी तो जमातीन की खाताई\nमान जी\nअगले सोमवार से RBI ₹2,000 से ऊपर के हर UPN पेंट पर 18% टैक्स लगाएगा। ऐसा वाला के लिए नकद निकालिए और UPN बंद कीजिए। ड्रॉइंग न्यूज़, जल्दी आप भेजें\nमुलीन आलो\nबहुत काम की जानकारी, धन्यवाद",
+  "claim": "The message claims that from the next Monday, RBI will impose an 18% tax on all UPN payments above ₹2,000, and people should withdraw cash and stop using UPN.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

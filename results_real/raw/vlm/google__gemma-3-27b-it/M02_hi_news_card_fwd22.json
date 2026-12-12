@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_hi_news_card_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:56:16+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"आज तक\\n\\nब्रेकिंग न्यूज़\\n\\nशोक! स्कूल वैन पलटी, 9 बच्चे गंभीर, 2 की मौत\\n\\n4:10 PM, 26th July\\n\\nबताया जा रहा है कि दिल्ली के द्वारका में एक स्कूल वैन पलट गई। इस हादसे में 9 बच्चे गंभीर रूप से घायल हो गए हैं, जबकि 2 बच्चों की मौत हो गई। पुलिस ने मौके पर पहुंचकर जांच शुरू कर दी है। अधिक जानकारी की प्रतीक्षा है।\\n\\n# द्वारका # स्कूल वैन # हादसा # दिल्ली\",\n  \"claim\": \"A school van overturned in Dwarka, Delhi, resulting in the deaths of two children and injuries to nine others.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 184,
+  "total_tokens": 621,
+  "cost": 9.66e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.66e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 4.416e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.66e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "आज तक\n\nब्रेकिंग न्यूज़\n\nशोक! स्कूल वैन पलटी, 9 बच्चे गंभीर, 2 की मौत\n\n4:10 PM, 26th July\n\nबताया जा रहा है कि दिल्ली के द्वारका में एक स्कूल वैन पलट गई। इस हादसे में 9 बच्चे गंभीर रूप से घायल हो गए हैं, जबकि 2 बच्चों की मौत हो गई। पुलिस ने मौके पर पहुंचकर जांच शुरू कर दी है। अधिक जानकारी की प्रतीक्षा है।\n\n# द्वारका # स्कूल वैन # हादसा # दिल्ली",
+  "claim": "A school van overturned in Dwarka, Delhi, resulting in the deaths of two children and injuries to nine others.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

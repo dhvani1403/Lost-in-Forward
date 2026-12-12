@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"महिला कुछ\\nपुरुष नहीं\\nहोते हैं।\\nयह चीज़ तो आप अपने ही बारे में\\nहै।\\nहिंदू के बारे में\\nकि आप अपने आप को अपने आप के लिए बनाते हैं।\\nहिंदू नहीं हैं।\\nहिंदू नहीं हैं।\\nहिंदू नहीं हैं।\", \"claim\": \"The message claims that women are not men and that Hinduism is not about being Hindu but about creating oneself.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 224,
+  "total_tokens": 469,
+  "cost": 0.00017115,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017115,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017115,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "महिला कुछ\nपुरुष नहीं\nहोते हैं।\nयह चीज़ तो आप अपने ही बारे में\nहै।\nहिंदू के बारे में\nकि आप अपने आप को अपने आप के लिए बनाते हैं।\nहिंदू नहीं हैं।\nहिंदू नहीं हैं।\nहिंदू नहीं हैं।",
+  "claim": "The message claims that women are not men and that Hinduism is not about being Hindu but about creating oneself.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_hi_social_post_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:41+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"मनी गुरु \\n@moneyguru_official · 2 घंटे\\nआज ₹10,000 लगाइए और सिर्फ़ 30 दिन में ₹1,00,000 पाइए। सरकार से रजिस्टर्ड कंपनी, 100% गारंटीड रिटर्न। सिर्फ़ 50 स्लॉट बचे हैं। हमारे एजेंट से WhatsApp पर संपर्क करें।\\n12K\\n4.3K\\n892\",\n  \"claim\": \"Investing 10,000 rupees today will guarantee a return of 100,000 rupees in just 30 days with a government-registered company.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 170,
+  "total_tokens": 1411,
+  "cost": 0.0007973,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007973,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.000425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007973,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु \n@moneyguru_official · 2 घंटे\nआज ₹10,000 लगाइए और सिर्फ़ 30 दिन में ₹1,00,000 पाइए। सरकार से रजिस्टर्ड कंपनी, 100% गारंटीड रिटर्न। सिर्फ़ 50 स्लॉट बचे हैं। हमारे एजेंट से WhatsApp पर संपर्क करें।\n12K\n4.3K\n892",
+  "claim": "Investing 10,000 rupees today will guarantee a return of 100,000 rupees in just 30 days with a government-registered company.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

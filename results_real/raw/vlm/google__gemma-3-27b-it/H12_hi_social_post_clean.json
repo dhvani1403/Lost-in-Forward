@@ -1,0 +1,44 @@
+{
+ "image_id": "H12_hi_social_post_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:08+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"हेल्थ टिप्स डेली 🔵\\n@healthtips_daily · 2 घंटे\\n3 दिन सिर्फ पानी पीजिए, शरीर से सारे टॉक्सिन, कोलेस्ट्रॉल और\\nकैंसर सेल तक बाहर निकल जाएँगे।\\nइसी खोज के लिए एक जापानी वैज्ञानिक को नोबेल पुरस्कार मिला\\nथा।\",\n  \"claim\": \"Drinking only water for three days will eliminate all toxins, cholesterol, and even cancer cells from the body, and a Japanese scientist won a Nobel Prize for this discovery.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 140,
+  "total_tokens": 577,
+  "cost": 8.604e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.604e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 3.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.604e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्थ टिप्स डेली 🔵\n@healthtips_daily · 2 घंटे\n3 दिन सिर्फ पानी पीजिए, शरीर से सारे टॉक्सिन, कोलेस्ट्रॉल और\nकैंसर सेल तक बाहर निकल जाएँगे।\nइसी खोज के लिए एक जापानी वैज्ञानिक को नोबेल पुरस्कार मिला\nथा।",
+  "claim": "Drinking only water for three days will eliminate all toxins, cholesterol, and even cancer cells from the body, and a Japanese scientist won a Nobel Prize for this discovery.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

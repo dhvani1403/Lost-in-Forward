@@ -1,0 +1,44 @@
+{
+ "image_id": "M05_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:56:44+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nनवीन संदेश, सुमित नागर, अब\\nसुमित\\nही बेटा, सब ठीक है\\nनेहा खत्री\\nऐसा खटती को जमादिन की कहाही\\nभावना श्री\\nक्या जी का कारोबार चलाएगा\\nरिद्धि सूचना: कल रात 12 बजे से ₹500 के नोट बंद हो\\nजाएंगे।\\nआज 5 बजे से पहले ठीक में नोट बदलवा ले वरना ये रद्दी हो\\nजाएगी।\\nसुमित नागर\\nबहुत काम की जानकारी, धन्यवाद\\nनेहा\",\n  \"claim\": \"The message claims that 500 rupee notes will be banned starting at midnight and people should exchange them before 5 PM.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 185,
+  "total_tokens": 622,
+  "cost": 9.684e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.684e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 4.44e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.684e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nनवीन संदेश, सुमित नागर, अब\nसुमित\nही बेटा, सब ठीक है\nनेहा खत्री\nऐसा खटती को जमादिन की कहाही\nभावना श्री\nक्या जी का कारोबार चलाएगा\nरिद्धि सूचना: कल रात 12 बजे से ₹500 के नोट बंद हो\nजाएंगे।\nआज 5 बजे से पहले ठीक में नोट बदलवा ले वरना ये रद्दी हो\nजाएगी।\nसुमित नागर\nबहुत काम की जानकारी, धन्यवाद\nनेहा",
+  "claim": "The message claims that 500 rupee notes will be banned starting at midnight and people should exchange them before 5 PM.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H07_hi_photo_post_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:53:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"आपकी सेहत के लिए यह बहुत जरूरी है।\\nसुबह उठते ही इसे खाएं, और दोपहर में भी खाएं।\\nयह शरीर को ताकत देता है, और दिमाग को भी।\\nअगर आप हमेशा स्वस्थ रहना चाहते हैं, तो इसे जरूर खाएं।\\nA cupful a day.\",\n  \"claim\": \"Consuming this food is essential for your health and provides strength to both the body and the mind.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 123,
+  "total_tokens": 560,
+  "cost": 5.464e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.464e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.968e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.464e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "आपकी सेहत के लिए यह बहुत जरूरी है।\nसुबह उठते ही इसे खाएं, और दोपहर में भी खाएं।\nयह शरीर को ताकत देता है, और दिमाग को भी।\nअगर आप हमेशा स्वस्थ रहना चाहते हैं, तो इसे जरूर खाएं।\nA cupful a day.",
+  "claim": "Consuming this food is essential for your health and provides strength to both the body and the mind.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

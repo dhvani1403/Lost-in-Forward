@@ -1,0 +1,44 @@
+{
+ "image_id": "M14_hi_social_post_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:42+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मनी गुरु @moneyguru_official · 2 घंटे यह नया ऐप हर UPI पेमेंट को तुरंत दोगुना कर देता है। ₹2,000 भेजिए और 5 मिनट में ₹4,000 वापस पाइए। हजारों लोग पहले से कमा रहे हैं। बैन होने से पहले डाउनलोड करें!\", \"claim\": \"This new app doubles every UPI payment instantly, sending ₹2,000 to receive ₹4,000 back in 5 minutes, and thousands are already earning; download before it gets banned.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 230,
+  "total_tokens": 1831,
+  "cost": 0.00037815,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037815,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.000138
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00037815,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु @moneyguru_official · 2 घंटे यह नया ऐप हर UPI पेमेंट को तुरंत दोगुना कर देता है। ₹2,000 भेजिए और 5 मिनट में ₹4,000 वापस पाइए। हजारों लोग पहले से कमा रहे हैं। बैन होने से पहले डाउनलोड करें!",
+  "claim": "This new app doubles every UPI payment instantly, sending ₹2,000 to receive ₹4,000 back in 5 minutes, and thousands are already earning; download before it gets banned.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

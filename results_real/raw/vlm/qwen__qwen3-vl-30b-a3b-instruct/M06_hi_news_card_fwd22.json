@@ -1,0 +1,44 @@
+{
+ "image_id": "M06_hi_news_card_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:52+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"केंद्र की तरफ से आ रही खबरों के अनुसार, टेलीग्राम पर फैल रही वीडियो सुरक्षा खतरे का है। यह वीडियो टेलीग्राम पर फैल रही है। इसके बारे में जानकारी देने के लिए टेलीग्राम ने अपने उपयोगकर्ताओं को एक नोटिफिकेशन भेजा है।\", \"claim\": \"A notification was sent to Telegram users about a video spreading on Telegram that poses a security threat.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 244,
+  "total_tokens": 481,
+  "cost": 0.00018195,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018195,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018195,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "केंद्र की तरफ से आ रही खबरों के अनुसार, टेलीग्राम पर फैल रही वीडियो सुरक्षा खतरे का है। यह वीडियो टेलीग्राम पर फैल रही है। इसके बारे में जानकारी देने के लिए टेलीग्राम ने अपने उपयोगकर्ताओं को एक नोटिफिकेशन भेजा है।",
+  "claim": "A notification was sent to Telegram users about a video spreading on Telegram that poses a security threat.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

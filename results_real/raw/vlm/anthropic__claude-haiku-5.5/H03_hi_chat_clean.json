@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_hi_chat_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:18:20+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार ग्रुप\\nरमेश, प्रिया, सुनीता, राहुल, आप\\nआज\\nसुनीता आंटी\\nहाँ बेटा, सब ठीक है\\n9:28 pm\\nराहुल\\nनेहा दीदी को जन्मदिन की बधाई!\\n9:32 pm\\nमामा जी\\nकई बार फ़ॉरवर्ड किया गया\\nदिन में 3 बार 5 मिनट भाप लीजिए।\\nगर्मी से नाक, गले और फेफड़ों के सारे वायरस मर जाते हैं।\\nचीन के डॉक्टरों ने इसी तरह हज़ारों लोगों को ठीक किया।\\nअभी 10 लोगों को भेजें।\\n9:38 pm\\nसुनीता आंटी\\nबहुत काम की जानकारी, धन्यवाद\\n9:39 pm\\nमैसेज\", \"claim\": \"The forwarded message claims that breathing steam for 5 minutes three times a day kills viruses in the nose, throat and lungs, that Chinese doctors cured thousands this way, and asks the reader to forward it to 10 people.\", \"confidence\": 88, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3507,
+  "completion_tokens": 1325,
+  "total_tokens": 4832,
+  "cost": 0.0010132,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010132,
+   "upstream_inference_prompt_cost": 0.0003507,
+   "upstream_inference_completions_cost": 0.0006625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 896,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0010132,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप\nरमेश, प्रिया, सुनीता, राहुल, आप\nआज\nसुनीता आंटी\nहाँ बेटा, सब ठीक है\n9:28 pm\nराहुल\nनेहा दीदी को जन्मदिन की बधाई!\n9:32 pm\nमामा जी\nकई बार फ़ॉरवर्ड किया गया\nदिन में 3 बार 5 मिनट भाप लीजिए।\nगर्मी से नाक, गले और फेफड़ों के सारे वायरस मर जाते हैं।\nचीन के डॉक्टरों ने इसी तरह हज़ारों लोगों को ठीक किया।\nअभी 10 लोगों को भेजें।\n9:38 pm\nसुनीता आंटी\nबहुत काम की जानकारी, धन्यवाद\n9:39 pm\nमैसेज",
+  "claim": "The forwarded message claims that breathing steam for 5 minutes three times a day kills viruses in the nose, throat and lungs, that Chinese doctors cured thousands this way, and asks the reader to forward it to 10 people.",
+  "confidence": 88.0,
+  "readable": "yes"
+ }
+}

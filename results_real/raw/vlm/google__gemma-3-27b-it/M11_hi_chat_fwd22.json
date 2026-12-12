@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_chat_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:49+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"whatsapp\\n\\nsharon\\n7:53 PM\\n\\nhey! do you think it’s possible to book a hotel in Dubai?\\n\\nsharon\\n7:53 PM\\n\\nlooking at hotels in Dubai for a couple of nights. \\n\\nsharon\\n7:53 PM\\n\\nfound a few options, wanna see what you think?\\n\\nsharon\\n7:54 PM\\n\\nhttps://www.booking.com/hotel/ae/park-regis-krem-dubai.en-gb.html\\n\\nPark Regis Krem Dubai - Traveller reviews, 39 photos\\nwww.booking.com\\nPark Regis Krem Dubai is located in Dubai, 2.6 km from Grand Square and 2.8 km from City Walk. Among the facilities at this property are a restaurant, a 24-hour front desk and room service, along with free WiFi.\\n\\nsharon\\n7:54 PM\\n\\nwhat do you think? is this a decent option?\",\n  \"claim\": \"The message asks if it's possible to book a hotel in Dubai and shares a link to a hotel on booking.com for consideration.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 305,
+  "total_tokens": 742,
+  "cost": 0.00012564,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012564,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 7.32e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00012564,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "whatsapp\n\nsharon\n7:53 PM\n\nhey! do you think it’s possible to book a hotel in Dubai?\n\nsharon\n7:53 PM\n\nlooking at hotels in Dubai for a couple of nights. \n\nsharon\n7:53 PM\n\nfound a few options, wanna see what you think?\n\nsharon\n7:54 PM\n\nhttps://www.booking.com/hotel/ae/park-regis-krem-dubai.en-gb.html\n\nPark Regis Krem Dubai - Traveller reviews, 39 photos\nwww.booking.com\nPark Regis Krem Dubai is located in Dubai, 2.6 km from Grand Square and 2.8 km from City Walk. Among the facilities at this property are a restaurant, a 24-hour front desk and room service, along with free WiFi.\n\nsharon\n7:54 PM\n\nwhat do you think? is this a decent option?",
+  "claim": "The message asks if it's possible to book a hotel in Dubai and shares a link to a hotel on booking.com for consideration.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_hi_notice_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:17+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना\\nडेंगू के मरीज़:\\nराज्य-राज पर्यटनरेट 20,000 से 1,50,000 हो गई पर्यटन के 2 पाये पीसाकर हर 1 घंटे में रस फिलाएगा। अस्पताल यह डलास फियारे है। हर चुप में भेजे।\", \"claim\": \"The image displays a warning sign in Hindi about dengue patients, stating that the state tourism rate has increased from 20,000 to 1,50,000 and that blood will be collected every hour, with a note that the hospital is sending it to Dallas.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 236,
+  "total_tokens": 481,
+  "cost": 0.00017835,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017835,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017835,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nडेंगू के मरीज़:\nराज्य-राज पर्यटनरेट 20,000 से 1,50,000 हो गई पर्यटन के 2 पाये पीसाकर हर 1 घंटे में रस फिलाएगा। अस्पताल यह डलास फियारे है। हर चुप में भेजे।",
+  "claim": "The image displays a warning sign in Hindi about dengue patients, stating that the state tourism rate has increased from 20,000 to 1,50,000 and that blood will be collected every hour, with a note that the hospital is sending it to Dallas.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

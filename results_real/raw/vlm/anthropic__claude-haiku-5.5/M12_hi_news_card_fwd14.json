@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_hi_news_card_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:37:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़ लाइव फ्री लैपटॉप योजना 2026: 18 से 25 साल के हर ग्रेजुएट को सरकार की तरफ़ से मुफ़्त लैपटॉप मिलेगा। वेबसाइट बंद होने से पहले रजिस्टर करें। सिर्फ 2 दिन बाकी! ब्रेकिंग ब्रेकिंग न्यूज़ - बड़ी ख़बर - जल्दी करें\", \"claim\": \"The government is giving free laptops to all graduates aged 18 to 25 in 2026, and people must register within 2 days before the website closes.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 312,
+  "completion_tokens": 726,
+  "total_tokens": 1038,
+  "cost": 0.0003942,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003942,
+   "upstream_inference_prompt_cost": 3.12e-05,
+   "upstream_inference_completions_cost": 0.000363
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 472,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003942,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ लाइव फ्री लैपटॉप योजना 2026: 18 से 25 साल के हर ग्रेजुएट को सरकार की तरफ़ से मुफ़्त लैपटॉप मिलेगा। वेबसाइट बंद होने से पहले रजिस्टर करें। सिर्फ 2 दिन बाकी! ब्रेकिंग ब्रेकिंग न्यूज़ - बड़ी ख़बर - जल्दी करें",
+  "claim": "The government is giving free laptops to all graduates aged 18 to 25 in 2026, and people must register within 2 days before the website closes.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

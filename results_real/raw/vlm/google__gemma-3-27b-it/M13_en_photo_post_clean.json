@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_en_photo_post_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:11+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"IMPORTANT MESSAGE\\n@daily_updates\\nDear consumer, your electricity will\\nbe cut tonight at 9:30 PM because\\nlast month’s bill is not updated.\\nPay ₹1,250 immediately to avoid\\ndisconnection. - Electricity Office\\nShare in all groups\",\n  \"claim\": \"The message claims that the recipient's electricity will be cut off tonight due to an unpaid bill and urges immediate payment.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 129,
+  "total_tokens": 566,
+  "cost": 5.56e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.56e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.064e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.56e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE\n@daily_updates\nDear consumer, your electricity will\nbe cut tonight at 9:30 PM because\nlast month’s bill is not updated.\nPay ₹1,250 immediately to avoid\ndisconnection. - Electricity Office\nShare in all groups",
+  "claim": "The message claims that the recipient's electricity will be cut off tonight due to an unpaid bill and urges immediate payment.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

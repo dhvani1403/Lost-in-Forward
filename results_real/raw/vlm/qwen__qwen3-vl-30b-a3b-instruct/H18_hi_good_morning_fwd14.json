@@ -1,0 +1,44 @@
+{
+ "image_id": "H18_hi_good_morning_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:11+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nहर रात दोनों आँखों में शुद्ध शहद की 1 बूँद डालिए।\\nनज़र डरानी तेज़ हो जाएगी कि नहीं महीने में चर्मा उतर जाएगा। आयुर्वेद का पूर्ण रहस्य।\", \"claim\": \"Applying one drop of pure honey in each eye every night will improve eyesight and remove wrinkles in a month, according to Ayurveda.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 194,
+  "total_tokens": 447,
+  "cost": 0.00015435,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015435,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015435,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nहर रात दोनों आँखों में शुद्ध शहद की 1 बूँद डालिए।\nनज़र डरानी तेज़ हो जाएगी कि नहीं महीने में चर्मा उतर जाएगा। आयुर्वेद का पूर्ण रहस्य।",
+  "claim": "Applying one drop of pure honey in each eye every night will improve eyesight and remove wrinkles in a month, according to Ayurveda.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

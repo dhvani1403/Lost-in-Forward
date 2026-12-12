@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_hi_photo_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:06:58+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जरूरी सूचना डेंगू के मरीज़: रात-रात खोलेलेस 20,000 से 1,50,000 हो गई। पानी के बूंद पर पॉस्कर हर दिन घंटे में रस खिलाए। अस्पताल यह ड्राइज चिपका है। हर घूप में भेजें। सभी खुश में भेजें\", \"claim\": \"Dengue patients should be given 20,000 to 1,50,000 drops of water per day, and they should be sent to the hospital in the sun.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 239,
+  "total_tokens": 492,
+  "cost": 0.00018135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018135,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001434
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018135,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना डेंगू के मरीज़: रात-रात खोलेलेस 20,000 से 1,50,000 हो गई। पानी के बूंद पर पॉस्कर हर दिन घंटे में रस खिलाए। अस्पताल यह ड्राइज चिपका है। हर घूप में भेजें। सभी खुश में भेजें",
+  "claim": "Dengue patients should be given 20,000 to 1,50,000 drops of water per day, and they should be sent to the hospital in the sun.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

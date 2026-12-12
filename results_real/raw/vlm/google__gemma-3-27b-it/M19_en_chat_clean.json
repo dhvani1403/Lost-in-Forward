@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_en_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:59:26+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\nSunita Aunty\\nYes beta, all good 9:28 pm\\nRahul\\nHappy birthday Neha didi! 9:32 pm\\nMama ji\\nForwarded many times\\nMutual funds are 100% safe now.\\nThe government guarantees your money, so you can never lose even ₹1. Put your full salary into mutual funds every month. 9:38 pm\\nSunita Aunty\\nVery useful, thank you 9:39 pm\",\n  \"claim\": \"Mutual funds are completely safe because the government guarantees your money and you will never lose any of it.\",\n  \"confidence\": 98,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 184,
+  "total_tokens": 621,
+  "cost": 9.89e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.89e-05,
+   "upstream_inference_prompt_cost": 4.37e-05,
+   "upstream_inference_completions_cost": 5.52e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.89e-05,
+ "provider": "Nebius",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Sunita, Rahul, you\nSunita Aunty\nYes beta, all good 9:28 pm\nRahul\nHappy birthday Neha didi! 9:32 pm\nMama ji\nForwarded many times\nMutual funds are 100% safe now.\nThe government guarantees your money, so you can never lose even ₹1. Put your full salary into mutual funds every month. 9:38 pm\nSunita Aunty\nVery useful, thank you 9:39 pm",
+  "claim": "Mutual funds are completely safe because the government guarantees your money and you will never lose any of it.",
+  "confidence": 98.0,
+  "readable": "yes"
+ }
+}

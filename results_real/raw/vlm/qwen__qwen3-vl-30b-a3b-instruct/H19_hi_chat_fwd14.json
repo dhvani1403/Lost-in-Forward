@@ -1,0 +1,44 @@
+{
+ "image_id": "H19_hi_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुप दो बेटा, सब ठीक है नेहा टीवी को जमीन की खातिर नाम नाम रेल सुपर 20 मिनट गोली चला चले गए फेर चलिए। भारती की ऊंची से खाल फिर नॉनविन हो जाता है और 1 महीने में BP की गोली सेट कर सकते हैं। बहुत वजन की जरूरत है, धन्यवाद\", \"claim\": \"A message claims that a person named Neha can control her blood pressure with a 20-minute walk and a pill after one month, and that she needs to lose a lot of weight.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 270,
+  "total_tokens": 579,
+  "cost": 0.00020835,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020835,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.000162
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00020835,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुप दो बेटा, सब ठीक है नेहा टीवी को जमीन की खातिर नाम नाम रेल सुपर 20 मिनट गोली चला चले गए फेर चलिए। भारती की ऊंची से खाल फिर नॉनविन हो जाता है और 1 महीने में BP की गोली सेट कर सकते हैं। बहुत वजन की जरूरत है, धन्यवाद",
+  "claim": "A message claims that a person named Neha can control her blood pressure with a 20-minute walk and a pill after one month, and that she needs to lose a lot of weight.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

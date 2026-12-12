@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_en_news_card_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:37:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS LIVE Free laptop scheme 2026: every graduate between 18 and 25 years of age will get a free laptop from the government. Register before the website closes. Only 2 days left! BREAKING NEWS SHARE NOW\", \"claim\": \"The government is giving free laptops to graduates aged 18 to 25, but they must register on the website within 2 days before it closes.\", \"confidence\": 65, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 267,
+  "completion_tokens": 723,
+  "total_tokens": 990,
+  "cost": 0.0003882,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003882,
+   "upstream_inference_prompt_cost": 2.67e-05,
+   "upstream_inference_completions_cost": 0.0003615
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 570,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003882,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS LIVE Free laptop scheme 2026: every graduate between 18 and 25 years of age will get a free laptop from the government. Register before the website closes. Only 2 days left! BREAKING NEWS SHARE NOW",
+  "claim": "The government is giving free laptops to graduates aged 18 to 25, but they must register on the website within 2 days before it closes.",
+  "confidence": 65.0,
+  "readable": "yes"
+ }
+}

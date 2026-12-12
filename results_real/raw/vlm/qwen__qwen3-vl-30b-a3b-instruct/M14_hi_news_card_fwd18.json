@@ -1,0 +1,44 @@
+{
+ "image_id": "M14_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:45+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"वेकेशन न्यूज़ यह नया ऐप इस UP में पेमेंट को तुरंत दोगुना कर देता है। ₹2,000 बेटिंग और 5 मिनट में ₹4,000 कामा पाएं। इसका लोग पहले से काम है। ऐप होने से पहले डाउनलोड करें\", \"claim\": \"A new app in UP doubles payments instantly, allowing users to earn ₹4,000 from ₹2,000 betting within 5 minutes.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 207,
+  "total_tokens": 444,
+  "cost": 0.00015975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015975,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001242
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015975,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "वेकेशन न्यूज़ यह नया ऐप इस UP में पेमेंट को तुरंत दोगुना कर देता है। ₹2,000 बेटिंग और 5 मिनट में ₹4,000 कामा पाएं। इसका लोग पहले से काम है। ऐप होने से पहले डाउनलोड करें",
+  "claim": "A new app in UP doubles payments instantly, allowing users to earn ₹4,000 from ₹2,000 betting within 5 minutes.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

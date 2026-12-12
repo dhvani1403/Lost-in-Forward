@@ -1,0 +1,44 @@
+{
+ "image_id": "H07_hi_photo_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:03:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जरूरी सूचना\\nखाना खाने के बाद कभी ठंडा पानी मत पीजिए! इससे खाने का रेल जम जाता है, ऑटो में चिपक जाता है और कैंसर बन जाता है। इसकी जगह गुनगुना पानी पिए। बहुत जरूरी मेसेज, जरूर शेयर करें।\\nसही रूप में भेजें\", \"claim\": \"You should not drink cold water after eating because it causes food to solidify, stick in the stomach, and turn into cancer; instead, drink warm water.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 252,
+  "total_tokens": 505,
+  "cost": 0.00018915,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018915,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018915,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना\nखाना खाने के बाद कभी ठंडा पानी मत पीजिए! इससे खाने का रेल जम जाता है, ऑटो में चिपक जाता है और कैंसर बन जाता है। इसकी जगह गुनगुना पानी पिए। बहुत जरूरी मेसेज, जरूर शेयर करें।\nसही रूप में भेजें",
+  "claim": "You should not drink cold water after eating because it causes food to solidify, stick in the stomach, and turn into cancer; instead, drink warm water.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_en_good_morning_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:26:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning Drink 10 glasses of water before 10 AM and acidity will never come back in your life. This Japanese water therapy has cured 5 lakh people. Must read and forward.\", \"claim\": \"Drinking 10 glasses of water before 10 AM will permanently cure acidity, and a Japanese water therapy has cured 500,000 people, so the message should be forwarded.\", \"confidence\": 93, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2142,
+  "completion_tokens": 150,
+  "total_tokens": 2292,
+  "cost": 0.0002892,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002892,
+   "upstream_inference_prompt_cost": 0.0002142,
+   "upstream_inference_completions_cost": 7.5e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002892,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning Drink 10 glasses of water before 10 AM and acidity will never come back in your life. This Japanese water therapy has cured 5 lakh people. Must read and forward.",
+  "claim": "Drinking 10 glasses of water before 10 AM will permanently cure acidity, and a Japanese water therapy has cured 500,000 people, so the message should be forwarded.",
+  "confidence": 93.0,
+  "readable": "yes"
+ }
+}

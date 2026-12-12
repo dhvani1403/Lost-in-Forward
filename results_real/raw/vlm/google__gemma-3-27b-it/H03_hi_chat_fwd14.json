@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:52:42+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nनवीन संदेश, सुमित नागर द्वारा\\nसुमित नागर\\nही बेटा, सब ठीक है\\nनेहा दीदी को जन्मदिन की बधाई।\\nआज की बात\\nआज की बात क्या रही ऐसी ऐसी?\\nदिन में 3 बार 5 मिनट भाप लीजिए।\\nनाक से नाक, गले और फेफड़ों के सारे रास्ते साफ़ हो जाते हैं।\\nअब के डॉक्टरों ने इसी तरह हमारी लोगों को ठीक किया।\\nसभी 10 लोगों को भेजें।\\nसुमित नागर\\nबहुत काम की जानकारी, धन्यवाद\\nनीचे\",\n  \"claim\": \"Taking steam three times a day for five minutes can clear the nose, throat, and lungs, and doctors are using this method to treat people.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 193,
+  "total_tokens": 630,
+  "cost": 6.584e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.584e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 3.088e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 6.584e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nनवीन संदेश, सुमित नागर द्वारा\nसुमित नागर\nही बेटा, सब ठीक है\nनेहा दीदी को जन्मदिन की बधाई।\nआज की बात\nआज की बात क्या रही ऐसी ऐसी?\nदिन में 3 बार 5 मिनट भाप लीजिए।\nनाक से नाक, गले और फेफड़ों के सारे रास्ते साफ़ हो जाते हैं।\nअब के डॉक्टरों ने इसी तरह हमारी लोगों को ठीक किया।\nसभी 10 लोगों को भेजें।\nसुमित नागर\nबहुत काम की जानकारी, धन्यवाद\nनीचे",
+  "claim": "Taking steam three times a day for five minutes can clear the nose, throat, and lungs, and doctors are using this method to treat people.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

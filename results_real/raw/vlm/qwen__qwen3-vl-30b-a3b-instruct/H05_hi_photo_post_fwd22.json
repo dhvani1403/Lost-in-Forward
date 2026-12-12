@@ -1,0 +1,44 @@
+{
+ "image_id": "H05_hi_photo_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:02:00+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मानव जीवन अमूल्य है। अगर आप इस वीडियो के अंत तक देखेंगे तो आपको यह बात और भी ज्यादा समझ में आएगी। आपके जीवन में जो भी बातें हो रही हैं, वे आपके लिए अच्छी हैं। आपके जीवन में जो भी बातें हो रही हैं, वे आपके लिए अच्छी हैं।\", \"claim\": \"The message claims that human life is invaluable and that everything happening in your life is good for you.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 257,
+  "total_tokens": 502,
+  "cost": 0.00019095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019095,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001542
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00019095,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "मानव जीवन अमूल्य है। अगर आप इस वीडियो के अंत तक देखेंगे तो आपको यह बात और भी ज्यादा समझ में आएगी। आपके जीवन में जो भी बातें हो रही हैं, वे आपके लिए अच्छी हैं। आपके जीवन में जो भी बातें हो रही हैं, वे आपके लिए अच्छी हैं।",
+  "claim": "The message claims that human life is invaluable and that everything happening in your life is good for you.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H05_en_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:58+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"9:41\\nFamily Group\\nkameth, Priya, Sunda, Kahd, you\\nToday\\nSunita Aunty\\nYes beta, all good\\nRahul\\nHappy birthday Neha didi!\\nMama ji\\nForwarded many times\\nWARNING for parents: a WHO report says children who use mobile phones for more than 1 hour a day get brain cancer by the age of 15. Keep phones away from kids. Forward to all parents.\\nSunita Aunty\\nVery useful, thank you\\nMessage\", \"claim\": \"A WHO report claims that children who use mobile phones for more than an hour a day can get brain cancer by age 15, and the message urges parents to keep phones away from kids and forward the warning.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 184,
+  "total_tokens": 493,
+  "cost": 0.00015675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015675,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0001104
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015675,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41\nFamily Group\nkameth, Priya, Sunda, Kahd, you\nToday\nSunita Aunty\nYes beta, all good\nRahul\nHappy birthday Neha didi!\nMama ji\nForwarded many times\nWARNING for parents: a WHO report says children who use mobile phones for more than 1 hour a day get brain cancer by the age of 15. Keep phones away from kids. Forward to all parents.\nSunita Aunty\nVery useful, thank you\nMessage",
+  "claim": "A WHO report claims that children who use mobile phones for more than an hour a day can get brain cancer by age 15, and the message urges parents to keep phones away from kids and forward the warning.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

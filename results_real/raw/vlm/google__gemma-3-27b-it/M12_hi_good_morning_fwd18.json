@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_hi_good_morning_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:52+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात\\nकी लैपटॉप योजना 2024\\n40 लाख के हर ग्रेजुएट को सरकार की तरफ\\nसे मुफ्त लैपटॉप मिलेगा। वेबसाइट पर होने के\\nपश्चात रजिस्टर करें। सिर्फ 12 दिन बाकी\",\n  \"claim\": \"The government will provide a free laptop to every graduate, and registration is open for a limited time.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 108,
+  "total_tokens": 545,
+  "cost": 7.844e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.844e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 4.86e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.844e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nकी लैपटॉप योजना 2024\n40 लाख के हर ग्रेजुएट को सरकार की तरफ\nसे मुफ्त लैपटॉप मिलेगा। वेबसाइट पर होने के\nपश्चात रजिस्टर करें। सिर्फ 12 दिन बाकी",
+  "claim": "The government will provide a free laptop to every graduate, and registration is open for a limited time.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

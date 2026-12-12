@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"की तैयारी शुरू 2026 तक देश के अग्रणी विश्वविद्यालयों को एक नए तरीके से शुरू करने के लिए विश्वविद्यालय और डॉक्टर के नाम के लिए रिक्तियां खोली गई हैं। 2 दिन बाद\", \"claim\": \"The message claims that preparations have started for 2026, with new positions being opened for university and doctor names at leading universities in the country.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 209,
+  "total_tokens": 454,
+  "cost": 0.00016215,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016215,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001254
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016215,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "की तैयारी शुरू 2026 तक देश के अग्रणी विश्वविद्यालयों को एक नए तरीके से शुरू करने के लिए विश्वविद्यालय और डॉक्टर के नाम के लिए रिक्तियां खोली गई हैं। 2 दिन बाद",
+  "claim": "The message claims that preparations have started for 2026, with new positions being opened for university and doctor names at leading universities in the country.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M07_en_chat_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n\"text\": \"9:41\\n4G 78%\\n< Family Group\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nCongratulations!\\nYour mobile number has won ₹25,00,000 in\\nthe National Lucky Draw. To receive the prize\\nmoney in your account, tell our officer the\\n6-digit OTP you just received.\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\\nMessage\",\n\"claim\": \"Your mobile number has won ₹25,00,000 in the National Lucky Draw.\",\n\"confidence\": 100,\n\"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 217,
+  "total_tokens": 1463,
+  "cost": 0.0009163,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009163,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.0005425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0009163,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41\n4G 78%\n< Family Group\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nCongratulations!\nYour mobile number has won ₹25,00,000 in\nthe National Lucky Draw. To receive the prize\nmoney in your account, tell our officer the\n6-digit OTP you just received.\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm\nMessage",
+  "claim": "Your mobile number has won ₹25,00,000 in the National Lucky Draw.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

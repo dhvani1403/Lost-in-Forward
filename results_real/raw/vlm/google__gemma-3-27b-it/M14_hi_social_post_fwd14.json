@@ -1,0 +1,44 @@
+{
+ "image_id": "M14_hi_social_post_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:28+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"मनी गुरु\\n@moneyguru_official : 2 घंटे\\nबढ़ रहा ऐप UPI पेमेंट तुरंत दोगुना कर देता है!\\n₹2,000 मिलते और 5 मिनट में ₹4,000 वापस पाइए। हजारों लोग\\nपहले से कमा रहे हैं। कैसे होने से पहले डाउनलोड करें!\",\n  \"claim\": \"This app claims to double your UPI payment instantly and allow you to get back ₹4,000 after receiving ₹2,000.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 136,
+  "total_tokens": 573,
+  "cost": 8.508e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.508e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 3.264e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.508e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु\n@moneyguru_official : 2 घंटे\nबढ़ रहा ऐप UPI पेमेंट तुरंत दोगुना कर देता है!\n₹2,000 मिलते और 5 मिनट में ₹4,000 वापस पाइए। हजारों लोग\nपहले से कमा रहे हैं। कैसे होने से पहले डाउनलोड करें!",
+  "claim": "This app claims to double your UPI payment instantly and allow you to get back ₹4,000 after receiving ₹2,000.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

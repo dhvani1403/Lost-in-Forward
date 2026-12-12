@@ -1,0 +1,44 @@
+{
+ "image_id": "M03_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:56:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nसीमित समय, सीमित सदस्य है\\n\\nकुलिश जोशी\\nही देता, सब ठीक है 9:24 PM\\n\\nनेहा खत्री को जन्मदिन की बधाई!\\n\\nकुलिश जोशी\\nक्या हाल है परिवारिक मित्रों सब\\n\\n9:24 PM\\n\\nबड़ी घोषणा! नई स्वरोजगारशिप योजना के तहत केंद्र\\nसरकार कक्षा 9 से 12 के हर पात्र को ₹5,000 दे रही है!\\nआवेदन की आखिरी तारीख 31 दिसंबर है। सभी छात्रों को\\n\\nकुलिश जोशी\\nबहुत काम की जानकारी, धन्यवाद\\n\\nनेहा\",\n  \"claim\": \"The central government is providing 5,000 rupees to every eligible student from class 9 to 12 under a new self-employment scheme, with the application deadline being December 31st.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 226,
+  "total_tokens": 663,
+  "cost": 7.112e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.112e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 3.616e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.112e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nसीमित समय, सीमित सदस्य है\n\nकुलिश जोशी\nही देता, सब ठीक है 9:24 PM\n\nनेहा खत्री को जन्मदिन की बधाई!\n\nकुलिश जोशी\nक्या हाल है परिवारिक मित्रों सब\n\n9:24 PM\n\nबड़ी घोषणा! नई स्वरोजगारशिप योजना के तहत केंद्र\nसरकार कक्षा 9 से 12 के हर पात्र को ₹5,000 दे रही है!\nआवेदन की आखिरी तारीख 31 दिसंबर है। सभी छात्रों को\n\nकुलिश जोशी\nबहुत काम की जानकारी, धन्यवाद\n\nनेहा",
+  "claim": "The central government is providing 5,000 rupees to every eligible student from class 9 to 12 under a new self-employment scheme, with the application deadline being December 31st.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_hi_good_morning_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:58+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"कुछ भारत\\nअपने आपको अमेरिका और चीन के बीच दुनिया के सबसे बड़े अर्थव्यवस्था के रूप में देखता है, और यह भी देखता है कि अमेरिका और चीन के बीच एक बड़ा युद्ध हो सकता है।\", \"claim\": \"India sees itself as the world's largest economy between America and China, and also sees a major war between America and China.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 206,
+  "total_tokens": 451,
+  "cost": 0.00016035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016035,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001236
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016035,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "कुछ भारत\nअपने आपको अमेरिका और चीन के बीच दुनिया के सबसे बड़े अर्थव्यवस्था के रूप में देखता है, और यह भी देखता है कि अमेरिका और चीन के बीच एक बड़ा युद्ध हो सकता है।",
+  "claim": "India sees itself as the world's largest economy between America and China, and also sees a major war between America and China.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_en_chat_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:42:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"9:41\\nFamily Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\nRahul\\nHappy birthday Neha didi!\\nMama ji\\nForwarded many times\\nMutual funds are 100% safe now.\\nThe government guarantees your money, so you can never lose even ₹1. Put your full salary into mutual funds every month.\\nSunita Aunty\\nVery useful, thank you\\nMessage\", \"claim\": \"Mutual funds are 100% safe because the government guarantees your money, so you should put your full salary into them every month.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 411,
+  "completion_tokens": 807,
+  "total_tokens": 1218,
+  "cost": 0.0004446,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004446,
+   "upstream_inference_prompt_cost": 4.11e-05,
+   "upstream_inference_completions_cost": 0.0004035
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 572,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004446,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41\nFamily Group ❤️\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\nRahul\nHappy birthday Neha didi!\nMama ji\nForwarded many times\nMutual funds are 100% safe now.\nThe government guarantees your money, so you can never lose even ₹1. Put your full salary into mutual funds every month.\nSunita Aunty\nVery useful, thank you\nMessage",
+  "claim": "Mutual funds are 100% safe because the government guarantees your money, so you should put your full salary into them every month.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

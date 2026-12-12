@@ -1,0 +1,44 @@
+{
+ "image_id": "M10_en_good_morning_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Good Morning\\nWork from home:\\nearn ₹50,000 a month just by liking YouTube videos. ₹150 for every like, paid daily to your UPI. Housewives and students can join. No investment needed.\",\n  \"claim\": \"You can earn ₹50,000 a month from home by getting paid ₹150 per like for liking YouTube videos, with no investment required.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 120,
+  "total_tokens": 1361,
+  "cost": 0.0006723,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006723,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.0003
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006723,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nWork from home:\nearn ₹50,000 a month just by liking YouTube videos. ₹150 for every like, paid daily to your UPI. Housewives and students can join. No investment needed.",
+  "claim": "You can earn ₹50,000 a month from home by getting paid ₹150 per like for liking YouTube videos, with no investment required.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M06_en_news_card_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:56:46+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"🚨 BREAKING NEWS 🚨\\ninsider money\\nthis small company’s share will give\\n300% returns in 2 months. Big inventory\\nare already buying it quickly join our\\ninvestment group to get the same before\\nthe price goes up\",\n  \"claim\": \"A small company's stock is predicted to increase by 300% in two months, and people are encouraged to join an investment group to profit from it.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 132,
+  "total_tokens": 569,
+  "cost": 8.924e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.924e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.94e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.924e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "🚨 BREAKING NEWS 🚨\ninsider money\nthis small company’s share will give\n300% returns in 2 months. Big inventory\nare already buying it quickly join our\ninvestment group to get the same before\nthe price goes up",
+  "claim": "A small company's stock is predicted to increase by 300% in two months, and people are encouraged to join an investment group to profit from it.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

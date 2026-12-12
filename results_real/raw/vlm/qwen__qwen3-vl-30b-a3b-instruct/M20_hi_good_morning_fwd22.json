@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_hi_good_morning_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nनए फोनों के फुट में बैटरी और अपडेट\\nकरने के बाद भी फोन जल्दी गर्म हो जाता है।\\nअगर आपके पास ऐसा फोन है तो इसे ऑफ कर दें और\\nफिर फोन चालू करें। यह फोन को ठंडा कर देगा।\", \"claim\": \"New phones overheat quickly even after battery and update, and turning the phone off and on again will cool it down.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 213,
+  "total_tokens": 458,
+  "cost": 0.00016455,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016455,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001278
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016455,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nनए फोनों के फुट में बैटरी और अपडेट\nकरने के बाद भी फोन जल्दी गर्म हो जाता है।\nअगर आपके पास ऐसा फोन है तो इसे ऑफ कर दें और\nफिर फोन चालू करें। यह फोन को ठंडा कर देगा।",
+  "claim": "New phones overheat quickly even after battery and update, and turning the phone off and on again will cool it down.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

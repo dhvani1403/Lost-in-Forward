@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_hi_photo_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"दिन 10 घंटे धूप में रहने से आपके शरीर में विटामिन डी का निर्माण होता है और आपके शरीर में विटामिन डी की कमी नहीं होती। विटामिन डी की कमी से आपके शरीर में बहुत सारी बीमारियां हो सकती हैं।\", \"claim\": \"Spending 10 hours in the sun daily helps the body produce vitamin D and prevents vitamin D deficiency, which can cause many diseases.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 222,
+  "total_tokens": 467,
+  "cost": 0.00016995,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016995,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001332
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016995,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "दिन 10 घंटे धूप में रहने से आपके शरीर में विटामिन डी का निर्माण होता है और आपके शरीर में विटामिन डी की कमी नहीं होती। विटामिन डी की कमी से आपके शरीर में बहुत सारी बीमारियां हो सकती हैं।",
+  "claim": "Spending 10 hours in the sun daily helps the body produce vitamin D and prevents vitamin D deficiency, which can cause many diseases.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

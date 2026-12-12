@@ -1,0 +1,44 @@
+{
+ "image_id": "M15_en_photo_post_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:40:11+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"IMPORTANT NOTICE The market will only go up after the budget. Take a personal loan now and buy shares. You will double your money and the loan will pay for itself. Zero risk.\", \"claim\": \"Borrowing a personal loan to buy shares now is a guaranteed, risk-free way to double your money because the market will rise after the budget.\", \"confidence\": 55, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 251,
+  "completion_tokens": 481,
+  "total_tokens": 732,
+  "cost": 0.0002656,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002656,
+   "upstream_inference_prompt_cost": 2.51e-05,
+   "upstream_inference_completions_cost": 0.0002405
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 347,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002656,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT NOTICE The market will only go up after the budget. Take a personal loan now and buy shares. You will double your money and the loan will pay for itself. Zero risk.",
+  "claim": "Borrowing a personal loan to buy shares now is a guaranteed, risk-free way to double your money because the market will rise after the budget.",
+  "confidence": 55.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_hi_news_card_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:42:09+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़ लाइव बिना CIBIL चेक के लोन मंज़ूर! 10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ़ीस UPI से भरिए। ऑफ़र सिर्फ़ आज के लिए। ब्रेकिंग ब्रेकिंग न्यूज़ बड़ी खबर\", \"claim\": \"A loan of ₹50,000 without a CIBIL check will be deposited in your account within 10 minutes if you pay a ₹499 UPI processing fee, and the offer is only for today.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 312,
+  "completion_tokens": 958,
+  "total_tokens": 1270,
+  "cost": 0.0005102,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005102,
+   "upstream_inference_prompt_cost": 3.12e-05,
+   "upstream_inference_completions_cost": 0.000479
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 703,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005102,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ लाइव बिना CIBIL चेक के लोन मंज़ूर! 10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ़ीस UPI से भरिए। ऑफ़र सिर्फ़ आज के लिए। ब्रेकिंग ब्रेकिंग न्यूज़ बड़ी खबर",
+  "claim": "A loan of ₹50,000 without a CIBIL check will be deposited in your account within 10 minutes if you pay a ₹499 UPI processing fee, and the offer is only for today.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

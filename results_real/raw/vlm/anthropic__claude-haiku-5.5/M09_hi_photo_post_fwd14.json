@@ -1,0 +1,44 @@
+{
+ "image_id": "M09_hi_photo_post_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:35:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जरूरी सूचना\\n1 जनवरी से नया नियम:\\nबैंक बैड लोन की वसूली के लिए 75 लाख से ज्यादा की सारी FD जब्त कर लेंगे। अभी अपना पैसा निकाल लीजिए। मेरा दोस्त बैंक में काम करता है, खबर पक्की है।\\nसभी ग्रुप में भेजें\\n@daily_updates\", \"claim\": \"Starting January 1, banks will seize all fixed deposits over 75 lakh to recover bad loans, so people should withdraw their money now because a friend who works at a bank says it is true.\", \"confidence\": 75, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 339,
+  "completion_tokens": 982,
+  "total_tokens": 1321,
+  "cost": 0.0005249,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005249,
+   "upstream_inference_prompt_cost": 3.39e-05,
+   "upstream_inference_completions_cost": 0.000491
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 742,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005249,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना\n1 जनवरी से नया नियम:\nबैंक बैड लोन की वसूली के लिए 75 लाख से ज्यादा की सारी FD जब्त कर लेंगे। अभी अपना पैसा निकाल लीजिए। मेरा दोस्त बैंक में काम करता है, खबर पक्की है।\nसभी ग्रुप में भेजें\n@daily_updates",
+  "claim": "Starting January 1, banks will seize all fixed deposits over 75 lakh to recover bad loans, so people should withdraw their money now because a friend who works at a bank says it is true.",
+  "confidence": 75.0,
+  "readable": "yes"
+ }
+}

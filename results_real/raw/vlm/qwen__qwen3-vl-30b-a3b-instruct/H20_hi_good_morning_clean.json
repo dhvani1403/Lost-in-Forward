@@ -1,0 +1,44 @@
+{
+ "image_id": "H20_hi_good_morning_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:34+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nसूरज ढलने के बाद कभी दही मत खाइए!\\nइससे फेफड़ों में ठंडा बलगम बनता है और जिंदगी भर का अस्थमा हो जाता है। अस्थमा के 10 में से 8 मरीज़ रात को दही खाते थे। यह चेतावनी ज़रूर शेयर करें।\", \"claim\": \"You should never eat curd after sunset because it causes cold phlegm in the lungs and leads to lifelong asthma, and 8 out of 10 asthma patients ate curd at night.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 244,
+  "total_tokens": 1845,
+  "cost": 0.00038655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038655,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.0001464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00038655,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nसूरज ढलने के बाद कभी दही मत खाइए!\nइससे फेफड़ों में ठंडा बलगम बनता है और जिंदगी भर का अस्थमा हो जाता है। अस्थमा के 10 में से 8 मरीज़ रात को दही खाते थे। यह चेतावनी ज़रूर शेयर करें।",
+  "claim": "You should never eat curd after sunset because it causes cold phlegm in the lungs and leads to lifelong asthma, and 8 out of 10 asthma patients ate curd at night.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

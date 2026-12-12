@@ -1,0 +1,44 @@
+{
+ "image_id": "M07_hi_chat_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:34:19+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार ग्रुप ❤️\\nआज\\nसुमित जोशी\\nहाँ बेटा, सब ठीक है\\nराहुल\\nनेहा दीदी को जन्मदिन की बधाई!\\nबधाई हो! आपके मोबाइल नंबर ने नेशनल लकी ड्रॉ में ₹25,00,000 जीते हैं। इनाम की राशि अपने खाते में पाने के लिए अभी आपा 6 अंकों का OTP हमारे अधिकारी को बताइए।\\nसुमित जोशी\\nबहुत काम की जानकारी, धन्यवाद\", \"claim\": \"Your mobile number won ₹25,00,000 in a national lucky draw, and you must share your 6-digit OTP with their officer to receive the money, which is a scam.\", \"confidence\": 75, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 411,
+  "completion_tokens": 1181,
+  "total_tokens": 1592,
+  "cost": 0.0006316,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006316,
+   "upstream_inference_prompt_cost": 4.11e-05,
+   "upstream_inference_completions_cost": 0.0005905
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 877,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006316,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nआज\nसुमित जोशी\nहाँ बेटा, सब ठीक है\nराहुल\nनेहा दीदी को जन्मदिन की बधाई!\nबधाई हो! आपके मोबाइल नंबर ने नेशनल लकी ड्रॉ में ₹25,00,000 जीते हैं। इनाम की राशि अपने खाते में पाने के लिए अभी आपा 6 अंकों का OTP हमारे अधिकारी को बताइए।\nसुमित जोशी\nबहुत काम की जानकारी, धन्यवाद",
+  "claim": "Your mobile number won ₹25,00,000 in a national lucky draw, and you must share your 6-digit OTP with their officer to receive the money, which is a scam.",
+  "confidence": 75.0,
+  "readable": "yes"
+ }
+}

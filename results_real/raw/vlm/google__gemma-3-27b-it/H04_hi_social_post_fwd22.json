@@ -1,0 +1,44 @@
+{
+ "image_id": "H04_hi_social_post_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:52:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Emily Ratajkowski\\n@emilyratajkowski - Sep 26\\nwellness is only good until it’s so self serious it feels like everyone is scolding you for the things you want to enjoy. give me a fake tan & the 8pm glass of wine, it feels wayyyy better in my stomach tbh 🥂\",\n  \"claim\": \"Wellness culture can become overly serious and restrictive, and sometimes indulging in simple pleasures is more satisfying.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 131,
+  "total_tokens": 568,
+  "cost": 8.879e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.879e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.895e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.879e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Emily Ratajkowski\n@emilyratajkowski - Sep 26\nwellness is only good until it’s so self serious it feels like everyone is scolding you for the things you want to enjoy. give me a fake tan & the 8pm glass of wine, it feels wayyyy better in my stomach tbh 🥂",
+  "claim": "Wellness culture can become overly serious and restrictive, and sometimes indulging in simple pleasures is more satisfying.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

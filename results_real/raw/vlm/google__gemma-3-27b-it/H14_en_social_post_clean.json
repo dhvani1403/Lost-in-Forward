@@ -1,0 +1,44 @@
+{
+ "image_id": "H14_en_social_post_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:41+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Health Tips Daily\\n@healthtips_daily · 2h\\nPut a sliced onion in your child’s socks at night.\\nIt pulls the fever and germs out through the feet, and by morning the temperature is normal. Old remedy that really works!\",\n  \"claim\": \"Putting a sliced onion in a child's socks overnight will draw out fever and germs through their feet.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 115,
+  "total_tokens": 552,
+  "cost": 8.159e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.159e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.175e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.159e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Health Tips Daily\n@healthtips_daily · 2h\nPut a sliced onion in your child’s socks at night.\nIt pulls the fever and germs out through the feet, and by morning the temperature is normal. Old remedy that really works!",
+  "claim": "Putting a sliced onion in a child's socks overnight will draw out fever and germs through their feet.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

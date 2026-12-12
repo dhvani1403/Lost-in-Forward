@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_en_photo_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:58+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"IMPORTANT MESSAGE\\nIncome Tax Department:\\nyour refund of ₹15,490 has been approved but is pending. Send your bank account number and ATM PIN to this number within 24 hours to receive it.\\nShare in all groups\", \"claim\": \"The Income Tax Department is requesting individuals to send their bank account number and ATM PIN to receive an approved refund of ₹15,490 within 24 hours.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 109,
+  "total_tokens": 362,
+  "cost": 0.00010335,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010335,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 6.54e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010335,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE\nIncome Tax Department:\nyour refund of ₹15,490 has been approved but is pending. Send your bank account number and ATM PIN to this number within 24 hours to receive it.\nShare in all groups",
+  "claim": "The Income Tax Department is requesting individuals to send their bank account number and ATM PIN to receive an approved refund of ₹15,490 within 24 hours.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

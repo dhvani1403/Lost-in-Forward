@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_hi_photo_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:06:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"11 दिन में बालों का झड़ना 100% रोक दो जादुई नुस्खा जो आपके बालों को बढ़ाएगा और बालों के लिए बहुत अच्छा है। यह नुस्खा आपके बालों को बढ़ाएगा और बालों के लिए बहुत अच्छा है। आप इसे आज ही आजमाएं।\", \"claim\": \"A 11-day magical remedy that stops hair fall by 100% and promotes hair growth.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 232,
+  "total_tokens": 477,
+  "cost": 0.00017595,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017595,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001392
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017595,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "11 दिन में बालों का झड़ना 100% रोक दो जादुई नुस्खा जो आपके बालों को बढ़ाएगा और बालों के लिए बहुत अच्छा है। यह नुस्खा आपके बालों को बढ़ाएगा और बालों के लिए बहुत अच्छा है। आप इसे आज ही आजमाएं।",
+  "claim": "A 11-day magical remedy that stops hair fall by 100% and promotes hair growth.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

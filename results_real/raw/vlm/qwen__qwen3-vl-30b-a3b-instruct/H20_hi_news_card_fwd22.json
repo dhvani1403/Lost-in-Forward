@@ -1,0 +1,44 @@
+{
+ "image_id": "H20_hi_news_card_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:30+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मुर्गा खाने के बाद कभी दही ना खाना!\\nक्योंकि दही में जो लैक्टोबैसिलस होता है और जिसके आधार पर दही बनता है वह बैक्टीरिया बहुत ज्यादा गर्मी में जीवित नहीं रहता है। इसलिए अगर आप मुर्गा खाते हैं तो दही ना खाएं।\", \"claim\": \"You should not eat yogurt after eating chicken because the bacteria in yogurt cannot survive in high heat.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 244,
+  "total_tokens": 481,
+  "cost": 0.00018195,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018195,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018195,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "मुर्गा खाने के बाद कभी दही ना खाना!\nक्योंकि दही में जो लैक्टोबैसिलस होता है और जिसके आधार पर दही बनता है वह बैक्टीरिया बहुत ज्यादा गर्मी में जीवित नहीं रहता है। इसलिए अगर आप मुर्गा खाते हैं तो दही ना खाएं।",
+  "claim": "You should not eat yogurt after eating chicken because the bacteria in yogurt cannot survive in high heat.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

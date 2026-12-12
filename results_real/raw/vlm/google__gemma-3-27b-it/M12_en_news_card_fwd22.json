@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_en_news_card_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:49+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"BREAKING NEWS\\nfree laptop scheme 2023\\nevery graduate student of all 2nd & 3rd year of age will get a free laptop from the government. Register before the institute closes. Only 2 days left.\",\n  \"claim\": \"The message claims that every graduate student in their second or third year of study will receive a free laptop from the government.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 113,
+  "total_tokens": 550,
+  "cost": 7.956e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.956e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 2.712e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.956e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS\nfree laptop scheme 2023\nevery graduate student of all 2nd & 3rd year of age will get a free laptop from the government. Register before the institute closes. Only 2 days left.",
+  "claim": "The message claims that every graduate student in their second or third year of study will receive a free laptop from the government.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

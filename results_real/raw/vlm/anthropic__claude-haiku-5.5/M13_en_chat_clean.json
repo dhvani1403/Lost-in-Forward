@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_en_chat_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:38:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Sunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nDear consumer, your electricity will be cut tonight at 9:30 PM because last month's bill is not updated.\\nPay ₹1,250 immediately to avoid disconnection. - Electricity Office\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\\nMessage\", \"claim\": \"Your electricity will be cut tonight at 9:30 PM unless you immediately pay ₹1,250 for an outdated bill, according to the Electricity Office.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3507,
+  "completion_tokens": 258,
+  "total_tokens": 3765,
+  "cost": 0.0004797,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004797,
+   "upstream_inference_prompt_cost": 0.0003507,
+   "upstream_inference_completions_cost": 0.000129
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004797,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Sunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nDear consumer, your electricity will be cut tonight at 9:30 PM because last month's bill is not updated.\nPay ₹1,250 immediately to avoid disconnection. - Electricity Office\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm\nMessage",
+  "claim": "Your electricity will be cut tonight at 9:30 PM unless you immediately pay ₹1,250 for an outdated bill, according to the Electricity Office.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

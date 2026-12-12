@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_en_chat_fwd22",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group\\nFriday\\nHello Anila\\nI'm fairly all good\\n11:41\\nAnish\\nHappy birthday Bella's dad!\\n11:41\\nAbhi C\\n[Forwarded message]\\nFrom next Monday RBI will charge 1.1% fee on every UPI payment above ₹2,000.\\nWithdraw cash and shop using UPI to save money. Breaking news, Forward fast!\\n11:42\\nAnila Koka\\nVery apthe, thank you\\n11:47\",\n  \"claim\": \"RBI will charge a 1.1% fee on UPI payments above ₹2,000 starting next Monday.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 187,
+  "total_tokens": 1433,
+  "cost": 0.0008413,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008413,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.0004675
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0008413,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nFriday\nHello Anila\nI'm fairly all good\n11:41\nAnish\nHappy birthday Bella's dad!\n11:41\nAbhi C\n[Forwarded message]\nFrom next Monday RBI will charge 1.1% fee on every UPI payment above ₹2,000.\nWithdraw cash and shop using UPI to save money. Breaking news, Forward fast!\n11:42\nAnila Koka\nVery apthe, thank you\n11:47",
+  "claim": "RBI will charge a 1.1% fee on UPI payments above ₹2,000 starting next Monday.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

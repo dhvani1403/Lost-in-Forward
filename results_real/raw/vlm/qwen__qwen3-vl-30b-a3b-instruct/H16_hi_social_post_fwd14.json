@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_hi_social_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:50+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेल्प टिप्स डेली 2 मिनट सुबह 10 बजे से पहले 10 मिलाम गर्म पानी या लीची, फ्रिट्टी में दोबारा कभी एसिडिटी नहीं होगी। इस जापानी पॉटर बोरी में 5 लाख लोग ठीक हो चुके हैं। अगर पहले और अगर नहीं।\", \"claim\": \"Drinking 10 ml of warm water or leechi before 10 AM prevents acidity forever, and 5 lakh people in Japan have been cured by this Japanese potter's remedy.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 238,
+  "total_tokens": 491,
+  "cost": 0.00018075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018075,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001428
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018075,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्प टिप्स डेली 2 मिनट सुबह 10 बजे से पहले 10 मिलाम गर्म पानी या लीची, फ्रिट्टी में दोबारा कभी एसिडिटी नहीं होगी। इस जापानी पॉटर बोरी में 5 लाख लोग ठीक हो चुके हैं। अगर पहले और अगर नहीं।",
+  "claim": "Drinking 10 ml of warm water or leechi before 10 AM prevents acidity forever, and 5 lakh people in Japan have been cured by this Japanese potter's remedy.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

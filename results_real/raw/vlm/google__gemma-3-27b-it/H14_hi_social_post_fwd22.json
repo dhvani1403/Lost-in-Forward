@@ -1,0 +1,44 @@
+{
+ "image_id": "H14_hi_social_post_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:44+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"lol ok look at this if you get this you’re old. it is what it is but if you get this thing you need to get some glasses my friend. if you get it, hit retweet & like\",\n  \"claim\": \"If you can see what is in the image, you are not old and have good eyesight.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 101,
+  "total_tokens": 538,
+  "cost": 7.668e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.668e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 2.424e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.668e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "lol ok look at this if you get this you’re old. it is what it is but if you get this thing you need to get some glasses my friend. if you get it, hit retweet & like",
+  "claim": "If you can see what is in the image, you are not old and have good eyesight.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

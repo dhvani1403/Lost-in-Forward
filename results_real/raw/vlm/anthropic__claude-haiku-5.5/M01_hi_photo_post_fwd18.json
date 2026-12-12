@@ -1,0 +1,44 @@
+{
+ "image_id": "M01_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:30:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अति आवश्यक सूचना\\nप्रिय ग्राहक, आपका KYC अपडेट नहीं है\\nइसलिए आज शाम 5 बजे आपका बैंक खाता\\nबंद कर दिया जाएगा\\nतुरंत अपडेट करने के लिए अपना PAN नंबर रिप्लाई करें\\nबैंक पेपर\", \"claim\": \"The message claims the recipient's bank account will be closed today at 5 PM because their KYC is not updated, and asks them to reply with their PAN number to update it immediately.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 640,
+  "total_tokens": 919,
+  "cost": 0.0003479,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003479,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.00032
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 424,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003479,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "अति आवश्यक सूचना\nप्रिय ग्राहक, आपका KYC अपडेट नहीं है\nइसलिए आज शाम 5 बजे आपका बैंक खाता\nबंद कर दिया जाएगा\nतुरंत अपडेट करने के लिए अपना PAN नंबर रिप्लाई करें\nबैंक पेपर",
+  "claim": "The message claims the recipient's bank account will be closed today at 5 PM because their KYC is not updated, and asks them to reply with their PAN number to update it immediately.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

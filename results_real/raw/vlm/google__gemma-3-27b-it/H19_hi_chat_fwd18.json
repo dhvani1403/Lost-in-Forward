@@ -1,0 +1,44 @@
+{
+ "image_id": "H19_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ\\nਪਿੰਡ ਖੇੜਾ, ਪੋਸਟ ਆਫਿਸ ਬੱਸੀ ਪਠਾਣਾ\\nਰਾਮ ਸਿੰਘ\\nਇਸ ਫੋਟੋ ਦੀ ਸਚਾਈ ਕੀ ਹੈ ਗੁਰੂਜੀ?\\nਰਾਮ ਸਿੰਘ\\nਤੁਹਾਡੀ ਸੇਵਾ\\nਡੀ.ਪੀ. ਤੋਂ ਗੱਲਬਾਤ:\\nਇਹ ਫੋਟੋ 20 ਮਿੰਟਾਂ ਵਿੱਚ ਦੁਨੀਆਂ ਭਰ ਵਿੱਚ ਫੈਲ ਗਈ ਹੈ।\\nਸਚਾਈ ਕੀ ਹੈ? ਕੀ ਇਹ ਹੈ? ਕੀ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ? ਗੁਰੂਜੀ ਮੈਨੂੰ ਦੱਸੋ।\\nਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ\\nਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਦੀ ਸਚਾਈ, ਦੱਸੋ ਗੁਰੂਜੀ।\",\n  \"claim\": \"The message asks about the truth behind a photo that has quickly spread worldwide.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 232,
+  "total_tokens": 669,
+  "cost": 0.00013424,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013424,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 0.0001044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00013424,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ\nਪਿੰਡ ਖੇੜਾ, ਪੋਸਟ ਆਫਿਸ ਬੱਸੀ ਪਠਾਣਾ\nਰਾਮ ਸਿੰਘ\nਇਸ ਫੋਟੋ ਦੀ ਸਚਾਈ ਕੀ ਹੈ ਗੁਰੂਜੀ?\nਰਾਮ ਸਿੰਘ\nਤੁਹਾਡੀ ਸੇਵਾ\nਡੀ.ਪੀ. ਤੋਂ ਗੱਲਬਾਤ:\nਇਹ ਫੋਟੋ 20 ਮਿੰਟਾਂ ਵਿੱਚ ਦੁਨੀਆਂ ਭਰ ਵਿੱਚ ਫੈਲ ਗਈ ਹੈ।\nਸਚਾਈ ਕੀ ਹੈ? ਕੀ ਇਹ ਹੈ? ਕੀ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ? ਗੁਰੂਜੀ ਮੈਨੂੰ ਦੱਸੋ।\nਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ\nਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਦੀ ਸਚਾਈ, ਦੱਸੋ ਗੁਰੂਜੀ।",
+  "claim": "The message asks about the truth behind a photo that has quickly spread worldwide.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

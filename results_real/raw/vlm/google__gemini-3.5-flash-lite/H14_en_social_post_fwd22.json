@@ -1,0 +1,44 @@
+{
+ "image_id": "H14_en_social_post_fwd22",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:03+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Health Tips Daily @\\n@healthtipsdaily - 1h\\nPut a sliced onion in your feet before going to sleep.\\nIt pulls the heat and germs out through the feet, and\\nby morning the temperature is normal. And continue\\ntheir daily works!\",\n  \"claim\": \"Putting a sliced onion on your feet before going to sleep will pull out heat and germs to normalize your temperature.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 118,
+  "total_tokens": 1359,
+  "cost": 0.0006673,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006673,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.000295
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006673,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Health Tips Daily @\n@healthtipsdaily - 1h\nPut a sliced onion in your feet before going to sleep.\nIt pulls the heat and germs out through the feet, and\nby morning the temperature is normal. And continue\ntheir daily works!",
+  "claim": "Putting a sliced onion on your feet before going to sleep will pull out heat and germs to normalize your temperature.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

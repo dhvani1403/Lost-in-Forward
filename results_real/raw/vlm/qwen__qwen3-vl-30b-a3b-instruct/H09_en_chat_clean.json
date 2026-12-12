@@ -1,0 +1,44 @@
+{
+ "image_id": "H09_en_chat_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:04:12+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nRamesh, Priya, Sunita, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\nMothers please note:\\nsleeping with wet hair lets the cold enter the brain and causes pneumonia within 24 hours. A 12-year-old girl in Pune died this way. Tell your daughters.\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you\\n9:39 pm\", \"claim\": \"Sleeping with wet hair causes pneumonia and can be fatal, as illustrated by a reported death of a 12-year-old girl in Pune.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 186,
+  "total_tokens": 2841,
+  "cost": 0.00095595,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00095595,
+   "upstream_inference_prompt_cost": 0.00076995,
+   "upstream_inference_completions_cost": 0.000186
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00095595,
+ "provider": "SiliconFlow",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nRamesh, Priya, Sunita, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\nMothers please note:\nsleeping with wet hair lets the cold enter the brain and causes pneumonia within 24 hours. A 12-year-old girl in Pune died this way. Tell your daughters.\n9:38 pm\nSunita Aunty\nVery useful, thank you\n9:39 pm",
+  "claim": "Sleeping with wet hair causes pneumonia and can be fatal, as illustrated by a reported death of a 12-year-old girl in Pune.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

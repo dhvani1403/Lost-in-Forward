@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_en_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:59:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group\\nRamesh, Priya, Sunita, Rahul, you\\nSunita Aunty\\nYes beta, all good 9:28 pm\\nRahul\\nHappy birthday Neha didi! 9:32 pm\\nMama ji\\nForwarded many times\\nFrom next Monday RBI will charge 18% tax\\non every UPI payment above ₹2,000.\\nWithdraw cash and stop using UPI to save\\nmoney. Breaking news, forward fast!\\n9:38 pm\\nSunita Aunty\\nVery useful, thank you 9:39 pm\\nMessage\",\n  \"claim\": \"The Reserve Bank of India will charge an 18% tax on all UPI payments exceeding ₹2,000 starting next Monday.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 201,
+  "total_tokens": 638,
+  "cost": 0.00012029,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012029,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 9.045e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00012029,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nRamesh, Priya, Sunita, Rahul, you\nSunita Aunty\nYes beta, all good 9:28 pm\nRahul\nHappy birthday Neha didi! 9:32 pm\nMama ji\nForwarded many times\nFrom next Monday RBI will charge 18% tax\non every UPI payment above ₹2,000.\nWithdraw cash and stop using UPI to save\nmoney. Breaking news, forward fast!\n9:38 pm\nSunita Aunty\nVery useful, thank you 9:39 pm\nMessage",
+  "claim": "The Reserve Bank of India will charge an 18% tax on all UPI payments exceeding ₹2,000 starting next Monday.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

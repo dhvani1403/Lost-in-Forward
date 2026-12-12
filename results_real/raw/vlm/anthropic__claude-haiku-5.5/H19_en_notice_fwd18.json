@@ -1,0 +1,44 @@
+{
+ "image_id": "H19_en_notice_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:29:08+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"NOTICE\\nBP patients:\\nwalk barefoot on wet grass for 20 minutes every morning. The earth's energy brings blood pressure to normal and you can stop BP tablets in 1 month.\", \"claim\": \"Walking barefoot on wet grass for 20 minutes every morning normalizes blood pressure, so BP patients can stop taking their BP tablets within a month.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 446,
+  "total_tokens": 725,
+  "cost": 0.0002509,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002509,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.000223
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 294,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002509,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "NOTICE\nBP patients:\nwalk barefoot on wet grass for 20 minutes every morning. The earth's energy brings blood pressure to normal and you can stop BP tablets in 1 month.",
+  "claim": "Walking barefoot on wet grass for 20 minutes every morning normalizes blood pressure, so BP patients can stop taking their BP tablets within a month.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

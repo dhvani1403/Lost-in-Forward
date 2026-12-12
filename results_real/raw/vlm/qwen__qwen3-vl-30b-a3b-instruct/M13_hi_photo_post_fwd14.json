@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_hi_photo_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:34+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जरूरी सूचना विय उपभोक्ता, पिछले महीने का बिल अपडेट न होने के कारण आज रात 9:30 बजे आपकी बिजली कट दी जाएगी। कनेक्शन कटने से बचाने के लिए दुर्घटना ₹1,250 सामा करें - बिजली विभाग आपकी दुख में हैं।\", \"claim\": \"The electricity will be cut off at 9:30 PM tonight due to an unpaid bill, and a payment of ₹1,250 is required to prevent it.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 237,
+  "total_tokens": 490,
+  "cost": 0.00018015,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018015,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001422
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018015,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना विय उपभोक्ता, पिछले महीने का बिल अपडेट न होने के कारण आज रात 9:30 बजे आपकी बिजली कट दी जाएगी। कनेक्शन कटने से बचाने के लिए दुर्घटना ₹1,250 सामा करें - बिजली विभाग आपकी दुख में हैं।",
+  "claim": "The electricity will be cut off at 9:30 PM tonight due to an unpaid bill, and a payment of ₹1,250 is required to prevent it.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

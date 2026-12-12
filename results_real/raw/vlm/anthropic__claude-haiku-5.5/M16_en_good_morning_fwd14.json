@@ -1,0 +1,44 @@
+{
+ "image_id": "M16_en_good_morning_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:41:05+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning\\nImportant for policyholders:\\nif you pay your insurance premium by UPI, your claim will be rejected.\\nInsurance companies accept only cash or cheque. Share with all family members.\", \"claim\": \"Paying insurance premiums via UPI will cause your claim to be rejected, since insurance companies accept only cash or cheque.\", \"confidence\": 97, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 339,
+  "completion_tokens": 246,
+  "total_tokens": 585,
+  "cost": 0.0001569,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001569,
+   "upstream_inference_prompt_cost": 3.39e-05,
+   "upstream_inference_completions_cost": 0.000123
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 107,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001569,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nImportant for policyholders:\nif you pay your insurance premium by UPI, your claim will be rejected.\nInsurance companies accept only cash or cheque. Share with all family members.",
+  "claim": "Paying insurance premiums via UPI will cause your claim to be rejected, since insurance companies accept only cash or cheque.",
+  "confidence": 97.0,
+  "readable": "yes"
+ }
+}

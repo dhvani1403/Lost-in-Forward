@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_en_social_post_fwd18",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:16:00+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Money Guru @moneyguru_official - 3h Loan approved without a CIBIL check! Get ₹50,000 in your account in 10 minutes. Just pay a ₹499 processing fee by UPI to unlock your loan. Offer valid today only. 5K 4.5K 850\",\n  \"claim\": \"You can get a loan of ₹50,000 without a CIBIL check in 10 minutes by paying a ₹499 processing fee.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 142,
+  "total_tokens": 1383,
+  "cost": 0.0007273,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007273,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.000355
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007273,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "Money Guru @moneyguru_official - 3h Loan approved without a CIBIL check! Get ₹50,000 in your account in 10 minutes. Just pay a ₹499 processing fee by UPI to unlock your loan. Offer valid today only. 5K 4.5K 850",
+  "claim": "You can get a loan of ₹50,000 without a CIBIL check in 10 minutes by paying a ₹499 processing fee.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

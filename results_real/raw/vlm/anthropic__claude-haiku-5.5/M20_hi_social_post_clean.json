@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_hi_social_post_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:43:42+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मनी गुरु @moneyguru_official · 2 घंटे यह मैसेज 10 ग्रुप में भेजिए और आपके खाते में ₹1 करोड़ आ जाएँगे। जयपुर के एक आदमी ने ऐसा किया और 3 दिन में पैसा मिल गया। यह चेन मत तोड़िए! 12K 4.3K 892\", \"claim\": \"Forwarding this message to 10 groups will bring ₹1 crore into your bank account, as a man in Jaipur supposedly received money in 3 days after doing so.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2142,
+  "completion_tokens": 525,
+  "total_tokens": 2667,
+  "cost": 0.0004767,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004767,
+   "upstream_inference_prompt_cost": 0.0002142,
+   "upstream_inference_completions_cost": 0.0002625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 305,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004767,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु @moneyguru_official · 2 घंटे यह मैसेज 10 ग्रुप में भेजिए और आपके खाते में ₹1 करोड़ आ जाएँगे। जयपुर के एक आदमी ने ऐसा किया और 3 दिन में पैसा मिल गया। यह चेन मत तोड़िए! 12K 4.3K 892",
+  "claim": "Forwarding this message to 10 groups will bring ₹1 crore into your bank account, as a man in Jaipur supposedly received money in 3 days after doing so.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

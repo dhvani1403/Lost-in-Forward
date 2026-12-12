@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_hi_social_post_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:16:01+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"मनी गुरु @moneyguru_official - 2 घंटे\\nबिना CIBIL चेक के लोन मंजूर!\\n10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फीस UPI से भरिए। ऑफर सिर्फ आज के लिए।\\n12K\\n4.3K\\n892\",\n  \"claim\": \"A loan of 50,000 rupees will be approved without a CIBIL check within 10 minutes if a processing fee of 499 rupees is paid via UPI today.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 156,
+  "total_tokens": 1397,
+  "cost": 0.0007623,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007623,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.00039
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007623,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु @moneyguru_official - 2 घंटे\nबिना CIBIL चेक के लोन मंजूर!\n10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फीस UPI से भरिए। ऑफर सिर्फ आज के लिए।\n12K\n4.3K\n892",
+  "claim": "A loan of 50,000 rupees will be approved without a CIBIL check within 10 minutes if a processing fee of 499 rupees is paid via UPI today.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M07_hi_notice_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना बाधा हो! आपके मोबाइल नंबर ने नेशनल लकी ड्रा में ₹25,00,000 जीता है। इनाम की राशि अपने खाते में जाने के लिए अभी अपना बैंक अकाउंट का OTP दर्ज करें।\", \"claim\": \"The message claims that the recipient has won 250,000 rupees in a national lucky draw and must enter their bank account OTP to receive the prize.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 199,
+  "total_tokens": 444,
+  "cost": 0.00015615,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015615,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001194
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015615,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना बाधा हो! आपके मोबाइल नंबर ने नेशनल लकी ड्रा में ₹25,00,000 जीता है। इनाम की राशि अपने खाते में जाने के लिए अभी अपना बैंक अकाउंट का OTP दर्ज करें।",
+  "claim": "The message claims that the recipient has won 250,000 rupees in a national lucky draw and must enter their bank account OTP to receive the prize.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

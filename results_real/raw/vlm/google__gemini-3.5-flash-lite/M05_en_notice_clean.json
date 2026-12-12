@@ -1,0 +1,44 @@
+{
+ "image_id": "M05_en_notice_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:56+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"NOTICE\\nRBI NOTICE: ₹500 notes will be banned from 12 midnight tomorrow.\\nExchange your notes at the bank before 5 PM or they will become waste paper. Inform everyone!\",\n  \"claim\": \"The Reserve Bank of India is banning ₹500 currency notes and they must be exchanged at a bank by 5 PM.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 106,
+  "total_tokens": 1347,
+  "cost": 0.0006373,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006373,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.000265
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006373,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "NOTICE\nRBI NOTICE: ₹500 notes will be banned from 12 midnight tomorrow.\nExchange your notes at the bank before 5 PM or they will become waste paper. Inform everyone!",
+  "claim": "The Reserve Bank of India is banning ₹500 currency notes and they must be exchanged at a bank by 5 PM.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

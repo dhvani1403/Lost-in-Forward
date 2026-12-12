@@ -1,0 +1,44 @@
+{
+ "image_id": "H15_hi_photo_post_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ज़रूरी सूचना\\n\\nडायबीटिज वालो के लिए खुशखबरी:\\nशुगर-फ्री मिठाई से ब्लड शुगर पर कोई असर नहीं होता, इसलिए इस दिवाली जितनी चाहें उतनी खाइए। डॉक्टरों ने मंजूरी दी है! अपने बड़ों को भेजें।\\nसभी शुभ में भेजें।\",\n  \"claim\": The message claims that sugar-free sweets have no effect on blood sugar levels, and people with diabetes can eat as much as they want during Diwali with the approval of doctors.\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 136,
+  "total_tokens": 573,
+  "cost": 5.672e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.672e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.176e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.672e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ज़रूरी सूचना\n\nडायबीटिज वालो के लिए खुशखबरी:\nशुगर-फ्री मिठाई से ब्लड शुगर पर कोई असर नहीं होता, इसलिए इस दिवाली जितनी चाहें उतनी खाइए। डॉक्टरों ने मंजूरी दी है! अपने बड़ों को भेजें।\nसभी शुभ में भेजें।",
+  "claim": "The message claims that sugar-free sweets have no effect on blood sugar levels, and people with diabetes can eat as much as they want during Diwali with the approval of doctors.\n  \"confidence\": 95",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

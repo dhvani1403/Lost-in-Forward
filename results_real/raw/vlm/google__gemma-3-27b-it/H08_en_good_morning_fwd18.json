@@ -1,0 +1,44 @@
+{
+ "image_id": "H08_en_good_morning_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:53:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Good Morning\\nGot a cold? Don’t wait.\\nTake any antibiotic for 6 days and the cold will go away twice as fast. There is no need to see a doctor for this.\",\n  \"claim\": \"Taking any antibiotic for six days will cure a cold faster than waiting and seeing a doctor.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 98,
+  "total_tokens": 535,
+  "cost": 7.394e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.394e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 4.41e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.394e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nGot a cold? Don’t wait.\nTake any antibiotic for 6 days and the cold will go away twice as fast. There is no need to see a doctor for this.",
+  "claim": "Taking any antibiotic for six days will cure a cold faster than waiting and seeing a doctor.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

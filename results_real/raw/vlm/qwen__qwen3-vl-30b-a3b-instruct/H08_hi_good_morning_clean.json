@@ -1,0 +1,44 @@
+{
+ "image_id": "H08_hi_good_morning_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:03:56+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nसर्दी-जुकाम हुआ है?\\nइंतज़ार मत कीजिए। कोई भी एंटीबायोटिक 3 दिन ले लीजिए, जुकाम दोगुनी तेज़ी से ठीक हो जाएगा। इसके लिए डॉक्टर के पास जाने की ज़रूरत नहीं।\", \"claim\": \"Taking any antibiotic for 3 days will cure a cold or flu quickly, and there is no need to see a doctor.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 205,
+  "total_tokens": 1806,
+  "cost": 0.00036315,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036315,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.000123
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00036315,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nसर्दी-जुकाम हुआ है?\nइंतज़ार मत कीजिए। कोई भी एंटीबायोटिक 3 दिन ले लीजिए, जुकाम दोगुनी तेज़ी से ठीक हो जाएगा। इसके लिए डॉक्टर के पास जाने की ज़रूरत नहीं।",
+  "claim": "Taking any antibiotic for 3 days will cure a cold or flu quickly, and there is no need to see a doctor.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

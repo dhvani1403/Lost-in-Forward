@@ -1,0 +1,44 @@
+{
+ "image_id": "H01_en_photo_post_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"IMPORTANT MESSAGE\\n@daily_updates\\nDoctors at AIIMS have confirmed:\\ndrinking one glass of hot water every morning on an empty stomach cures fever in 2 days. No medicine needed. Share with your family!\\n🙏 Share in all groups 🙏\",\n  \"claim\": \"Drinking one glass of hot water every morning on an empty stomach cures fever in 2 days without needing medicine, according to doctors at AIIMS.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 122,
+  "total_tokens": 1363,
+  "cost": 0.0006773,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006773,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.000305
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006773,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE\n@daily_updates\nDoctors at AIIMS have confirmed:\ndrinking one glass of hot water every morning on an empty stomach cures fever in 2 days. No medicine needed. Share with your family!\n🙏 Share in all groups 🙏",
+  "claim": "Drinking one glass of hot water every morning on an empty stomach cures fever in 2 days without needing medicine, according to doctors at AIIMS.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

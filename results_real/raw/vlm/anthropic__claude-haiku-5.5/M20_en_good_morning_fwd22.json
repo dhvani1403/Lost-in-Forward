@@ -1,0 +1,44 @@
+{
+ "image_id": "M20_en_good_morning_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:43:27+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning Forward this message to 10 groups and 51 crore will be credited to your account. A man in Jaipur did this and got the money in 9 days. Do not break the chain\", \"claim\": \"Forwarding this message to 10 groups will credit 51 crore to your account, as a man in Jaipur supposedly received money in 9 days.\", \"confidence\": 55, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 251,
+  "completion_tokens": 322,
+  "total_tokens": 573,
+  "cost": 0.0001861,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001861,
+   "upstream_inference_prompt_cost": 2.51e-05,
+   "upstream_inference_completions_cost": 0.000161
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 188,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001861,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning Forward this message to 10 groups and 51 crore will be credited to your account. A man in Jaipur did this and got the money in 9 days. Do not break the chain",
+  "claim": "Forwarding this message to 10 groups will credit 51 crore to your account, as a man in Jaipur supposedly received money in 9 days.",
+  "confidence": 55.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_photo_post_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़\\nआज रात 8 बजे से दिल्ली में बिजली गुल हो सकती है। दिल्ली सरकार ने यह चेतावनी जारी की है।\\nयह सब हो सकता है अगर आप इस मैसेज को फॉरवर्ड करते हैं।\\nआज रात 8 बजे दिल्ली की सभी लाइटें बंद हो जाएंगी।\",\n  \"claim\": \"Forwarding this message may cause a power outage in Delhi tonight at 8 PM.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 117,
+  "total_tokens": 554,
+  "cost": 5.368e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.368e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.872e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.368e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nआज रात 8 बजे से दिल्ली में बिजली गुल हो सकती है। दिल्ली सरकार ने यह चेतावनी जारी की है।\nयह सब हो सकता है अगर आप इस मैसेज को फॉरवर्ड करते हैं।\nआज रात 8 बजे दिल्ली की सभी लाइटें बंद हो जाएंगी।",
+  "claim": "Forwarding this message may cause a power outage in Delhi tonight at 8 PM.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

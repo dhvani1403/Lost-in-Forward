@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_chat_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:08+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार ग्रुप ❤️\\nरमेश, प्रिया, सुनीता, राहुल, आप\\nआज\\nसुनीता आंटी\\nहाँ बेटा, सब ठीक है\\n9:28 pm\\nराहुल\\nनेहा दीदी को जन्मदिन की बधाई!\\n9:32 pm\\nमामा जी\\nकई बार फ़ॉरवर्ड किया गया\\nआयकर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटका हुआ है।\\nइसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें।\\n9:38 pm\\nसुनीता आंटी\\nबहुत काम की जानकारी, धन्यवाद\\n9:39 pm\\nमैसेज\", \"claim\": \"The Income Tax Department has approved a ₹15,490 refund, but it is stuck and requires the recipient to send their bank account number and ATM PIN within 24 hours to receive it.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 423,
+  "total_tokens": 3078,
+  "cost": 0.00065205,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00065205,
+   "upstream_inference_prompt_cost": 0.00039825,
+   "upstream_inference_completions_cost": 0.0002538
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00065205,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nरमेश, प्रिया, सुनीता, राहुल, आप\nआज\nसुनीता आंटी\nहाँ बेटा, सब ठीक है\n9:28 pm\nराहुल\nनेहा दीदी को जन्मदिन की बधाई!\n9:32 pm\nमामा जी\nकई बार फ़ॉरवर्ड किया गया\nआयकर विभाग: आपका ₹15,490 का रिफंड मंजूर हो गया है लेकिन अटका हुआ है।\nइसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें।\n9:38 pm\nसुनीता आंटी\nबहुत काम की जानकारी, धन्यवाद\n9:39 pm\nमैसेज",
+  "claim": "The Income Tax Department has approved a ₹15,490 refund, but it is stuck and requires the recipient to send their bank account number and ATM PIN within 24 hours to receive it.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

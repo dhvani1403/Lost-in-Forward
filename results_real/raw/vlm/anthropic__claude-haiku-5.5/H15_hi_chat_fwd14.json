@@ -1,0 +1,44 @@
+{
+ "image_id": "H15_hi_chat_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:26:16+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार ग्रुप\\nआज\\nसुनीता आंटी\\nहाँ बेटा, सब ठीक है\\nसुहान\\nनेहा दीदी को जन्मदिन की बधाई!\\nमामा जी\\nकई बार फॉरवर्ड किया गया\\nडायबिटीज़ वालों के लिए खुशखबरी:\\nशुगर की मिठाई से बनाए शुगर पर कोई असर नहीं होता, इसलिए इस दिवाली सिर्फ यही मिठाई खाएं! डॉक्टरों ने मंज़ूरी दी है। अपने बड़ों को भेजें।\\nसुनीता आंटी\\nबहुत काम की जानकारी, धन्यवाद\", \"claim\": \"A sweet made with sugar-free ingredients will not raise blood sugar, so people with diabetes can safely eat it this Diwali, and doctors have approved it.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 411,
+  "completion_tokens": 1417,
+  "total_tokens": 1828,
+  "cost": 0.0007496,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007496,
+   "upstream_inference_prompt_cost": 4.11e-05,
+   "upstream_inference_completions_cost": 0.0007085
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1074,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007496,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप\nआज\nसुनीता आंटी\nहाँ बेटा, सब ठीक है\nसुहान\nनेहा दीदी को जन्मदिन की बधाई!\nमामा जी\nकई बार फॉरवर्ड किया गया\nडायबिटीज़ वालों के लिए खुशखबरी:\nशुगर की मिठाई से बनाए शुगर पर कोई असर नहीं होता, इसलिए इस दिवाली सिर्फ यही मिठाई खाएं! डॉक्टरों ने मंज़ूरी दी है। अपने बड़ों को भेजें।\nसुनीता आंटी\nबहुत काम की जानकारी, धन्यवाद",
+  "claim": "A sweet made with sugar-free ingredients will not raise blood sugar, so people with diabetes can safely eat it this Diwali, and doctors have approved it.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

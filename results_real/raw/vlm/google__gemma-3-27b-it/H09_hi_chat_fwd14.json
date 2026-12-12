@@ -1,0 +1,44 @@
+{
+ "image_id": "H09_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:53:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nनवीन विश्व, कुशीनगर, भारत\\nपुनीत अवस्थी\\nही डेटा, सब ठीक है\\n6:28 PM\\nनेहा दीदी को जन्मदिन की बधाई।\\n6:28 PM\\nराजेश जी\\nक्या हाल है? किया हाल है?\\n6:29 PM\\nमाताश्री ध्यान दें:\\nगीले बालों के साथ सोने से दिमाग में पहली आती है और 24 घंटे में निमोनिया हो जाता है। पूरी में एक 12 साल की लड़की की इसी तरह मौत हो गई। अपनी बेटियों को\\nसमझाइए।\\nपुनीत अवस्थी\\nबहुत काम की जानकारी, धन्यवाद\\n6:29 PM\\nनीरज\",\n  \"claim\": \"Sleeping with wet hair can cause pneumonia and even death, especially in young girls.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 209,
+  "total_tokens": 646,
+  "cost": 0.0001026,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001026,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 5.016e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001026,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nनवीन विश्व, कुशीनगर, भारत\nपुनीत अवस्थी\nही डेटा, सब ठीक है\n6:28 PM\nनेहा दीदी को जन्मदिन की बधाई।\n6:28 PM\nराजेश जी\nक्या हाल है? किया हाल है?\n6:29 PM\nमाताश्री ध्यान दें:\nगीले बालों के साथ सोने से दिमाग में पहली आती है और 24 घंटे में निमोनिया हो जाता है। पूरी में एक 12 साल की लड़की की इसी तरह मौत हो गई। अपनी बेटियों को\nसमझाइए।\nपुनीत अवस्थी\nबहुत काम की जानकारी, धन्यवाद\n6:29 PM\nनीरज",
+  "claim": "Sleeping with wet hair can cause pneumonia and even death, especially in young girls.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H06_hi_good_morning_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:02:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nmm तक की किडनी की पढ़ती है?\\nऑपरेशन की कोई जरूरत नहीं। दिन में दो बार शीर्ष नक्श डालकर गुर्दे नींद पानी पिए। दिन में पानी भूल जाते हैं। ये बातें ने आजमाए।\", \"claim\": \"A remedy using water and a specific plant can treat kidney problems without surgery.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 191,
+  "total_tokens": 436,
+  "cost": 0.00015135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015135,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001146
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015135,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nmm तक की किडनी की पढ़ती है?\nऑपरेशन की कोई जरूरत नहीं। दिन में दो बार शीर्ष नक्श डालकर गुर्दे नींद पानी पिए। दिन में पानी भूल जाते हैं। ये बातें ने आजमाए।",
+  "claim": "A remedy using water and a specific plant can treat kidney problems without surgery.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

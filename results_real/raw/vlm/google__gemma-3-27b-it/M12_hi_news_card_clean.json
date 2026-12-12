@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_hi_news_card_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:51+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़ लाइव\\n\\nफ़्री लैपटॉप योजना 2026:\\n18 से 25 साल के हर न्युजट को सरकार की तरफ़ से मुफ्त लैपटॉप मिलेगा। वेबसाइट बंद होने से पहले रजिस्टर करें। सिर्फ़ 2 दिन बाकी!\\nब्रेकिंग ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें\",\n  \"claim\": \"The government will provide free laptops to every youth between 18 and 25 years old, and there are only 2 days left to register before the website closes.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 144,
+  "total_tokens": 581,
+  "cost": 5.8e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.8e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.304e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.8e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ लाइव\n\nफ़्री लैपटॉप योजना 2026:\n18 से 25 साल के हर न्युजट को सरकार की तरफ़ से मुफ्त लैपटॉप मिलेगा। वेबसाइट बंद होने से पहले रजिस्टर करें। सिर्फ़ 2 दिन बाकी!\nब्रेकिंग ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें",
+  "claim": "The government will provide free laptops to every youth between 18 and 25 years old, and there are only 2 days left to register before the website closes.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

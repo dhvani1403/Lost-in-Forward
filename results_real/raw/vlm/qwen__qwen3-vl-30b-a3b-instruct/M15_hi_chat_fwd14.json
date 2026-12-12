@@ -1,0 +1,44 @@
+{
+ "image_id": "M15_hi_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुपर\\nमोदी, किरण, सुपर, शुभ, बाबा\\nकुछ भी नहीं\\nहो बेटा, राज रीति है\\nमुझे\\nनेता टीवी को जमानत की खबरें\\nकुछ भी नहीं\\nबात के बाद बाजार स्थिर करना जाना।\\n12% ब्याज पर परिवार लोन लेकर लेने वाली लेनी है। 6 महीने में 40% कमाएं और लेने अपने आप चुक जाएगा।\\nकोई गोल्डिंग नहीं\\nकुछ भी नहीं\\nबहुत बड़ा काम की जानकारी, धन्यवाद\", \"claim\": \"The message claims that a family loan with 12% interest can be repaid in 6 months with a 40% return, and that no gold is needed.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 363,
+  "total_tokens": 672,
+  "cost": 0.00026415,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026415,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0002178
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00026415,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुपर\nमोदी, किरण, सुपर, शुभ, बाबा\nकुछ भी नहीं\nहो बेटा, राज रीति है\nमुझे\nनेता टीवी को जमानत की खबरें\nकुछ भी नहीं\nबात के बाद बाजार स्थिर करना जाना।\n12% ब्याज पर परिवार लोन लेकर लेने वाली लेनी है। 6 महीने में 40% कमाएं और लेने अपने आप चुक जाएगा।\nकोई गोल्डिंग नहीं\nकुछ भी नहीं\nबहुत बड़ा काम की जानकारी, धन्यवाद",
+  "claim": "The message claims that a family loan with 12% interest can be repaid in 6 months with a 40% return, and that no gold is needed.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H19_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nखोज, मीडिया, सुचित्रा, मासा\\nअंन\\nसुचित्रा जोशी\\nही डेटा, सब ठीक है\\nनेहा\\nमेरा सर्दी को जमदिन की बधाई\\nमानव जी\\nक्या हो रहा है सुचित्रा विश्वस्त न्यूज़\\nBP के मरीज:\\nरोज़ सुबह 20 मिनट गीली घास पर नंगे पैर चलिए। बढ़ती उम्र के साथ ब्लड प्रेशर नॉर्मल हो जाता है और 1 महीने में आप गोलीयाँ बंद कर सकते हैं।\\nसुचित्रा जोशी\\nबहुत काम की जानकारी, धन्यवाद\\nसंदेश\",\n  \"claim\": \"Walking barefoot on wet grass for 20 minutes every morning can normalize blood pressure and potentially eliminate the need for medication within a month.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 195,
+  "total_tokens": 632,
+  "cost": 0.00011759,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011759,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.775e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011759,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nखोज, मीडिया, सुचित्रा, मासा\nअंन\nसुचित्रा जोशी\nही डेटा, सब ठीक है\nनेहा\nमेरा सर्दी को जमदिन की बधाई\nमानव जी\nक्या हो रहा है सुचित्रा विश्वस्त न्यूज़\nBP के मरीज:\nरोज़ सुबह 20 मिनट गीली घास पर नंगे पैर चलिए। बढ़ती उम्र के साथ ब्लड प्रेशर नॉर्मल हो जाता है और 1 महीने में आप गोलीयाँ बंद कर सकते हैं।\nसुचित्रा जोशी\nबहुत काम की जानकारी, धन्यवाद\nसंदेश",
+  "claim": "Walking barefoot on wet grass for 20 minutes every morning can normalize blood pressure and potentially eliminate the need for medication within a month.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

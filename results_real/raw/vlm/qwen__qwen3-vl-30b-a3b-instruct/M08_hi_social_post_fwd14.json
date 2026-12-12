@@ -1,0 +1,44 @@
+{
+ "image_id": "M08_hi_social_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:19+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मनी गुरु @moneyguru_official 2 महीने पहले किसी लंबे समय में कभी नहीं गिर सकता। किसी 2015 में ₹1,000 लगाए थे वे आज करोड़पति हैं। अमेरिकी FD तोड़ी और अभी भी सात फीसदी में लगाए। आपके बचे अपनको ध्यान दें।\", \"claim\": \"A tweet claims that someone who invested ₹1,000 in 2015 would now be a crorepati, and that the American FD has broken and is still at 7%.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 239,
+  "total_tokens": 492,
+  "cost": 0.00018135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018135,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001434
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018135,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु @moneyguru_official 2 महीने पहले किसी लंबे समय में कभी नहीं गिर सकता। किसी 2015 में ₹1,000 लगाए थे वे आज करोड़पति हैं। अमेरिकी FD तोड़ी और अभी भी सात फीसदी में लगाए। आपके बचे अपनको ध्यान दें।",
+  "claim": "A tweet claims that someone who invested ₹1,000 in 2015 would now be a crorepati, and that the American FD has broken and is still at 7%.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

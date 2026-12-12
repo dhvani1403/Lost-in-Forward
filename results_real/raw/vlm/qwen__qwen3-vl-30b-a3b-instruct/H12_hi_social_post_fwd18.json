@@ -1,0 +1,44 @@
+{
+ "image_id": "H12_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:06:22+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेमंत रिस डॉट कॉम 3 लीटर पानी पीने के बाद, नारियल के तेल डालने, अमोनिया और बेसन डालने का फायदा नहीं होता और न ही फिर वह जानवर बन जाता है। जिसके लिए नहीं जाता है तो नहीं जाता है।\", \"claim\": \"Drinking 3 liters of water, adding coconut oil, ammonia, and gram flour has no benefit and does not turn a person into an animal.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 225,
+  "total_tokens": 470,
+  "cost": 0.00017175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017175,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.000135
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017175,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेमंत रिस डॉट कॉम 3 लीटर पानी पीने के बाद, नारियल के तेल डालने, अमोनिया और बेसन डालने का फायदा नहीं होता और न ही फिर वह जानवर बन जाता है। जिसके लिए नहीं जाता है तो नहीं जाता है।",
+  "claim": "Drinking 3 liters of water, adding coconut oil, ammonia, and gram flour has no benefit and does not turn a person into an animal.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

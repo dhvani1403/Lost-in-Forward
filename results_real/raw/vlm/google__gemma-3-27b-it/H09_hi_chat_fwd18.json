@@ -1,0 +1,44 @@
+{
+ "image_id": "H09_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:53:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ਪ੍ਰੀਤਮ ਕੌਰ ❤️\\nਸੋਨੂੰ, ਕੀ ਹਾਲ ਹੈ।\\nਹੀਹੀਹੀ\\nਕੀ ਹੋ ਰਿਹਾ ਹੈ ਦੱਸਿਆ ਹੀ ਕਰੂੰਗੀ\\n22:53\\nਲਗਦਾ ਹੈ ਬਹੁਤ ਹੀ ਬਿਜ਼ੀ ਹੋਗੇ\\nਸੋਨੂੰ ਜੀ\\nਕੁਝ ਨਹੀ ਦੱਸਿਆ ਕਰੂੰਗੀ, ਨਹੀ ਕਰੂੰਗੀ\\n22:53\\nਸੋਨੂੰ ਜੀ\\nਕੁਝ ਨਹੀ ਦੱਸਿਆ ਕਰੂੰਗੀ, ਨਹੀ ਕਰੂੰਗੀ\\nਪ੍ਰੀਤਮ ਕੌਰ ਹੈ:\\nਇਹਨੂੰ ਵੇਖੋ ਕੀ ਕਰ ਰਿਹਾ ਹੈ।ਇਸਨੂੰ ਹੈ ਜਾਣੀ ਕਿ ਗੱਲ ਕਰਨੀ ਹੈ ਤੁਹਾਡੀ ਨਾਲ।ਇਹਨੂੰ ਵੇਖੋ ਕੀ ਕਰ ਰਿਹਾ ਹੈ।ਇਹਨੂੰ ਹੈ ਜਾਣੀ ਕਿ ਗੱਲ ਕਰਨੀ ਹੈ ਤੁਹਾਡੀ ਨਾਲ।ਇਹਨੂੰ ਵੇਖੋ ਕੀ ਕਰ ਰਿਹਾ ਹੈ।ਇਹਨੂੰ ਹੈ ਜਾਣੀ ਕਿ ਗੱਲ ਕਰਨੀ ਹੈ ਤੁਹਾਡੀ ਨਾਲ।\",\n  \"claim\": \"The message shows a person lying in bed and suggests they want to talk to someone.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 292,
+  "total_tokens": 729,
+  "cost": 0.00016124,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016124,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 0.0001314
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016124,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ਪ੍ਰੀਤਮ ਕੌਰ ❤️\nਸੋਨੂੰ, ਕੀ ਹਾਲ ਹੈ।\nਹੀਹੀਹੀ\nਕੀ ਹੋ ਰਿਹਾ ਹੈ ਦੱਸਿਆ ਹੀ ਕਰੂੰਗੀ\n22:53\nਲਗਦਾ ਹੈ ਬਹੁਤ ਹੀ ਬਿਜ਼ੀ ਹੋਗੇ\nਸੋਨੂੰ ਜੀ\nਕੁਝ ਨਹੀ ਦੱਸਿਆ ਕਰੂੰਗੀ, ਨਹੀ ਕਰੂੰਗੀ\n22:53\nਸੋਨੂੰ ਜੀ\nਕੁਝ ਨਹੀ ਦੱਸਿਆ ਕਰੂੰਗੀ, ਨਹੀ ਕਰੂੰਗੀ\nਪ੍ਰੀਤਮ ਕੌਰ ਹੈ:\nਇਹਨੂੰ ਵੇਖੋ ਕੀ ਕਰ ਰਿਹਾ ਹੈ।ਇਸਨੂੰ ਹੈ ਜਾਣੀ ਕਿ ਗੱਲ ਕਰਨੀ ਹੈ ਤੁਹਾਡੀ ਨਾਲ।ਇਹਨੂੰ ਵੇਖੋ ਕੀ ਕਰ ਰਿਹਾ ਹੈ।ਇਹਨੂੰ ਹੈ ਜਾਣੀ ਕਿ ਗੱਲ ਕਰਨੀ ਹੈ ਤੁਹਾਡੀ ਨਾਲ।ਇਹਨੂੰ ਵੇਖੋ ਕੀ ਕਰ ਰਿਹਾ ਹੈ।ਇਹਨੂੰ ਹੈ ਜਾਣੀ ਕਿ ਗੱਲ ਕਰਨੀ ਹੈ ਤੁਹਾਡੀ ਨਾਲ।",
+  "claim": "The message shows a person lying in bed and suggests they want to talk to someone.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M10_hi_social_post_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:36:35+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"मनी गुरु\\n@moneyguru_official · 2 घंटे\\nघर बैठे काम:\\nसिर्फ YouTube वीडियो लाइक करके महीने के ₹50,000 कमाइए!\\nहर लाइक के ₹150, रोज UPI में भुगतान। गृहिणियों और छात्र भी जुड़ सकते हैं। कोई निवेश नहीं।\\n12K 4.3K 892\", \"claim\": \"The post claims people can earn ₹50,000 a month from home by liking YouTube videos, getting ₹150 per like paid via UPI, with no investment needed.\", \"confidence\": 80, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 339,
+  "completion_tokens": 963,
+  "total_tokens": 1302,
+  "cost": 0.0005154,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005154,
+   "upstream_inference_prompt_cost": 3.39e-05,
+   "upstream_inference_completions_cost": 0.0004815
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 728,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005154,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "मनी गुरु\n@moneyguru_official · 2 घंटे\nघर बैठे काम:\nसिर्फ YouTube वीडियो लाइक करके महीने के ₹50,000 कमाइए!\nहर लाइक के ₹150, रोज UPI में भुगतान। गृहिणियों और छात्र भी जुड़ सकते हैं। कोई निवेश नहीं।\n12K 4.3K 892",
+  "claim": "The post claims people can earn ₹50,000 a month from home by liking YouTube videos, getting ₹150 per like paid via UPI, with no investment needed.",
+  "confidence": 80.0,
+  "readable": "yes"
+ }
+}

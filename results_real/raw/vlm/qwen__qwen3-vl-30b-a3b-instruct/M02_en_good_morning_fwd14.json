@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_en_good_morning_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:56+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning Invest ₹10,000 today and get ₹1,00,000 in just 30 days. 100% guaranteed returns from a government registered company. Only 50 slots left. Contact our agent on WhatsApp.\", \"claim\": \"You can invest ₹10,000 and get ₹1,00,000 in 30 days with 100% guaranteed returns from a government registered company with only 50 slots left.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 125,
+  "total_tokens": 378,
+  "cost": 0.00011295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011295,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 7.5e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011295,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning Invest ₹10,000 today and get ₹1,00,000 in just 30 days. 100% guaranteed returns from a government registered company. Only 50 slots left. Contact our agent on WhatsApp.",
+  "claim": "You can invest ₹10,000 and get ₹1,00,000 in 30 days with 100% guaranteed returns from a government registered company with only 50 slots left.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_hi_news_card_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़\\nसुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, ज़िंदगी में दोबारा कभी एसिडिटी नहीं होगी।\\nअब जापानी वॉटर थेरेपी से 5 लाख लोग ठीक हो चुके हैं। ज़रूर पढ़ें और आगे भेजें।\\nब्रेकिंग न्यूज़ - बड़ी खबर - अभी सीखें और\",\n  \"claim\": \"Drinking 10 glasses of water before 10 AM will cure acidity and a Japanese water therapy has already cured 500,000 people.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 140,
+  "total_tokens": 577,
+  "cost": 9.284e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.284e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.3e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.284e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nसुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, ज़िंदगी में दोबारा कभी एसिडिटी नहीं होगी।\nअब जापानी वॉटर थेरेपी से 5 लाख लोग ठीक हो चुके हैं। ज़रूर पढ़ें और आगे भेजें।\nब्रेकिंग न्यूज़ - बड़ी खबर - अभी सीखें और",
+  "claim": "Drinking 10 glasses of water before 10 AM will cure acidity and a Japanese water therapy has already cured 500,000 people.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

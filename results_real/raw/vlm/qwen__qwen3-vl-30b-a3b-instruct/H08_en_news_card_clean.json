@@ -1,0 +1,44 @@
+{
+ "image_id": "H08_en_news_card_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:03:28+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS\\nLIVE\\nGot a cold? Don't wait.\\nTake any antibiotic for 3 days and the cold will go away twice as fast. There is no need to see a doctor for this.\\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW\", \"claim\": \"The message claims that taking any antibiotic for 3 days will make a cold go away twice as fast and that a doctor is not needed.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1329,
+  "completion_tokens": 108,
+  "total_tokens": 1437,
+  "cost": 0.00026415,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026415,
+   "upstream_inference_prompt_cost": 0.00019935,
+   "upstream_inference_completions_cost": 6.48e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00026415,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS\nLIVE\nGot a cold? Don't wait.\nTake any antibiotic for 3 days and the cold will go away twice as fast. There is no need to see a doctor for this.\nBREAKING BREAKING NEWS • BIG NEWS • SHARE NOW",
+  "claim": "The message claims that taking any antibiotic for 3 days will make a cold go away twice as fast and that a doctor is not needed.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

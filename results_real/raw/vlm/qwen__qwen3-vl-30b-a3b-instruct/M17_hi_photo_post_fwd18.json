@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_hi_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:14+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अगले सोमवार से ₹80 ₹2,000 से ऊपर के\\nहर UPI पेमेंट पर 18% टैक्स लगाया जाएगा।\\nपैसा बनाने के लिए काम निकालिए और UPI बंद\\nकरिए। ब्रिकिंग न्यूज़, जानिए आगे रहें\\nA. आप बुल वेब A.\", \"claim\": \"A tax of 18% will be applied on all UPI payments above ₹2,000 starting next Monday.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 210,
+  "total_tokens": 455,
+  "cost": 0.00016275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016275,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.000126
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016275,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "अगले सोमवार से ₹80 ₹2,000 से ऊपर के\nहर UPI पेमेंट पर 18% टैक्स लगाया जाएगा।\nपैसा बनाने के लिए काम निकालिए और UPI बंद\nकरिए। ब्रिकिंग न्यूज़, जानिए आगे रहें\nA. आप बुल वेब A.",
+  "claim": "A tax of 18% will be applied on all UPI payments above ₹2,000 starting next Monday.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

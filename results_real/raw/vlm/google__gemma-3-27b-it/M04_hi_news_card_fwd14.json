@@ -1,0 +1,44 @@
+{
+ "image_id": "M04_hi_news_card_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:56:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़\\nयुद्ध की वजह से अगले महीने तक सोने का\\nभाव दोगुना हो जाएगा।\\nएक्सपर्ट्स के मुताबिक 10 ग्राम सोना ₹2,50,000\\nपार करेगा। देर होने से पहले इसी हफ्ते जितना हो\\nसके सोना खरीद लीजिए!\",\n  \"claim\": \"The price of gold will double in the next month due to the war, and will exceed ₹2,50,000 per 10 grams.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 136,
+  "total_tokens": 573,
+  "cost": 5.672e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.672e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.176e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.672e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nयुद्ध की वजह से अगले महीने तक सोने का\nभाव दोगुना हो जाएगा।\nएक्सपर्ट्स के मुताबिक 10 ग्राम सोना ₹2,50,000\nपार करेगा। देर होने से पहले इसी हफ्ते जितना हो\nसके सोना खरीद लीजिए!",
+  "claim": "The price of gold will double in the next month due to the war, and will exceed ₹2,50,000 per 10 grams.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

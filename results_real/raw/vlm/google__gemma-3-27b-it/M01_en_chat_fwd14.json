@@ -1,0 +1,44 @@
+{
+ "image_id": "M01_en_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:55:56+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Suma, Rahul, you\\nToday\\nSunita Aunty\\nYes beta, all good\\n6:28 PM\\nRahul\\nHappy birthday Neha didi!\\n6:28 PM\\nMama ji\\nForwarded many times\\nDear Customer, your bank account will be BLOCKED today at 6 PM because your KYC is not updated.\\nReply with your PAN number to update it immediately. - Bank Manager\\nSunita Aunty\\nVery useful, thank you\\nMessage\",\n  \"claim\": \"The message warns the recipient that their bank account will be blocked if they do not immediately update their KYC information by providing their PAN number.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 186,
+  "total_tokens": 623,
+  "cost": 6.472e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.472e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.976e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 6.472e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Suma, Rahul, you\nToday\nSunita Aunty\nYes beta, all good\n6:28 PM\nRahul\nHappy birthday Neha didi!\n6:28 PM\nMama ji\nForwarded many times\nDear Customer, your bank account will be BLOCKED today at 6 PM because your KYC is not updated.\nReply with your PAN number to update it immediately. - Bank Manager\nSunita Aunty\nVery useful, thank you\nMessage",
+  "claim": "The message warns the recipient that their bank account will be blocked if they do not immediately update their KYC information by providing their PAN number.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_en_photo_post_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:05+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"IMPORTANT MESSAGE\\nTake steam 3 times a day for 5 minutes.\\nThe heat kills every virus in your nose, throat and lungs. Doctors in China cured thousands of people this way. Send to 10 people now.\\n🙏 Share in all groups 🙏\\n@dail_updaes\", \"claim\": \"Taking steam three times a day for five minutes kills viruses in the nose, throat, and lungs, and doctors in China have cured thousands of people this way.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 118,
+  "total_tokens": 1719,
+  "cost": 0.00031095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00031095,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 7.08e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00031095,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE\nTake steam 3 times a day for 5 minutes.\nThe heat kills every virus in your nose, throat and lungs. Doctors in China cured thousands of people this way. Send to 10 people now.\n🙏 Share in all groups 🙏\n@dail_updaes",
+  "claim": "Taking steam three times a day for five minutes kills viruses in the nose, throat, and lungs, and doctors in China have cured thousands of people this way.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

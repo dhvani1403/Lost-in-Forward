@@ -1,0 +1,44 @@
+{
+ "image_id": "M06_en_good_morning_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:54+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning\\nInside news\\nThis small company's share will give\\nyou a 1000% return. Big investors\\nare already buying it quickly. Join our\\nTelegram group to get the name before\\nthe price goes up.\", \"claim\": \"A message claims that a small company's share will give a 1000% return and urges people to join a Telegram group to get the name before the price goes up.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 109,
+  "total_tokens": 354,
+  "cost": 0.00010215,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010215,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 6.54e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010215,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nInside news\nThis small company's share will give\nyou a 1000% return. Big investors\nare already buying it quickly. Join our\nTelegram group to get the name before\nthe price goes up.",
+  "claim": "A message claims that a small company's share will give a 1000% return and urges people to join a Telegram group to get the name before the price goes up.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

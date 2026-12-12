@@ -1,0 +1,44 @@
+{
+ "image_id": "M09_hi_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुपर\\nमोदी, किसान, सुरक्षा, शहर, बाढ़\\n\\nकुछ लोगों\\nको बेटा, सब ठीक है\\n\\nमुझे\\nनेहा दीदी को जमादर की बातें\\n\\nअब\\n\\n1 जनवरी से नया नियम:\\nबैंक बेटे लोग की व्यवस्था के लिए 25 लाख से ज्यादा की सारी FD जमा कर लें। अभी अपना पैसा निकाल लीजिए।\\nमेरा दोस्त बैंक में काम करता है, ज़रूर पकड़ी है।\\n\\nकुछ लोगों\\nबहुत काम की जानकारी, धन्यवाद\", \"claim\": \"A message claims that from January 1, a new rule requires people to deposit all fixed deposits over 25 lakh in banks, and that the sender's friend who works at a bank confirmed it.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 378,
+  "total_tokens": 687,
+  "cost": 0.00027315,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027315,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.0002268
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00027315,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुपर\nमोदी, किसान, सुरक्षा, शहर, बाढ़\n\nकुछ लोगों\nको बेटा, सब ठीक है\n\nमुझे\nनेहा दीदी को जमादर की बातें\n\nअब\n\n1 जनवरी से नया नियम:\nबैंक बेटे लोग की व्यवस्था के लिए 25 लाख से ज्यादा की सारी FD जमा कर लें। अभी अपना पैसा निकाल लीजिए।\nमेरा दोस्त बैंक में काम करता है, ज़रूर पकड़ी है।\n\nकुछ लोगों\nबहुत काम की जानकारी, धन्यवाद",
+  "claim": "A message claims that from January 1, a new rule requires people to deposit all fixed deposits over 25 lakh in banks, and that the sender's friend who works at a bank confirmed it.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

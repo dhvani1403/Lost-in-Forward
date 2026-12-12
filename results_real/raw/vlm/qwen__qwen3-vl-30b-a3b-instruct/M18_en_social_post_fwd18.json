@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_en_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Money Guru\\nLoan approved without a CIBIL check!\\nGet P150,000 in your account in 10 minutes. Just pay a P99 processing fee by UPI to unlock your loan. Offer valid today only.\", \"claim\": \"A loan can be approved without a CIBIL check and funds will be deposited in 10 minutes after paying a P99 processing fee via UPI.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 108,
+  "total_tokens": 353,
+  "cost": 0.00010155,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010155,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 6.48e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00010155,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Money Guru\nLoan approved without a CIBIL check!\nGet P150,000 in your account in 10 minutes. Just pay a P99 processing fee by UPI to unlock your loan. Offer valid today only.",
+  "claim": "A loan can be approved without a CIBIL check and funds will be deposited in 10 minutes after paying a P99 processing fee via UPI.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

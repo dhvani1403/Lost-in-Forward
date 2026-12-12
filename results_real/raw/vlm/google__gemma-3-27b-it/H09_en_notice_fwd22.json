@@ -1,0 +1,44 @@
+{
+ "image_id": "H09_en_notice_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:53:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"NOTICE\\nshadyburg please note\\nsleeping with wet hair into the\\ncold enter the brain inlet causes\\npneumonia with in 24 hours. &\\n⚠️warning⚠️ girl in front that this\\nway. tell your daughters.\",\n  \"claim\": \"Sleeping with wet hair in the cold can cause pneumonia within 24 hours.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 108,
+  "total_tokens": 545,
+  "cost": 5.224e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.224e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.728e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.224e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "NOTICE\nshadyburg please note\nsleeping with wet hair into the\ncold enter the brain inlet causes\npneumonia with in 24 hours. &\n⚠️warning⚠️ girl in front that this\nway. tell your daughters.",
+  "claim": "Sleeping with wet hair in the cold can cause pneumonia within 24 hours.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H09_hi_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:04:58+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अच्छी खबर भारतीय खाने दे: नीले बालों के साथ बोले थे देश विदेश में बातें जाती है और 24 घंटे में निर्माण हो जाता है। फुले में एक बाल की लंबाई की ड्राई लाइन भी हो गई। अपने बैठक को बदलें। A बाल बुरे नहीं हैं A\", \"claim\": \"The image claims that there is good news about Indian hair, stating that blue hair is talked about in India and abroad, and that hair grows 24 hours a day, with a dry line forming on one hair, and that one should change their sitting position.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 270,
+  "total_tokens": 515,
+  "cost": 0.00019875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019875,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.000162
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00019875,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "अच्छी खबर भारतीय खाने दे: नीले बालों के साथ बोले थे देश विदेश में बातें जाती है और 24 घंटे में निर्माण हो जाता है। फुले में एक बाल की लंबाई की ड्राई लाइन भी हो गई। अपने बैठक को बदलें। A बाल बुरे नहीं हैं A",
+  "claim": "The image claims that there is good news about Indian hair, stating that blue hair is talked about in India and abroad, and that hair grows 24 hours a day, with a dry line forming on one hair, and that one should change their sitting position.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M15_en_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\nSunita Aunty\\nYes beta, all good\\n9:28 pm\\nRahul\\nHappy birthday Neha didi!\\n9:32 pm\\nMama ji\\nForwarded many times\\n\\nThe market will only go up after the budget.\\nTake a personal loan at 12% interest and buy shares. You will earn 40% in 6 months and the loan will pay for itself. Zero risk.\\nSunita Aunty\\nVery useful, thank you\\n9:38 pm\",\n  \"claim\": \"The message claims that taking a personal loan to invest in shares after the budget will result in a 40% profit in 6 months with zero risk.\",\n  \"confidence\": 98,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 203,
+  "total_tokens": 640,
+  "cost": 6.744e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.744e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 3.248e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 6.744e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Sunita, Rahul, you\nSunita Aunty\nYes beta, all good\n9:28 pm\nRahul\nHappy birthday Neha didi!\n9:32 pm\nMama ji\nForwarded many times\n\nThe market will only go up after the budget.\nTake a personal loan at 12% interest and buy shares. You will earn 40% in 6 months and the loan will pay for itself. Zero risk.\nSunita Aunty\nVery useful, thank you\n9:38 pm",
+  "claim": "The message claims that taking a personal loan to invest in shares after the budget will result in a 40% profit in 6 months with zero risk.",
+  "confidence": 98.0,
+  "readable": "yes"
+ }
+}

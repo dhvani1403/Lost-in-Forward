@@ -1,0 +1,44 @@
+{
+ "image_id": "M08_hi_social_post_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"कुछ लोग बहुत ज्यादा बात करते हैं और बहुत कम काम करते हैं। जबकि दूसरे लोग बहुत कम बात करते हैं और बहुत ज्यादा काम करते हैं।\", \"claim\": \"Some people talk a lot and do very little work, while others talk very little and do a lot of work.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 162,
+  "total_tokens": 407,
+  "cost": 0.00013395,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013395,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 9.72e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00013395,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "कुछ लोग बहुत ज्यादा बात करते हैं और बहुत कम काम करते हैं। जबकि दूसरे लोग बहुत कम बात करते हैं और बहुत ज्यादा काम करते हैं।",
+  "claim": "Some people talk a lot and do very little work, while others talk very little and do a lot of work.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

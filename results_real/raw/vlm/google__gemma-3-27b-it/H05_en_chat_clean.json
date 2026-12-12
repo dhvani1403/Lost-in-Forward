@@ -1,0 +1,44 @@
+{
+ "image_id": "H05_en_chat_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:53:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group ❤️\\nRamesh, Priya, Sunita, Rahul, you\\nSunita Aunty\\nYes beta, all good 9:28 pm\\nRahul\\nHappy birthday Neha didi! 9:32 pm\\nMama ji\\nForwarded many times\\nWARNING for parents:\\na WHO report says children who use mobile phones for more than 1 hour a day get brain cancer by the age of 15. Keep phones away from kids. Forward to all parents.\\nSunita Aunty\\nVery useful, thank you 9:39 pm\\nMessage\",\n  \"claim\": \"A WHO report claims that children who use mobile phones for more than one hour a day will develop brain cancer by age 15.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 194,
+  "total_tokens": 631,
+  "cost": 6.6e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.6e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 3.104e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 6.6e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group ❤️\nRamesh, Priya, Sunita, Rahul, you\nSunita Aunty\nYes beta, all good 9:28 pm\nRahul\nHappy birthday Neha didi! 9:32 pm\nMama ji\nForwarded many times\nWARNING for parents:\na WHO report says children who use mobile phones for more than 1 hour a day get brain cancer by the age of 15. Keep phones away from kids. Forward to all parents.\nSunita Aunty\nVery useful, thank you 9:39 pm\nMessage",
+  "claim": "A WHO report claims that children who use mobile phones for more than one hour a day will develop brain cancer by age 15.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

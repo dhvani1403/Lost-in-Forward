@@ -1,0 +1,44 @@
+{
+ "image_id": "H17_hi_chat_fwd18",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप 🫶🏻\\nराम, पिता, सुनील, राहुल, आप\\nसुनील चाची\\nहाँ बेटा, सब ठीक है\\nराहुल\\nऐसा दीदी ओ उम्मीद की करती..\\nकनक दी\\n7 दिन में 7 किलो पेट की चर्बी घटाएं\\nब्लैक कॉफी में नींबू का रस मिलाकर पीने से पहले पीजिए। 7 दिन, 7 डाइटर। जिन्हें मित्रों को नहीं फॉरवर्ड क्रिए चीते है।\\nसुनील चाची\\nबहुत साथ की जानकारी, धन्यवाद\",\n  \"claim\": \"Drinking black coffee mixed with lemon juice can reduce belly fat by 7 kg in 7 days.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 172,
+  "total_tokens": 1418,
+  "cost": 0.0008038,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008038,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.00043
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0008038,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप 🫶🏻\nराम, पिता, सुनील, राहुल, आप\nसुनील चाची\nहाँ बेटा, सब ठीक है\nराहुल\nऐसा दीदी ओ उम्मीद की करती..\nकनक दी\n7 दिन में 7 किलो पेट की चर्बी घटाएं\nब्लैक कॉफी में नींबू का रस मिलाकर पीने से पहले पीजिए। 7 दिन, 7 डाइटर। जिन्हें मित्रों को नहीं फॉरवर्ड क्रिए चीते है।\nसुनील चाची\nबहुत साथ की जानकारी, धन्यवाद",
+  "claim": "Drinking black coffee mixed with lemon juice can reduce belly fat by 7 kg in 7 days.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

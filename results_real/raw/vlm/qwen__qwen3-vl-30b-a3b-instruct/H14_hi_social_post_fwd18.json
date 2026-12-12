@@ -1,0 +1,44 @@
+{
+ "image_id": "H14_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"क्या आप जानते हैं कि भारत में एक ऐसा गांव है जहां लोग अपने बच्चों को जन्म देने के बाद उन्हें जमीन में दफना देते हैं? यह गांव उत्तर प्रदेश के बुलंदशहर जिले में है।\", \"claim\": \"There is a village in India where people bury their children in the ground after they are born.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 196,
+  "total_tokens": 441,
+  "cost": 0.00015435,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015435,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.0001176
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015435,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "क्या आप जानते हैं कि भारत में एक ऐसा गांव है जहां लोग अपने बच्चों को जन्म देने के बाद उन्हें जमीन में दफना देते हैं? यह गांव उत्तर प्रदेश के बुलंदशहर जिले में है।",
+  "claim": "There is a village in India where people bury their children in the ground after they are born.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

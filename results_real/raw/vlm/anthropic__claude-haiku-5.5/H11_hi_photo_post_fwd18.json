@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:23:49+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अच्छी सूचना 15 दिन में बालों का झड़ना 100% बंद हो जाएगा! नारियल तेल में करी पत्ता और प्याज का रस मिलाकर हल्का गरम करके\", \"claim\": \"Applying a mix of coconut oil, curry leaves, and onion juice will stop hair fall 100% within 15 days.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 871,
+  "total_tokens": 1150,
+  "cost": 0.0004634,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004634,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.0004355
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 723,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004634,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "अच्छी सूचना 15 दिन में बालों का झड़ना 100% बंद हो जाएगा! नारियल तेल में करी पत्ता और प्याज का रस मिलाकर हल्का गरम करके",
+  "claim": "Applying a mix of coconut oil, curry leaves, and onion juice will stop hair fall 100% within 15 days.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

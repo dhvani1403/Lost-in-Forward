@@ -1,0 +1,44 @@
+{
+ "image_id": "M06_en_news_card_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:33:23+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS LIVE Inside news: this small company's share will give 300% returns in 2 months. Big investors are already buying it quietly. Join our Telegram group to get the name before the price goes up. BREAKING BREAKING NEWS • BIG NEWS • SHARE NOW\", \"claim\": \"A small company's stock will rise 300% within two months, and joining a Telegram group will reveal the name before the price increases.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1752,
+  "completion_tokens": 166,
+  "total_tokens": 1918,
+  "cost": 0.0002582,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002582,
+   "upstream_inference_prompt_cost": 0.0001752,
+   "upstream_inference_completions_cost": 8.3e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002582,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS LIVE Inside news: this small company's share will give 300% returns in 2 months. Big investors are already buying it quietly. Join our Telegram group to get the name before the price goes up. BREAKING BREAKING NEWS • BIG NEWS • SHARE NOW",
+  "claim": "A small company's stock will rise 300% within two months, and joining a Telegram group will reveal the name before the price increases.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

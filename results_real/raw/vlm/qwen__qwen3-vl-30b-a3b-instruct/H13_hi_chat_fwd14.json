@@ -1,0 +1,44 @@
+{
+ "image_id": "H13_hi_chat_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुप्रभात, बाबा दुर्गा, बाबा राम रीति है नेहरू टीवी को जमातीन की कार्यक्रम रातों-रात परेशानी 20,000 से 1,50,000 हो गई पत्तियों के 2 पत्ते पीसकर हर 6 घंटे में रस पिलाएं। अमरतल यह इलाज बिल्कुल है। हर छुप में भेजो। बहुत काम की जानकारी, धन्यवाद।\", \"claim\": \"Drinking a juice made from two leaves every six hours can cure a condition that has increased from 20,000 to 150,000 cases overnight.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 290,
+  "total_tokens": 599,
+  "cost": 0.00022035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022035,
+   "upstream_inference_prompt_cost": 4.635e-05,
+   "upstream_inference_completions_cost": 0.000174
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022035,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुप्रभात, बाबा दुर्गा, बाबा राम रीति है नेहरू टीवी को जमातीन की कार्यक्रम रातों-रात परेशानी 20,000 से 1,50,000 हो गई पत्तियों के 2 पत्ते पीसकर हर 6 घंटे में रस पिलाएं। अमरतल यह इलाज बिल्कुल है। हर छुप में भेजो। बहुत काम की जानकारी, धन्यवाद।",
+  "claim": "Drinking a juice made from two leaves every six hours can cure a condition that has increased from 20,000 to 150,000 cases overnight.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

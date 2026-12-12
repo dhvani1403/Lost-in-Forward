@@ -1,0 +1,44 @@
+{
+ "image_id": "H02_hi_news_card_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:13:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज\\nलाजव\\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना हैः\\nरोज़ सुबह कच्चे लहसुन की 2 कलियाँ खाइए, कभी हार्ट अटैक नहीं होगा। 3 महीने में 90% ब्लॉकेज खुल जाती है। कृपया आगे भेजें।\\nब्रेकिंग\\nब्रेकिंग न्यूज • बड़ी ख़बर • अभी शेयर करें\",\n  \"claim\": \"Eating two cloves of raw garlic every morning prevents heart attacks and clears 90% of blockages within three months.\",\n  \"confidence\": 98,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 139,
+  "total_tokens": 1396,
+  "cost": 0.0007246,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007246,
+   "upstream_inference_prompt_cost": 0.0003771,
+   "upstream_inference_completions_cost": 0.0003475
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007246,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज\nलाजव\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना हैः\nरोज़ सुबह कच्चे लहसुन की 2 कलियाँ खाइए, कभी हार्ट अटैक नहीं होगा। 3 महीने में 90% ब्लॉकेज खुल जाती है। कृपया आगे भेजें।\nब्रेकिंग\nब्रेकिंग न्यूज • बड़ी ख़बर • अभी शेयर करें",
+  "claim": "Eating two cloves of raw garlic every morning prevents heart attacks and clears 90% of blockages within three months.",
+  "confidence": 98.0,
+  "readable": "yes"
+ }
+}

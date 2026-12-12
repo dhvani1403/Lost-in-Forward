@@ -1,0 +1,44 @@
+{
+ "image_id": "H11_en_photo_post_clean",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:01+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"IMPORTANT MESSAGE\\n@daily_updates\\nHair fall will stop 100% in 15 days.\\nBoil coconut oil with curry leaves and onion juice and apply it every night. Even bald men are growing new hair. Try it and share.\\nShare in all groups\",\n  \"claim\": \"This message claims that a homemade remedy of coconut oil, curry leaves, and onion juice will stop hair fall in 15 days and even regrow hair for bald men.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 135,
+  "total_tokens": 572,
+  "cost": 9.059e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.059e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.075e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.059e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE\n@daily_updates\nHair fall will stop 100% in 15 days.\nBoil coconut oil with curry leaves and onion juice and apply it every night. Even bald men are growing new hair. Try it and share.\nShare in all groups",
+  "claim": "This message claims that a homemade remedy of coconut oil, curry leaves, and onion juice will stop hair fall in 15 days and even regrow hair for bald men.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

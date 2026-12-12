@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_hi_news_card_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:27+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़ बिना CIBIL चेक के लोन मंजूर! 10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फीस UPI से भरिए। ऑफर स्लिप आज के लिए! बिक्री बिक्री न्यूज़ - बड़ी खबर - अभी लें लोन कार्ड\", \"claim\": \"You can get a loan of ₹50,000 in 10 minutes without a CIBIL check by paying a ₹499 processing fee via UPI.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 246,
+  "total_tokens": 483,
+  "cost": 0.00018315,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018315,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001476
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018315,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ बिना CIBIL चेक के लोन मंजूर! 10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फीस UPI से भरिए। ऑफर स्लिप आज के लिए! बिक्री बिक्री न्यूज़ - बड़ी खबर - अभी लें लोन कार्ड",
+  "claim": "You can get a loan of ₹50,000 in 10 minutes without a CIBIL check by paying a ₹499 processing fee via UPI.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

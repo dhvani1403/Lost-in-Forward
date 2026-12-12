@@ -1,0 +1,44 @@
+{
+ "image_id": "H02_hi_good_morning_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:00:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना है:\\nरोज सुबह कपड़े लसून की 2 कलियाँ खाएं, कभी हार्ट अटैक नहीं होगा। महीने में 90% दिल की बीमारी खुल जाती है। कृपया आगे भेजें।\", \"claim\": \"A heart specialist in Mumbai claims that eating two cloves of garlic every morning can prevent heart attacks and cure 90% of heart diseases within a month.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 213,
+  "total_tokens": 466,
+  "cost": 0.00016575,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016575,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001278
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016575,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना है:\nरोज सुबह कपड़े लसून की 2 कलियाँ खाएं, कभी हार्ट अटैक नहीं होगा। महीने में 90% दिल की बीमारी खुल जाती है। कृपया आगे भेजें।",
+  "claim": "A heart specialist in Mumbai claims that eating two cloves of garlic every morning can prevent heart attacks and cure 90% of heart diseases within a month.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

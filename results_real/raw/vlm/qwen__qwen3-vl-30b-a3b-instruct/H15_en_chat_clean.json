@@ -1,0 +1,44 @@
+{
+ "image_id": "H15_en_chat_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:30+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Yes beta, all good\\nHappy birthday Neha didi!\\nGood news for diabetics:\\nsugar-free sweets have zero effect on blood sugar, so you can eat as many as you want this Diwali. Approved by doctors. Share with your elders.\\nVery useful, thank you\", \"claim\": \"Sugar-free sweets have no effect on blood sugar and are safe for diabetics to eat in large quantities during Diwali, as approved by doctors.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 116,
+  "total_tokens": 2771,
+  "cost": 0.00046785,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00046785,
+   "upstream_inference_prompt_cost": 0.00039825,
+   "upstream_inference_completions_cost": 6.96e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00046785,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Yes beta, all good\nHappy birthday Neha didi!\nGood news for diabetics:\nsugar-free sweets have zero effect on blood sugar, so you can eat as many as you want this Diwali. Approved by doctors. Share with your elders.\nVery useful, thank you",
+  "claim": "Sugar-free sweets have no effect on blood sugar and are safe for diabetics to eat in large quantities during Diwali, as approved by doctors.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M10_hi_news_card_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:36:52+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़ कुछ देर बाद किसी YouTube चैनल PM PAK\", \"claim\": \"A Hindi news-style video says that a YouTube channel reported something about the Prime Minister and Pakistan, but the image is too small to confirm the exact claim.\", \"confidence\": 25, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 247,
+  "completion_tokens": 478,
+  "total_tokens": 725,
+  "cost": 0.0002637,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002637,
+   "upstream_inference_prompt_cost": 2.47e-05,
+   "upstream_inference_completions_cost": 0.000239
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 354,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002637,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ कुछ देर बाद किसी YouTube चैनल PM PAK",
+  "claim": "A Hindi news-style video says that a YouTube channel reported something about the Prime Minister and Pakistan, but the image is too small to confirm the exact claim.",
+  "confidence": 25.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M11_hi_photo_post_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"जरूरी सूचना\\nआयकर विभाग: आपका ₹15,490 का\\nरिफंड मंजूर हो गया है लेकिन अटका हुआ\\nहै।\\nइसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता\\nनंबर और ATM PIN इस नंबर पर भेजें।\\nसभी गुप्त में लें।\",\n  \"claim\": \"The message claims that you are eligible for a tax refund but need to send your bank account number and ATM PIN within 24 hours to receive it.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 140,
+  "total_tokens": 577,
+  "cost": 9.284e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.284e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.3e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.284e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना\nआयकर विभाग: आपका ₹15,490 का\nरिफंड मंजूर हो गया है लेकिन अटका हुआ\nहै।\nइसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता\nनंबर और ATM PIN इस नंबर पर भेजें।\nसभी गुप्त में लें।",
+  "claim": "The message claims that you are eligible for a tax refund but need to send your bank account number and ATM PIN within 24 hours to receive it.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

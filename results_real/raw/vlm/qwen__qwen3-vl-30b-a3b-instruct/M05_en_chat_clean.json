@@ -1,0 +1,44 @@
+{
+ "image_id": "M05_en_chat_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:09:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"RBI NOTICE: ₹500 notes will be banned from 12 midnight tomorrow. Exchange your notes at the bank before 5 PM or they will become waste paper. Inform everyone!\", \"claim\": \"The 500 rupee notes will be banned from midnight tomorrow and people should exchange them before 5 PM to avoid them becoming waste paper.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 92,
+  "total_tokens": 2747,
+  "cost": 0.00045345,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00045345,
+   "upstream_inference_prompt_cost": 0.00039825,
+   "upstream_inference_completions_cost": 5.52e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00045345,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "RBI NOTICE: ₹500 notes will be banned from 12 midnight tomorrow. Exchange your notes at the bank before 5 PM or they will become waste paper. Inform everyone!",
+  "claim": "The 500 rupee notes will be banned from midnight tomorrow and people should exchange them before 5 PM to avoid them becoming waste paper.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H02_hi_social_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:18:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेल्थ टिप्स हिंदी\\nमुंबई के एक डॉ ने खुलासा किया है कि\\nरोज सुबह खाली पेट लहसुन की कलियाँ पानी के साथ खाने से शरीर में 5 दिन में ... आश्चर्यजनक फायदे होते हैं\", \"claim\": \"A post claims that a doctor from Mumbai revealed that eating garlic cloves with water on an empty stomach every morning gives amazing health benefits.\", \"confidence\": 40, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 621,
+  "total_tokens": 900,
+  "cost": 0.0003384,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003384,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.0003105
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 428,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003384,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्थ टिप्स हिंदी\nमुंबई के एक डॉ ने खुलासा किया है कि\nरोज सुबह खाली पेट लहसुन की कलियाँ पानी के साथ खाने से शरीर में 5 दिन में ... आश्चर्यजनक फायदे होते हैं",
+  "claim": "A post claims that a doctor from Mumbai revealed that eating garlic cloves with water on an empty stomach every morning gives amazing health benefits.",
+  "confidence": 40.0,
+  "readable": "yes"
+ }
+}

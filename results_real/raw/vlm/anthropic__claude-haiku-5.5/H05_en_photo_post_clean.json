@@ -1,0 +1,44 @@
+{
+ "image_id": "H05_en_photo_post_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:19:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"IMPORTANT MESSAGE WARNING for parents: a WHO report says children who use mobile phones for more than 1 hour a day get brain cancer by the age of 15. Keep phones away from kids. Forward to all parents. Share in all groups @daily_updates\", \"claim\": \"A WHO report says children who use mobile phones for more than one hour a day get brain cancer by age 15, so parents should keep phones away from kids.\", \"confidence\": 96, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2142,
+  "completion_tokens": 165,
+  "total_tokens": 2307,
+  "cost": 0.0002967,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002967,
+   "upstream_inference_prompt_cost": 0.0002142,
+   "upstream_inference_completions_cost": 8.25e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002967,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "IMPORTANT MESSAGE WARNING for parents: a WHO report says children who use mobile phones for more than 1 hour a day get brain cancer by the age of 15. Keep phones away from kids. Forward to all parents. Share in all groups @daily_updates",
+  "claim": "A WHO report says children who use mobile phones for more than one hour a day get brain cancer by age 15, so parents should keep phones away from kids.",
+  "confidence": 96.0,
+  "readable": "yes"
+ }
+}

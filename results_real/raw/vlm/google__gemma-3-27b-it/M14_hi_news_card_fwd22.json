@@ -1,0 +1,44 @@
+{
+ "image_id": "M14_hi_news_card_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:58:40+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"यह खबर ऐसी है जो सभी को चौंका देगी।\\nएक ऐसा सच जो हैरान कर देगा।\\nब्रेकिंग न्यूज़: चीन में एक रहस्यमय बीमारी फैली है, जिससे लोग अंधे हो रहे हैं।\\nयह बीमारी बहुत ही घातक है।\\nविशेषज्ञों का कहना है कि यह बीमारी वायरस के कारण हो रही है।\\nयह वायरस बहुत ही तेजी से फैल रहा है।\\nचीन सरकार ने इस बीमारी को रोकने के लिए कई कदम उठाए हैं।\\nलेकिन अभी तक इस बीमारी पर काबू नहीं पाया जा सका है।\\nयह खबर पूरी दुनिया में दहशत फैला रही है।\",\n  \"claim\": \"A mysterious disease is spreading in China causing people to go blind.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 176,
+  "total_tokens": 613,
+  "cost": 6.312e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.312e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.816e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 6.312e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "यह खबर ऐसी है जो सभी को चौंका देगी।\nएक ऐसा सच जो हैरान कर देगा।\nब्रेकिंग न्यूज़: चीन में एक रहस्यमय बीमारी फैली है, जिससे लोग अंधे हो रहे हैं।\nयह बीमारी बहुत ही घातक है।\nविशेषज्ञों का कहना है कि यह बीमारी वायरस के कारण हो रही है।\nयह वायरस बहुत ही तेजी से फैल रहा है।\nचीन सरकार ने इस बीमारी को रोकने के लिए कई कदम उठाए हैं।\nलेकिन अभी तक इस बीमारी पर काबू नहीं पाया जा सका है।\nयह खबर पूरी दुनिया में दहशत फैला रही है।",
+  "claim": "A mysterious disease is spreading in China causing people to go blind.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

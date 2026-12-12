@@ -1,0 +1,44 @@
+{
+ "image_id": "M09_en_notice_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:17+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"NOTICE\\nNew rule from 1 January:\\nbanks will seize all fixed\\ndeposits above ₹5 lakh to\\nrecover bad loans. Withdraw\\nyour money now. My friend\\nworks in a bank, this news is\\nconfirmed.\",\n  \"claim\": \"Banks will seize fixed deposits above 5 lakh rupees to recover bad loans.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 108,
+  "total_tokens": 545,
+  "cost": 7.844e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.844e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 4.86e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.844e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "NOTICE\nNew rule from 1 January:\nbanks will seize all fixed\ndeposits above ₹5 lakh to\nrecover bad loans. Withdraw\nyour money now. My friend\nworks in a bank, this news is\nconfirmed.",
+  "claim": "Banks will seize fixed deposits above 5 lakh rupees to recover bad loans.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

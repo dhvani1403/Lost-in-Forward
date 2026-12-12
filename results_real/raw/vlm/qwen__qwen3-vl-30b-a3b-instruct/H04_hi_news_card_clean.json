@@ -1,0 +1,44 @@
+{
+ "image_id": "H04_hi_news_card_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:47+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़\\nलाइव\\nडायबिटीज़ के मरीज़ अपनी गोलियाँ बंद करें!\\nरोज़ रात काली मिर्च वाला एक कप हल्दी दूध पीने से सिर्फ 30 दिन में शुगर नॉर्मल हो जाती है। आयुर्वेद से साबित। हर डायबिटीज़ मरीज़ को भेजें।\\nब्रेकिंग\\nब्रेकिंग न्यूज़ • बड़ी खबर • अभी शेयर करें\", \"claim\": \"Diabetes patients should stop their medicine and drink a cup of turmeric milk with black pepper every night for 30 days to normalize sugar levels, as proven by Ayurveda.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1329,
+  "completion_tokens": 303,
+  "total_tokens": 1632,
+  "cost": 0.00038115,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038115,
+   "upstream_inference_prompt_cost": 0.00019935,
+   "upstream_inference_completions_cost": 0.0001818
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00038115,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nलाइव\nडायबिटीज़ के मरीज़ अपनी गोलियाँ बंद करें!\nरोज़ रात काली मिर्च वाला एक कप हल्दी दूध पीने से सिर्फ 30 दिन में शुगर नॉर्मल हो जाती है। आयुर्वेद से साबित। हर डायबिटीज़ मरीज़ को भेजें।\nब्रेकिंग\nब्रेकिंग न्यूज़ • बड़ी खबर • अभी शेयर करें",
+  "claim": "Diabetes patients should stop their medicine and drink a cup of turmeric milk with black pepper every night for 30 days to normalize sugar levels, as proven by Ayurveda.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

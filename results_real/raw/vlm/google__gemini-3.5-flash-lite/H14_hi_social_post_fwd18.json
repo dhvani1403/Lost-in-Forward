@@ -1,0 +1,44 @@
+{
+ "image_id": "H14_hi_social_post_fwd18",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:14:04+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"रात को सोने के मोजों में कटा हुआ प्याज रख दीजिए। यह पैरों के रास्ते बुखार और कीटाणु खींच लेता है और सुबह तक बुखार उतर जाता है। पुराना नुस्खा, रूप में काम करता है।\",\n  \"claim\": \"Putting cut onions in your socks overnight draws out fever and germs through your feet and lowers the fever by morning.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 105,
+  "total_tokens": 1346,
+  "cost": 0.0006348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006348,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.0002625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006348,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "रात को सोने के मोजों में कटा हुआ प्याज रख दीजिए। यह पैरों के रास्ते बुखार और कीटाणु खींच लेता है और सुबह तक बुखार उतर जाता है। पुराना नुस्खा, रूप में काम करता है।",
+  "claim": "Putting cut onions in your socks overnight draws out fever and germs through your feet and lowers the fever by morning.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

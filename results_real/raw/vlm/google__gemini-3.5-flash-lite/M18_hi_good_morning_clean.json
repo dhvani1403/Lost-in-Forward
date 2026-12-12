@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_hi_good_morning_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात\\nबिना CIBIL चेक के लोन मंजूर!\\n10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ़ीस UPI से भरिए। ऑफ़र सिर्फ़ आज के लिए।\",\n  \"claim\": \"Loans of 50,000 are approved in 10 minutes without a CIBIL check upon paying a processing fee of 499 via UPI.\",\n  \"confidence\": 100,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 130,
+  "total_tokens": 1371,
+  "cost": 0.0006973,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006973,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.000325
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006973,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nबिना CIBIL चेक के लोन मंजूर!\n10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ़ीस UPI से भरिए। ऑफ़र सिर्फ़ आज के लिए।",
+  "claim": "Loans of 50,000 are approved in 10 minutes without a CIBIL check upon paying a processing fee of 499 via UPI.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

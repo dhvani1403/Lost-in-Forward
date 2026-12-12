@@ -1,0 +1,44 @@
+{
+ "image_id": "M07_en_chat_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:34:05+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"9:41 4G 78% Family Group ❤️ Ramesh, Priya, Sunita, Rahul, you Today Sunita Aunty Yes beta, all good 9:28 pm Rahul Happy birthday Neha didi! 9:32 pm Mama ji Forwarded many times Congratulations! Your mobile number has won ₹25,00,000 in the National Lucky Draw. To receive the prize money in your account, tell our officer the 6-digit OTP you just received. 9:38 pm Sunita Aunty Very useful, thank you 9:39 pm Message\", \"claim\": \"A forwarded message claims the recipient's mobile number won ₹25,00,000 in a National Lucky Draw and asks them to share the 6-digit OTP they just received to get the prize.\", \"confidence\": 96, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3507,
+  "completion_tokens": 286,
+  "total_tokens": 3793,
+  "cost": 0.0004937,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004937,
+   "upstream_inference_prompt_cost": 0.0003507,
+   "upstream_inference_completions_cost": 0.000143
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004937,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "9:41 4G 78% Family Group ❤️ Ramesh, Priya, Sunita, Rahul, you Today Sunita Aunty Yes beta, all good 9:28 pm Rahul Happy birthday Neha didi! 9:32 pm Mama ji Forwarded many times Congratulations! Your mobile number has won ₹25,00,000 in the National Lucky Draw. To receive the prize money in your account, tell our officer the 6-digit OTP you just received. 9:38 pm Sunita Aunty Very useful, thank you 9:39 pm Message",
+  "claim": "A forwarded message claims the recipient's mobile number won ₹25,00,000 in a National Lucky Draw and asks them to share the 6-digit OTP they just received to get the prize.",
+  "confidence": 96.0,
+  "readable": "yes"
+ }
+}

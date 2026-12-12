@@ -1,0 +1,44 @@
+{
+ "image_id": "M12_hi_news_card_clean",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n\"text\": \"ब्रेकिंग न्यूज़ लाइव फ़्री लैपटॉप योजना 2026: 18 से 25 साल के हर ग्रेजुएट को सरकार की तरफ़ से मुफ़्त लैपटॉप मिलेगा। वेबसाइट बंद होने से पहले रजिस्टर करें। सिर्फ़ 2 दिन बाकी! ब्रेकिंग ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें\",\n\"claim\": \"The government is offering a free laptop to every graduate aged 18 to 25 under the Free Laptop Scheme 2026, with only 2 days left to register.\",\n\"confidence\": 100,\n\"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 138,
+  "total_tokens": 1395,
+  "cost": 0.0007221,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007221,
+   "upstream_inference_prompt_cost": 0.0003771,
+   "upstream_inference_completions_cost": 0.000345
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007221,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़ लाइव फ़्री लैपटॉप योजना 2026: 18 से 25 साल के हर ग्रेजुएट को सरकार की तरफ़ से मुफ़्त लैपटॉप मिलेगा। वेबसाइट बंद होने से पहले रजिस्टर करें। सिर्फ़ 2 दिन बाकी! ब्रेकिंग ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें",
+  "claim": "The government is offering a free laptop to every graduate aged 18 to 25 under the Free Laptop Scheme 2026, with only 2 days left to register.",
+  "confidence": 100.0,
+  "readable": "yes"
+ }
+}

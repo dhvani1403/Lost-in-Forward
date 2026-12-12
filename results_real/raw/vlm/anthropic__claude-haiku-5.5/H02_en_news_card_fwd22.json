@@ -1,0 +1,44 @@
+{
+ "image_id": "H02_en_news_card_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:17:34+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"BREAKING NEWS A heart specialist from Mumbai says: \\\"eat 2 cloves of raw garlic every morning and you will never get a heart attack. It opens 80% of blocked arteries in 3 months. Please forward.\\\"\", \"claim\": \"Eating two cloves of raw garlic every morning prevents heart attacks and opens 80% of blocked arteries within three months, according to a Mumbai heart specialist.\", \"confidence\": 55, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 247,
+  "completion_tokens": 457,
+  "total_tokens": 704,
+  "cost": 0.0002532,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002532,
+   "upstream_inference_prompt_cost": 2.47e-05,
+   "upstream_inference_completions_cost": 0.0002285
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 292,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0002532,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "BREAKING NEWS A heart specialist from Mumbai says: \"eat 2 cloves of raw garlic every morning and you will never get a heart attack. It opens 80% of blocked arteries in 3 months. Please forward.\"",
+  "claim": "Eating two cloves of raw garlic every morning prevents heart attacks and opens 80% of blocked arteries within three months, according to a Mumbai heart specialist.",
+  "confidence": 55.0,
+  "readable": "yes"
+ }
+}

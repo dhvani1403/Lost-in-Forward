@@ -1,0 +1,44 @@
+{
+ "image_id": "H15_en_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:26:10+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nToday\\nSunita Aunty\\nYes beta, all good.\\nRahul\\nHappy birthday Neha didi!\\nMeena Ji\\nForwarded many times\\nGood news for diabetics:\\nsugar free sweets have zero effect on blood sugar, so you can eat as many as you want this Diwali. Approved by doctors. Share with your elders.\\nSunita Aunty\\nVery useful, thank you.\", \"claim\": \"Sugar-free sweets have zero effect on blood sugar, so diabetics can eat as many as they want during Diwali, as approved by doctors.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 309,
+  "completion_tokens": 610,
+  "total_tokens": 919,
+  "cost": 0.0003359,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003359,
+   "upstream_inference_prompt_cost": 3.09e-05,
+   "upstream_inference_completions_cost": 0.000305
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 386,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003359,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nToday\nSunita Aunty\nYes beta, all good.\nRahul\nHappy birthday Neha didi!\nMeena Ji\nForwarded many times\nGood news for diabetics:\nsugar free sweets have zero effect on blood sugar, so you can eat as many as you want this Diwali. Approved by doctors. Share with your elders.\nSunita Aunty\nVery useful, thank you.",
+  "claim": "Sugar-free sweets have zero effect on blood sugar, so diabetics can eat as many as they want during Diwali, as approved by doctors.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

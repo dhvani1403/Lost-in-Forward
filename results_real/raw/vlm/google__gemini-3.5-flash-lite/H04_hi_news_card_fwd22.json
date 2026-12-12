@@ -1,0 +1,44 @@
+{
+ "image_id": "H04_hi_news_card_fwd22",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:13:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"डायबिटीज के मरीज अपनी गोलियां बंद करें !\\nरोज रात बस्ती जिसे उबाल कर जरा सा हल्दी दूध पीने से सिर्फ 15 दिन में शुगर कंट्रोल हो जाती है। आयुर्वेद में सांगित इस आयुर्वेदिक तरीके को देखें।\",\n  \"claim\": \"Drinking turmeric milk every night after boiling it can control diabetes and sugar levels within 15 days.\",\n  \"confidence\": 85,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 104,
+  "total_tokens": 1361,
+  "cost": 0.0006371,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006371,
+   "upstream_inference_prompt_cost": 0.0003771,
+   "upstream_inference_completions_cost": 0.00026
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006371,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "डायबिटीज के मरीज अपनी गोलियां बंद करें !\nरोज रात बस्ती जिसे उबाल कर जरा सा हल्दी दूध पीने से सिर्फ 15 दिन में शुगर कंट्रोल हो जाती है। आयुर्वेद में सांगित इस आयुर्वेदिक तरीके को देखें।",
+  "claim": "Drinking turmeric milk every night after boiling it can control diabetes and sugar levels within 15 days.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

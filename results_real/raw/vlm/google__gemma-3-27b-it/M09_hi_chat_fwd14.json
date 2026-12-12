@@ -1,0 +1,44 @@
+{
+ "image_id": "M09_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:57:26+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nखोजें, सिंक, सुनील, कपूर, माया\\n\\nपुनीत जोशी\\nही बेटा, सब ठीक है\\n\\nमाया\\nमेरा दीदी को जन्मदिन की बधाई।\\n\\nपुनीत जोशी\\n\\nराजेश जी\\n1 जनवरी से नया नियम:\\nअब बैंक लोन की वसूली के लिए ₹5 लाख से ज्यादा की FD जल्द ही जब्त कर लोगे। अभी अपना पैसा निकाल लीजिए। यह दोस्त दीदा में काम करता है। खबर पक्की है।\\n\\nपुनीत जोशी\\nबहुत काम की जानकारी, धन्यवाद\\n\\nलिखें...\",\n  \"claim\": \"A new rule starting January 1st will allow banks to seize fixed deposits over ₹5 lakh to recover loans.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 194,
+  "total_tokens": 631,
+  "cost": 0.00011714,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011714,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.73e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011714,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nखोजें, सिंक, सुनील, कपूर, माया\n\nपुनीत जोशी\nही बेटा, सब ठीक है\n\nमाया\nमेरा दीदी को जन्मदिन की बधाई।\n\nपुनीत जोशी\n\nराजेश जी\n1 जनवरी से नया नियम:\nअब बैंक लोन की वसूली के लिए ₹5 लाख से ज्यादा की FD जल्द ही जब्त कर लोगे। अभी अपना पैसा निकाल लीजिए। यह दोस्त दीदा में काम करता है। खबर पक्की है।\n\nपुनीत जोशी\nबहुत काम की जानकारी, धन्यवाद\n\nलिखें...",
+  "claim": "A new rule starting January 1st will allow banks to seize fixed deposits over ₹5 lakh to recover loans.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

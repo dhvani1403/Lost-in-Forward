@@ -1,0 +1,44 @@
+{
+ "image_id": "M08_hi_good_morning_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:10:15+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nकिसी जीव के साथ में कभी भी गिर जाना नहीं चाहिए। जिस जीव के साथ आप गिर जाते हैं वह आपको अपने आप में बदल देता है। आप उसके जीवन का हिस्सा बन जाते हैं।\", \"claim\": \"The message claims that falling with any living being changes you and makes you a part of their life.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 190,
+  "total_tokens": 435,
+  "cost": 0.00015075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015075,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.000114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015075,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nकिसी जीव के साथ में कभी भी गिर जाना नहीं चाहिए। जिस जीव के साथ आप गिर जाते हैं वह आपको अपने आप में बदल देता है। आप उसके जीवन का हिस्सा बन जाते हैं।",
+  "claim": "The message claims that falling with any living being changes you and makes you a part of their life.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

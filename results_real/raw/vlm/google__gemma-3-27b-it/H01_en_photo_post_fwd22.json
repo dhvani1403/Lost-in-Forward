@@ -1,0 +1,44 @@
+{
+ "image_id": "H01_en_photo_post_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:52:22+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Doctors at AIIMS have confirmed drinking one glass of hot water every morning on an empty stomach cures there in 10 days, No medicine needed. Starts with your family!\",\n  \"claim\": \"Drinking a glass of hot water every morning on an empty stomach can cure illnesses in 10 days without medication, according to doctors at AIIMS.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 103,
+  "total_tokens": 540,
+  "cost": 5.144e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.144e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 1.648e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.144e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Doctors at AIIMS have confirmed drinking one glass of hot water every morning on an empty stomach cures there in 10 days, No medicine needed. Starts with your family!",
+  "claim": "Drinking a glass of hot water every morning on an empty stomach can cure illnesses in 10 days without medication, according to doctors at AIIMS.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

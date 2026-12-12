@@ -1,0 +1,44 @@
+{
+ "image_id": "M13_hi_notice_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:11:31+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुचना विद्युत उपकरण, फिसलने वाली जगह विद्युत आपूर्ति व छोटे के कारण अगले साल 30 बजे आपूर्ति विघटित कर दी जाएगी। अधिकारी जानकारी देने के लिए दुर्घटना रोकने के लिए अधिकारी जानकारी देने के लिए दुर्घटना रोकने के लिए\", \"claim\": \"An electrical supply will be disrupted at 30 o'clock next year due to electrical equipment and slippery areas, and officials are providing information to prevent accidents.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 260,
+  "total_tokens": 505,
+  "cost": 0.00019275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019275,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.000156
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00019275,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुचना विद्युत उपकरण, फिसलने वाली जगह विद्युत आपूर्ति व छोटे के कारण अगले साल 30 बजे आपूर्ति विघटित कर दी जाएगी। अधिकारी जानकारी देने के लिए दुर्घटना रोकने के लिए अधिकारी जानकारी देने के लिए दुर्घटना रोकने के लिए",
+  "claim": "An electrical supply will be disrupted at 30 o'clock next year due to electrical equipment and slippery areas, and officials are providing information to prevent accidents.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

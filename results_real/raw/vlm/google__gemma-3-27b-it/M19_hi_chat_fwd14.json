@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_hi_chat_fwd14",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:59:27+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"परिवार ग्रुप ❤️\\nखेलें, सीखें, जुड़ें, यादें बनाएं\\nकुलिश जीटी\\nही देता, सब ठीक है\\nनेहा दीदी को जन्मदिन की बधाई।\\nराजेश जी\\nनमस्ते जी।\\nशुभकामनाएँ जी\\nमनुष्यबल फंड अब 100% सुरक्षित है।\\nआपका आपके पैसे की गारंटी देती है। आप ₹1 भी नहीं गंवा सकते। हर महीने अपनी पूरी मिलती मनुष्यबल फंड में वापस।\\nकुलिश जीटी\\nबहुत काम की जानकारी, धन्यवाद\\nलिखें\",\n  \"claim\": \"The message claims that a 'Manushyabal Fund' is now 100% safe and guarantees your money, with no risk of loss and full monthly returns.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 195,
+  "total_tokens": 632,
+  "cost": 9.26e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.26e-05,
+   "upstream_inference_prompt_cost": 3.41e-05,
+   "upstream_inference_completions_cost": 5.85e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.26e-05,
+ "provider": "Nebius",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार ग्रुप ❤️\nखेलें, सीखें, जुड़ें, यादें बनाएं\nकुलिश जीटी\nही देता, सब ठीक है\nनेहा दीदी को जन्मदिन की बधाई।\nराजेश जी\nनमस्ते जी।\nशुभकामनाएँ जी\nमनुष्यबल फंड अब 100% सुरक्षित है।\nआपका आपके पैसे की गारंटी देती है। आप ₹1 भी नहीं गंवा सकते। हर महीने अपनी पूरी मिलती मनुष्यबल फंड में वापस।\nकुलिश जीटी\nबहुत काम की जानकारी, धन्यवाद\nलिखें",
+  "claim": "The message claims that a 'Manushyabal Fund' is now 100% safe and guarantees your money, with no risk of loss and full monthly returns.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

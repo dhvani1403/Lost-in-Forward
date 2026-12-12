@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:52+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देशभक्ति न्यूज़ सुबह 10 बजे से पहले 10 मिलियन पानी की लीटर, जिन्होंने में दोबारा कभी रिसीवडी नहीं होगी। इस आपातकालीन बॉर्डर बैरियर में 5 लाख लोग रोके हो चुके हैं । इस बार पाई और आपे भेजें\", \"claim\": \"A news report claims that over 10 million liters of water were received before 10 AM, and 500,000 people have been stopped at an emergency border barrier.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 243,
+  "total_tokens": 480,
+  "cost": 0.00018135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018135,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.0001458
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018135,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देशभक्ति न्यूज़ सुबह 10 बजे से पहले 10 मिलियन पानी की लीटर, जिन्होंने में दोबारा कभी रिसीवडी नहीं होगी। इस आपातकालीन बॉर्डर बैरियर में 5 लाख लोग रोके हो चुके हैं । इस बार पाई और आपे भेजें",
+  "claim": "A news report claims that over 10 million liters of water were received before 10 AM, and 500,000 people have been stopped at an emergency border barrier.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

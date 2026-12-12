@@ -1,0 +1,44 @@
+{
+ "image_id": "M17_en_chat_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:59:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Family Group\\nGood morning, all\\nYesterday at 8:28 PM\\nKaren:\\nGood morning Natacha, did\\nKaren:\\nsee my message?\\nYesterday at 8:28 PM\\nNatacha:\\nNo sorry, didn’t see it.\\nYesterday at 8:29 PM\\nKaren:\\nBreak about Bloomingdale’s with change $600, for 30 days of employment about $70.00\\nKaren:\\nBloomingdale’s employment opportunity!!\\nKaren:\\nBloomingdale’s employment opportunity!!\\nNatacha:\\nNo way! Thank you.\",\n  \"claim\": \"Bloomingdale's is offering a job with a $600 payout after 30 days of employment, earning about $70 per day.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 208,
+  "total_tokens": 645,
+  "cost": 0.00012344,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012344,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 9.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00012344,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nGood morning, all\nYesterday at 8:28 PM\nKaren:\nGood morning Natacha, did\nKaren:\nsee my message?\nYesterday at 8:28 PM\nNatacha:\nNo sorry, didn’t see it.\nYesterday at 8:29 PM\nKaren:\nBreak about Bloomingdale’s with change $600, for 30 days of employment about $70.00\nKaren:\nBloomingdale’s employment opportunity!!\nKaren:\nBloomingdale’s employment opportunity!!\nNatacha:\nNo way! Thank you.",
+  "claim": "Bloomingdale's is offering a job with a $600 payout after 30 days of employment, earning about $70 per day.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

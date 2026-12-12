@@ -1,0 +1,44 @@
+{
+ "image_id": "M07_en_chat_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:34:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nHappy birthday dear\\nCongratulations!\", \"claim\": \"The message claims the recipient has won a cash prize in a lucky draw and must click a link or send details to claim it.\", \"confidence\": 25, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 267,
+  "completion_tokens": 549,
+  "total_tokens": 816,
+  "cost": 0.0003012,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003012,
+   "upstream_inference_prompt_cost": 2.67e-05,
+   "upstream_inference_completions_cost": 0.0002745
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 461,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003012,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nHappy birthday dear\nCongratulations!",
+  "claim": "The message claims the recipient has won a cash prize in a lucky draw and must click a link or send details to claim it.",
+  "confidence": 25.0,
+  "readable": "yes"
+ }
+}

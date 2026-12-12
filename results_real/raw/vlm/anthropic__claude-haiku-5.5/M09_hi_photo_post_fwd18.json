@@ -1,0 +1,44 @@
+{
+ "image_id": "M09_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:36:02+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अलर्ट सुरक्षा 1 जनवरी से नया नियम: बैंक के हर खाते की सीमा के लिए ₹5 लाख से ज़्यादा की सारी FD अब बंद हो जाएंगी, अपने पैसे निकाल लीजिए। मेरा दोस्त बैंक में अब कभी नहीं जाएगा। सावधान रहें।\", \"claim\": \"A new bank rule starting January 1 will close all fixed deposits above 5 lakh rupees, so people should withdraw their money now.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 701,
+  "total_tokens": 980,
+  "cost": 0.0003784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003784,
+   "upstream_inference_prompt_cost": 2.79e-05,
+   "upstream_inference_completions_cost": 0.0003505
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 490,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003784,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "अलर्ट सुरक्षा 1 जनवरी से नया नियम: बैंक के हर खाते की सीमा के लिए ₹5 लाख से ज़्यादा की सारी FD अब बंद हो जाएंगी, अपने पैसे निकाल लीजिए। मेरा दोस्त बैंक में अब कभी नहीं जाएगा। सावधान रहें।",
+  "claim": "A new bank rule starting January 1 will close all fixed deposits above 5 lakh rupees, so people should withdraw their money now.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

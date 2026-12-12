@@ -1,0 +1,44 @@
+{
+ "image_id": "H12_hi_social_post_fwd22",
+ "model": "google/gemma-3-27b-it",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T07:54:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"Due to debt set in 2016, which is not #Billionaire, attempts did. But this time we have found a way.\\nWe did not use force, threat with…\\nwe’re going to use the most beautiful & sister power that all of 2016 & 2019 we learned together as sister power that\",\n  \"claim\": \"The message claims they have found a way to address a debt from 2016 without using force or threats, relying instead on a collective effort.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 146,
+  "total_tokens": 583,
+  "cost": 8.748e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.748e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 3.504e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.748e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "Due to debt set in 2016, which is not #Billionaire, attempts did. But this time we have found a way.\nWe did not use force, threat with…\nwe’re going to use the most beautiful & sister power that all of 2016 & 2019 we learned together as sister power that",
+  "claim": "The message claims they have found a way to address a debt from 2016 without using force or threats, relying instead on a collective effort.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

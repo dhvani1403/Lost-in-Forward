@@ -1,0 +1,44 @@
+{
+ "image_id": "M03_hi_photo_post_fwd14",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:31:37+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जरूरी सूचना बड़ी घोषणा! नई स्कॉलरशिप योजना के तहत केंद्र सरकार कक्षा 9 से 12 के हर छात्र को ₹5,000 दे रही है। आवेदन की आखिरी तारीख 31 दिसंबर है। सभी छात्रों को भेजें। सभी ग्रुप में भेजें\", \"claim\": \"The central government is giving every student in classes 9 to 12 ₹5,000 under a new scholarship scheme, with a December 31 application deadline, and people should forward it to all students.\", \"confidence\": 80, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 339,
+  "completion_tokens": 591,
+  "total_tokens": 930,
+  "cost": 0.0003294,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003294,
+   "upstream_inference_prompt_cost": 3.39e-05,
+   "upstream_inference_completions_cost": 0.0002955
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 368,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003294,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना बड़ी घोषणा! नई स्कॉलरशिप योजना के तहत केंद्र सरकार कक्षा 9 से 12 के हर छात्र को ₹5,000 दे रही है। आवेदन की आखिरी तारीख 31 दिसंबर है। सभी छात्रों को भेजें। सभी ग्रुप में भेजें",
+  "claim": "The central government is giving every student in classes 9 to 12 ₹5,000 under a new scholarship scheme, with a December 31 application deadline, and people should forward it to all students.",
+  "confidence": 80.0,
+  "readable": "yes"
+ }
+}

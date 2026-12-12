@@ -1,0 +1,44 @@
+{
+ "image_id": "H15_en_notice_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"NOTICE\\nGood news for diabetics:\\nsugar-free sweets have zero effect on blood sugar, so you can eat as many as you want this Diwali. Approved by doctors. Share with your elders.\", \"claim\": \"Sugar-free sweets have no effect on blood sugar and can be eaten freely during Diwali, as approved by doctors.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 91,
+  "total_tokens": 1692,
+  "cost": 0.00029475,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029475,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 5.46e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00029475,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "NOTICE\nGood news for diabetics:\nsugar-free sweets have zero effect on blood sugar, so you can eat as many as you want this Diwali. Approved by doctors. Share with your elders.",
+  "claim": "Sugar-free sweets have no effect on blood sugar and can be eaten freely during Diwali, as approved by doctors.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

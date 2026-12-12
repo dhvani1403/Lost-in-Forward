@@ -1,0 +1,44 @@
+{
+ "image_id": "M15_en_chat_fwd22",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:40:27+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Family Group\\nThe market will wrap up pm after the bumper\\nTake a personal loan at 10% interest and buy\", \"claim\": \"A family group message urges readers to take a personal loan and invest in the market quickly to profit from an expected post-market rally.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 267,
+  "completion_tokens": 573,
+  "total_tokens": 840,
+  "cost": 0.0003132,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003132,
+   "upstream_inference_prompt_cost": 2.67e-05,
+   "upstream_inference_completions_cost": 0.0002865
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 466,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003132,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "Family Group\nThe market will wrap up pm after the bumper\nTake a personal loan at 10% interest and buy",
+  "claim": "A family group message urges readers to take a personal loan and invest in the market quickly to profit from an expected post-market rally.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

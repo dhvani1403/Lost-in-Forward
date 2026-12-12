@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_hi_notice_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:46+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुचना\\nनागरिकों के लिए अब 100% सुरक्षित है।\\nकार्यालय आपके फोन की नामी नहीं है, अगर आपके फोन पर ऐसा लिखा है तो आपके फोन की नामी नहीं है।\", \"claim\": \"The message claims that the phone is now 100% safe for citizens and that the office is not the name of the phone, and if it says so on the phone, it is not the name of the phone.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 200,
+  "total_tokens": 445,
+  "cost": 0.00015675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015675,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 0.00012
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00015675,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुचना\nनागरिकों के लिए अब 100% सुरक्षित है।\nकार्यालय आपके फोन की नामी नहीं है, अगर आपके फोन पर ऐसा लिखा है तो आपके फोन की नामी नहीं है।",
+  "claim": "The message claims that the phone is now 100% safe for citizens and that the office is not the name of the phone, and if it says so on the phone, it is not the name of the phone.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

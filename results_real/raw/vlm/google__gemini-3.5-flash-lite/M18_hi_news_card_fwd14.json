@@ -1,0 +1,44 @@
+{
+ "image_id": "M18_hi_news_card_fwd14",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:15:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"ब्रेकिंग न्यूज़\\nबिना CIBIL चेक के लोन मंजूर!\\n10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ़ीस UPI से भरिए। ऑफ़र सिर्फ़ आज के लिए।\\nब्रेकिंग न्यूज़ - सही खबर - अभी शेयर करें\",\n  \"claim\": \"A loan of 50,000 rupees can be approved without a CIBIL check in 10 minutes by paying a processing fee of 499 rupees via UPI.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 146,
+  "total_tokens": 1403,
+  "cost": 0.0007421,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007421,
+   "upstream_inference_prompt_cost": 0.0003771,
+   "upstream_inference_completions_cost": 0.000365
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007421,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nबिना CIBIL चेक के लोन मंजूर!\n10 मिनट में ₹50,000 आपके खाते में। लोन पाने के लिए बस ₹499 प्रोसेसिंग फ़ीस UPI से भरिए। ऑफ़र सिर्फ़ आज के लिए।\nब्रेकिंग न्यूज़ - सही खबर - अभी शेयर करें",
+  "claim": "A loan of 50,000 rupees can be approved without a CIBIL check in 10 minutes by paying a processing fee of 499 rupees via UPI.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "M02_en_good_morning_fwd22",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:08:55+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"Good Morning\\nseveral FREE today and get\\nFREE in just 10 days.\\nFREE guaranteed returns from a\\ngovernment registered company. Only\\n1000 slots left. Contact us again on\\nWhatsApp.\", \"claim\": \"The message claims that you can get free returns from a government registered company with only 1000 slots left, and you should contact them on WhatsApp.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 245,
+  "completion_tokens": 101,
+  "total_tokens": 346,
+  "cost": 9.735e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.735e-05,
+   "upstream_inference_prompt_cost": 3.675e-05,
+   "upstream_inference_completions_cost": 6.06e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.735e-05,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "Good Morning\nseveral FREE today and get\nFREE in just 10 days.\nFREE guaranteed returns from a\ngovernment registered company. Only\n1000 slots left. Contact us again on\nWhatsApp.",
+  "claim": "The message claims that you can get free returns from a government registered company with only 1000 slots left, and you should contact them on WhatsApp.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

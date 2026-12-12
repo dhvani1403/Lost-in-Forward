@@ -1,0 +1,44 @@
+{
+ "image_id": "H03_hi_photo_post_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:01:17+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जरूरी सूचना दिन में 8 बार 5 मिनट भाप लीजिए। गर्मी से नाक, गले और फेफड़ों के सारे वायरस पर जाते हैं। चीन के डॉक्टरों ने इसी तरह डायरी लोगों को ठीक किया। अभी 10 लोगों को भेजें। आपकी दुआ में भेजें\", \"claim\": \"Breathing steam 8 times for 5 minutes a day helps eliminate viruses from the nose, throat, and lungs, as claimed by doctors in China who used this method to cure patients.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 253,
+  "completion_tokens": 247,
+  "total_tokens": 500,
+  "cost": 0.00018615,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018615,
+   "upstream_inference_prompt_cost": 3.795e-05,
+   "upstream_inference_completions_cost": 0.0001482
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00018615,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "जरूरी सूचना दिन में 8 बार 5 मिनट भाप लीजिए। गर्मी से नाक, गले और फेफड़ों के सारे वायरस पर जाते हैं। चीन के डॉक्टरों ने इसी तरह डायरी लोगों को ठीक किया। अभी 10 लोगों को भेजें। आपकी दुआ में भेजें",
+  "claim": "Breathing steam 8 times for 5 minutes a day helps eliminate viruses from the nose, throat, and lungs, as claimed by doctors in China who used this method to cure patients.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

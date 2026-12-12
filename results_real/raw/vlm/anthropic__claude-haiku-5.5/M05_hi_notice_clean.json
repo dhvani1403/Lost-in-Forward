@@ -1,0 +1,44 @@
+{
+ "image_id": "M05_hi_notice_clean",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:33:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना RBI सूचना: कल रात 12 बजे से ₹500 के नोट बंद हो जाएँगे। शाम 5 बजे से पहले बैंक में नोट बदलवा लें वरना ये रद्दी हो जाएँगे। सबको बताइए!\", \"claim\": \"The RBI will stop ₹500 notes from midnight tonight, so people must exchange them at a bank before 5 PM or the notes will become worthless, and should forward the message to everyone.\", \"confidence\": 93, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2142,
+  "completion_tokens": 190,
+  "total_tokens": 2332,
+  "cost": 0.0003092,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003092,
+   "upstream_inference_prompt_cost": 0.0002142,
+   "upstream_inference_completions_cost": 9.5e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003092,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना RBI सूचना: कल रात 12 बजे से ₹500 के नोट बंद हो जाएँगे। शाम 5 बजे से पहले बैंक में नोट बदलवा लें वरना ये रद्दी हो जाएँगे। सबको बताइए!",
+  "claim": "The RBI will stop ₹500 notes from midnight tonight, so people must exchange them at a bank before 5 PM or the notes will become worthless, and should forward the message to everyone.",
+  "confidence": 93.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "image_id": "H16_hi_news_card_fwd14",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:07:52+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"ब्रेकिंग न्यूज़\\nसुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, जिंदगी में दोबारा कभी एसिडिटी नहीं होगी।\\nइस आपातकालीन वॉटर शेयर करें ये 5 लाख लोग शेयर हो चुके हैं। ज़रूर पढ़ें और आगे भेजें।\\nब्रेकिंग न्यूज़ - बड़ी खबर - आपके लिए कई\", \"claim\": \"Drinking 10 glasses of water before 10 AM will prevent acidity for life.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 237,
+  "completion_tokens": 265,
+  "total_tokens": 502,
+  "cost": 0.00019455,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019455,
+   "upstream_inference_prompt_cost": 3.555e-05,
+   "upstream_inference_completions_cost": 0.000159
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00019455,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "ब्रेकिंग न्यूज़\nसुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, जिंदगी में दोबारा कभी एसिडिटी नहीं होगी।\nइस आपातकालीन वॉटर शेयर करें ये 5 लाख लोग शेयर हो चुके हैं। ज़रूर पढ़ें और आगे भेजें।\nब्रेकिंग न्यूज़ - बड़ी खबर - आपके लिए कई",
+  "claim": "Drinking 10 glasses of water before 10 AM will prevent acidity for life.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

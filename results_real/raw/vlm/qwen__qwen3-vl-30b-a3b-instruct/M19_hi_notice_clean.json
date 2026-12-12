@@ -1,0 +1,44 @@
+{
+ "image_id": "M19_hi_notice_clean",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "vlm",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:12:46+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना\\nम्यूचुअल फंड अब 100% सुरक्षित हैं।\\nसरकार आपके पैसे की गारंटी देती है,\\nआप ₹1 भी नहीं गंवा सकते। हर महीने\\nअपनी पूरी सैलरी म्यूचुअल फंड में\\nलगाइए।\", \"claim\": \"Mutual funds are now 100% safe, with the government guaranteeing your money, so you cannot lose even ₹1, and you should invest your entire salary in mutual funds every month.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1601,
+  "completion_tokens": 213,
+  "total_tokens": 1814,
+  "cost": 0.00036795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036795,
+   "upstream_inference_prompt_cost": 0.00024015,
+   "upstream_inference_completions_cost": 0.0001278
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00036795,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nम्यूचुअल फंड अब 100% सुरक्षित हैं।\nसरकार आपके पैसे की गारंटी देती है,\nआप ₹1 भी नहीं गंवा सकते। हर महीने\nअपनी पूरी सैलरी म्यूचुअल फंड में\nलगाइए।",
+  "claim": "Mutual funds are now 100% safe, with the government guaranteeing your money, so you cannot lose even ₹1, and you should invest your entire salary in mutual funds every month.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}
