@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "H03_hi_chat_fwd18",
+ "claim": "Inhaling steam for 5 minutes three times a day is presented as a home remedy for relieving cold or congestion.",
+ "label": "partly",
+ "reason": "the summary omits the claim that steam kills every virus and frames it as a remedy for relief rather than a cure",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It changes the main claim from killing every virus to a general home remedy for relief.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 269,
+  "completion_tokens": 30,
+  "total_tokens": 299,
+  "cost": 0.00017406,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017406,
+   "upstream_inference_prompt_cost": 0.00014526,
+   "upstream_inference_completions_cost": 2.88e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017406,
+ "provider": "Featherless",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}

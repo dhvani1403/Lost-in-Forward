@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemini-3.5-flash-lite",
+ "image_id": "M20_hi_good_morning_fwd22",
+ "claim": "Charging all your mobile phones in the morning after sending this message will get you money within two days.",
+ "label": "wrong",
+ "reason": "The summary changes the action and time period, stating charging phones instead of forwarding messages and two days instead of three.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary describes a completely different action and reward.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 271,
+  "completion_tokens": 22,
+  "total_tokens": 293,
+  "cost": 8.512e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.512e-05,
+   "upstream_inference_prompt_cost": 7.588e-05,
+   "upstream_inference_completions_cost": 9.24e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.512e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

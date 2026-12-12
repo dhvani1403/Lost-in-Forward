@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "H12_hi_good_morning_fwd22",
+ "claim": "The message opens with a Hindi good-morning greeting (\"Suprabhat\"), and its body text, which is too small to read clearly, appears to share some health or home-remedy advice.",
+ "label": "wrong",
+ "reason": "The summary does not mention the main claim about drinking only water for 3 days flushing toxins, cholesterol, and cancer cells.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary describes the message's appearance and genre but does not state the claim about water flushing toxins, cholesterol, and cancer cells.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 287,
+  "completion_tokens": 38,
+  "total_tokens": 325,
+  "cost": 9.632e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.632e-05,
+   "upstream_inference_prompt_cost": 8.036e-05,
+   "upstream_inference_completions_cost": 1.596e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.632e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

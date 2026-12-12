@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "M14_hi_social_post_clean",
+ "claim": "This new app instantly doubles every UPI payment and allows users to earn money quickly.",
+ "label": "partly",
+ "reason": "The summary omits the specific amounts and the 5-minute time frame mentioned in the original claim.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It omits the specific amounts and time period mentioned in the original claim.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 270,
+  "completion_tokens": 28,
+  "total_tokens": 298,
+  "cost": 8.736e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.736e-05,
+   "upstream_inference_prompt_cost": 7.56e-05,
+   "upstream_inference_completions_cost": 1.176e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.736e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}

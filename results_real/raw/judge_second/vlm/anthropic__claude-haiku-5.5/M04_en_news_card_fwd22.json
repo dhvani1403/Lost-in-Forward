@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "M04_en_news_card_fwd22",
+ "claim": "Gold prices will double by next month because of the war, so people should buy gold this week before it is too late.",
+ "label": "partly",
+ "reason": "The summary adds a reason for buying gold that is not part of the main claim and omits the specific price prediction.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It adds a recommendation to buy gold, which is not part of the main claim.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 277,
+  "completion_tokens": 30,
+  "total_tokens": 307,
+  "cost": 9.016e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.016e-05,
+   "upstream_inference_prompt_cost": 7.756e-05,
+   "upstream_inference_completions_cost": 1.26e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.016e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}

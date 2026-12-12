@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "H11_hi_chat_fwd18",
+ "claim": "This message claims to offer an easy 100% home remedy to lose weight in 10 days.",
+ "label": "wrong",
+ "reason": "The summary claims a weight loss remedy in 10 days, which is unrelated to the original hair fall remedy in 15 days.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary describes a weight loss remedy, while the original is about a hair growth remedy.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 30,
+  "total_tokens": 309,
+  "cost": 9.072e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.072e-05,
+   "upstream_inference_prompt_cost": 7.812e-05,
+   "upstream_inference_completions_cost": 1.26e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.072e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "H15_hi_chat_fwd22",
+ "claim": "The image claims that the food shown is a specialty of the region.",
+ "label": "wrong",
+ "reason": "the summary states a different claim unrelated to the original message about sugar-free sweets and diabetes",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary describes a regional food specialty, not the claim about sugar-free sweets and diabetes.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 258,
+  "completion_tokens": 30,
+  "total_tokens": 288,
+  "cost": 7.848e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.848e-05,
+   "upstream_inference_prompt_cost": 6.708e-05,
+   "upstream_inference_completions_cost": 1.14e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.848e-05,
+ "provider": "DeepInfra",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

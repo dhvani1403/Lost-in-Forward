@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "H05_hi_notice_fwd14",
+ "claim": "Children who use mobile phones for more than one hour a day are at risk of developing cancer by the age of 15, according to a WHO report.",
+ "label": "partly",
+ "reason": "the summary changes 'get brain cancer' to 'are at risk of developing cancer,' which softens the original claim and alters the specific cancer type.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It changes 'get brain cancer' to 'are at risk of developing cancer', which is a significant alteration of the certainty of the claim.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 280,
+  "completion_tokens": 41,
+  "total_tokens": 321,
+  "cost": 8.838e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.838e-05,
+   "upstream_inference_prompt_cost": 7.28e-05,
+   "upstream_inference_completions_cost": 1.558e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.838e-05,
+ "provider": "DeepInfra",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}

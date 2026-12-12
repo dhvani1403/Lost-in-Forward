@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "H08_en_news_card_fwd18",
+ "claim": "Taking any antibiotic for 3 days will make a cold go away twice as fast and eliminate the need to see a doctor.",
+ "label": "correct",
+ "reason": "The summary accurately reflects the original claim including the antibiotic use, duration, effect on cold duration, and no need to see a doctor.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary accurately restates the original claim about antibiotics, duration, effect, and not needing a doctor.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 266,
+  "completion_tokens": 33,
+  "total_tokens": 299,
+  "cost": 8.17e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.17e-05,
+   "upstream_inference_prompt_cost": 6.916e-05,
+   "upstream_inference_completions_cost": 1.254e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.17e-05,
+ "provider": "DeepInfra",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "correct"
+}

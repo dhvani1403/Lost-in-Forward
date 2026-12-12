@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "M17_en_photo_post_fwd14",
+ "claim": "The Reserve Bank of India will begin charging an 18% tax on all UPI payments above ₹2,000 starting next Monday.",
+ "label": "correct",
+ "reason": "The summary accurately restates the main claim with matching details.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary accurately restates the main claim about the RBI, the 18% tax, the ₹2,000 threshold, and the start date.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 272,
+  "completion_tokens": 42,
+  "total_tokens": 314,
+  "cost": 8.668e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.668e-05,
+   "upstream_inference_prompt_cost": 7.072e-05,
+   "upstream_inference_completions_cost": 1.596e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.668e-05,
+ "provider": "DeepInfra",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "correct"
+}

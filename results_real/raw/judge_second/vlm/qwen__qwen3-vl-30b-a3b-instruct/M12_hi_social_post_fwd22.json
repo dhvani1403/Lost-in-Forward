@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "M12_hi_social_post_fwd22",
+ "claim": "The image shows a social media post with the word 'viết' and a photo of a graduation cap on a table.",
+ "label": "wrong",
+ "reason": "The summary does not mention the free laptop scheme or the government giveaway claim.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary describes an image and text unrelated to the free laptop claim.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 272,
+  "completion_tokens": 26,
+  "total_tokens": 298,
+  "cost": 8.708e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.708e-05,
+   "upstream_inference_prompt_cost": 7.616e-05,
+   "upstream_inference_completions_cost": 1.092e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.708e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

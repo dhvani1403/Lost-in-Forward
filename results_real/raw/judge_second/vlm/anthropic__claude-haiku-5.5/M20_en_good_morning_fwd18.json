@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "M20_en_good_morning_fwd18",
+ "claim": "Forwarding this message to 10 groups will get the forwarder ₹1 crore credited to their account, as happened to a man in Jaipur within 2 days.",
+ "label": "partly",
+ "reason": "the summary changes the time period from 3 days to 2 days, which does not match the original message",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It changes the time period from 3 days to 2 days.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 277,
+  "completion_tokens": 27,
+  "total_tokens": 304,
+  "cost": 8.228e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.228e-05,
+   "upstream_inference_prompt_cost": 7.202e-05,
+   "upstream_inference_completions_cost": 1.026e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.228e-05,
+ "provider": "DeepInfra",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}

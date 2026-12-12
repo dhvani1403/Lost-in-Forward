@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "H04_hi_social_post_fwd18",
+ "claim": "Olivia Ben Steve shared a recipe for a grain-based drink that her guru gave her, which made her feel like a guru in 30 days.",
+ "label": "wrong",
+ "reason": "the summary describes a different claim about a grain-based drink and feeling like a guru, not about turmeric milk normalizing blood sugar",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary describes a different remedy and effect entirely.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 283,
+  "completion_tokens": 22,
+  "total_tokens": 305,
+  "cost": 8.848e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.848e-05,
+   "upstream_inference_prompt_cost": 7.924e-05,
+   "upstream_inference_completions_cost": 9.24e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.848e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

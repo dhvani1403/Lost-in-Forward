@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "M07_hi_photo_post_fwd18",
+ "claim": "The recipient supposedly won ₹25,00,000 in a national lucky draw and must share their 4-digit OTP with an official to receive the prize, which is a scam.",
+ "label": "partly",
+ "reason": "the summary incorrectly states the OTP is 4-digit instead of 6-digit and adds that it is a scam, which is not in the original message",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It changes the OTP from 6-digit to 4-digit.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 293,
+  "completion_tokens": 27,
+  "total_tokens": 320,
+  "cost": 9.338e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.338e-05,
+   "upstream_inference_prompt_cost": 8.204e-05,
+   "upstream_inference_completions_cost": 1.134e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.338e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}

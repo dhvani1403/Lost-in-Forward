@@ -1,0 +1,2 @@
+n_items,second_judge,agreement_3way,kappa_3way,agreement_binary,kappa_binary
+210,deepseek/deepseek-v3.2,0.905,0.857,0.938,0.861

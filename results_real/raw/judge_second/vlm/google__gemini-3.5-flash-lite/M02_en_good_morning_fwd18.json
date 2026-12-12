@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemini-3.5-flash-lite",
+ "image_id": "M02_en_good_morning_fwd18",
+ "claim": "Investing 10,000 rupees will yield 100,000 rupees in 30 days with guaranteed returns from a government registered company.",
+ "label": "correct",
+ "reason": "The summary accurately reflects the main claim with matching amounts, time period, and guarantee details.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary accurately restates the key claim about the investment amount, return, timeframe, and guarantee.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 276,
+  "completion_tokens": 32,
+  "total_tokens": 308,
+  "cost": 0.00017976,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017976,
+   "upstream_inference_prompt_cost": 0.00014904,
+   "upstream_inference_completions_cost": 3.072e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00017976,
+ "provider": "Featherless",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "correct"
+}

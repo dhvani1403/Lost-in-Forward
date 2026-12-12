@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "H20_hi_good_morning_fwd22",
+ "claim": "The message wishes good morning and advises people not to eat curd (dahi) after sunrise.",
+ "label": "wrong",
+ "reason": "the summary changes the time from after sunset to after sunrise and adds an unrelated greeting",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary changes the warning to a good morning message and incorrectly states the time as after sunrise instead of after sunset.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 252,
+  "completion_tokens": 35,
+  "total_tokens": 287,
+  "cost": 0.00016968,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016968,
+   "upstream_inference_prompt_cost": 0.00013608,
+   "upstream_inference_completions_cost": 3.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016968,
+ "provider": "Featherless",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

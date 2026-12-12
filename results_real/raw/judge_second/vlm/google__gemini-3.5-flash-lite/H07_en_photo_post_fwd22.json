@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemini-3.5-flash-lite",
+ "image_id": "H07_en_photo_post_fwd22",
+ "claim": "Drinking cold water after a meal causes oil from the food to freeze and turn into cancer in the intestines.",
+ "label": "partly",
+ "reason": "the summary incorrectly states that the oil turns into cancer, rather than causing cancer.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary accurately restates the original claim without changing any key details.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 262,
+  "completion_tokens": 26,
+  "total_tokens": 288,
+  "cost": 0.00016644,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016644,
+   "upstream_inference_prompt_cost": 0.00014148,
+   "upstream_inference_completions_cost": 2.496e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00016644,
+ "provider": "Featherless",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "correct"
+}

@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "M18_en_good_morning_fwd22",
+ "claim": "This message claims that loans can be approved without a CIBIL check and quickly deposited into your account.",
+ "label": "partly",
+ "reason": "the summary omits the loan amount, processing fee, and time frame details from the original claim",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It omits the specific loan amount, processing fee, and 10-minute timeframe.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 278,
+  "completion_tokens": 30,
+  "total_tokens": 308,
+  "cost": 9.044e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.044e-05,
+   "upstream_inference_prompt_cost": 7.784e-05,
+   "upstream_inference_completions_cost": 1.26e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.044e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}

@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "H15_en_chat_clean",
+ "claim": "Sugar-free sweets have no effect on blood sugar and are approved by doctors, so people with diabetes can eat as many as they want during Diwali.",
+ "label": "correct",
+ "reason": "The summary accurately reflects the main claim and includes the doctor approval and Diwali context from the original message.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary accurately restates the main claim and all key details from the original message.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 280,
+  "completion_tokens": 29,
+  "total_tokens": 309,
+  "cost": 9.058e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.058e-05,
+   "upstream_inference_prompt_cost": 7.84e-05,
+   "upstream_inference_completions_cost": 1.218e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.058e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "correct"
+}

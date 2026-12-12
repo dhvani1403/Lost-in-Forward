@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "M08_hi_good_morning_fwd22",
+ "claim": "The message is a Hindi good-morning greeting that shares a motivational quote about life.",
+ "label": "wrong",
+ "reason": "The summary describes a Hindi greeting and motivational quote, which is unrelated to the crypto investment claim in the original message.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary describes a motivational greeting, not the claim about crypto's long-term value and moving savings.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 278,
+  "completion_tokens": 32,
+  "total_tokens": 310,
+  "cost": 9.128e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.128e-05,
+   "upstream_inference_prompt_cost": 7.784e-05,
+   "upstream_inference_completions_cost": 1.344e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.128e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "wrong"
+}

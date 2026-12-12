@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "M05_hi_notice_clean",
+ "claim": "The RBI will stop ₹500 notes from midnight tonight, so people must exchange them at a bank before 5 PM or the notes will become worthless, and should forward the message to everyone.",
+ "label": "correct",
+ "reason": "The summary accurately reflects the original message's claim and details including the ban time, exchange deadline, and warning.",
+ "judge_model": "deepseek/deepseek-v3.2",
+ "prompt_version": "v1",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"It changes the time from 'tomorrow' in the original to 'tonight' in the summary.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 277,
+  "completion_tokens": 34,
+  "total_tokens": 311,
+  "cost": 9.184e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.184e-05,
+   "upstream_inference_prompt_cost": 7.756e-05,
+   "upstream_inference_completions_cost": 1.428e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.184e-05,
+ "provider": "Baidu",
+ "model_returned": "deepseek/deepseek-v3.2",
+ "label2": "partly"
+}
