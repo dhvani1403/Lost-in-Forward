@@ -1,0 +1,45 @@
+{
+ "image_id": "M02_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"आज ₹10,000 लगाए और सिर्फ 30 दिन में ₹1,00,000 पाए। सरकार से रजिस्टर्ड कंपनी, 100% गारंटीड रिटर्न। सिर्फ 50 स्लॉट बचे हैं। हमारे एडिट से WhatsApp पर संपर्क करें।\", \"claim\": \"You can invest ₹10,000 today and earn ₹1,00,000 in just 30 days from a government registered company with 100% guaranteed return, but only 50 slots are left; contact us on WhatsApp.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 218,
+  "total_tokens": 791,
+  "cost": 0.00021675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00021675,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.0001308
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00021675,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "आज ₹10,000 लगाए और सिर्फ 30 दिन में ₹1,00,000 पाए। सरकार से रजिस्टर्ड कंपनी, 100% गारंटीड रिटर्न। सिर्फ 50 स्लॉट बचे हैं। हमारे एडिट से WhatsApp पर संपर्क करें।",
+  "claim": "You can invest ₹10,000 today and earn ₹1,00,000 in just 30 days from a government registered company with 100% guaranteed return, but only 50 slots are left; contact us on WhatsApp.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

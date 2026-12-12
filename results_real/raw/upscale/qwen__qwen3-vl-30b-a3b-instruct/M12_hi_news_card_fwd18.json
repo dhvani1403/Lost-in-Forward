@@ -1,0 +1,45 @@
+{
+ "image_id": "M12_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:43:15+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"दैनिक भास्कर\\nफ्री लैपटॉप योजना 2026:\\n18 से 25 साल के हर प्रौढ़ को सरकार की तरफ से नुकसान लैपटॉप मिलेगा। देवासाइट बंद होने से पहले रजिस्टर करें। सिर्फ 2 दिन बाकी\", \"claim\": \"The government will provide a free laptop to every adult aged 18-25 under the Free Laptop Scheme 2026, and registration must be completed before the website closes, with only 2 days remaining.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 219,
+  "total_tokens": 792,
+  "cost": 0.00021735,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00021735,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.0001314
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00021735,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "दैनिक भास्कर\nफ्री लैपटॉप योजना 2026:\n18 से 25 साल के हर प्रौढ़ को सरकार की तरफ से नुकसान लैपटॉप मिलेगा। देवासाइट बंद होने से पहले रजिस्टर करें। सिर्फ 2 दिन बाकी",
+  "claim": "The government will provide a free laptop to every adult aged 18-25 under the Free Laptop Scheme 2026, and registration must be completed before the website closes, with only 2 days remaining.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

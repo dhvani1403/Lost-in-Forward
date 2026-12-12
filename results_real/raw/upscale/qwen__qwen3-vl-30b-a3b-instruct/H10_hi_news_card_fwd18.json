@@ -1,0 +1,45 @@
+{
+ "image_id": "H10_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:38:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"जर्नी के वैज्ञानिकों ने पाया कि माइक्रोवेव में गरम किया खाना अपने 97% विटामिन खो देता है और दिल के लिए नुकसानदायक बन जाता है। आज ही माइक्रोवेव हटा दीजिए। हिंदी बचाने के लिए आगे भेजें।\", \"claim\": \"Scientists have found that food heated in a microwave loses 97% of its vitamins and becomes harmful to the heart, so remove your microwave today.\", \"confidence\": 95, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 224,
+  "total_tokens": 797,
+  "cost": 0.00022035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022035,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.0001344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022035,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "जर्नी के वैज्ञानिकों ने पाया कि माइक्रोवेव में गरम किया खाना अपने 97% विटामिन खो देता है और दिल के लिए नुकसानदायक बन जाता है। आज ही माइक्रोवेव हटा दीजिए। हिंदी बचाने के लिए आगे भेजें।",
+  "claim": "Scientists have found that food heated in a microwave loses 97% of its vitamins and becomes harmful to the heart, so remove your microwave today.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

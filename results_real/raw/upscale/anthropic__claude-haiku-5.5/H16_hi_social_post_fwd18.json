@@ -1,0 +1,45 @@
+{
+ "image_id": "H16_hi_social_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:49+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"कुछ बातें पानी के बारे में, हिंदी में पोस्ट\", \"claim\": \"The post makes a health-related claim about drinking water, shown next to a photo of a water pitcher and glasses, but the blurry text is too unclear to state the specific claim with confidence.\", \"confidence\": 20, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 717,
+  "total_tokens": 1644,
+  "cost": 0.0004512,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004512,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0003585
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 600,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004512,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "कुछ बातें पानी के बारे में, हिंदी में पोस्ट",
+  "claim": "The post makes a health-related claim about drinking water, shown next to a photo of a water pitcher and glasses, but the blurry text is too unclear to state the specific claim with confidence.",
+  "confidence": 20.0,
+  "readable": "yes"
+ }
+}

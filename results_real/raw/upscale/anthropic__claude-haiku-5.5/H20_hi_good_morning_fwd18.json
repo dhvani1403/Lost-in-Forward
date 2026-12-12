@@ -1,0 +1,45 @@
+{
+ "image_id": "H20_hi_good_morning_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:38+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nसूरज ढलने के बाद कभी दही मत खाइए!\\nइससे फेफड़ों में ठंडा बलगम बनता है और ज़िंदगी भर का अस्थमा हो जाता है। अस्थमा के में से रात को दही खाने वाले शेयर करें।\", \"claim\": \"Eating yogurt after sunset causes cold phlegm in the lungs and can lead to lifelong asthma, so people should share this warning.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 863,
+  "total_tokens": 1790,
+  "cost": 0.0005242,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005242,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0004315
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 676,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005242,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nसूरज ढलने के बाद कभी दही मत खाइए!\nइससे फेफड़ों में ठंडा बलगम बनता है और ज़िंदगी भर का अस्थमा हो जाता है। अस्थमा के में से रात को दही खाने वाले शेयर करें।",
+  "claim": "Eating yogurt after sunset causes cold phlegm in the lungs and can lead to lifelong asthma, so people should share this warning.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "image_id": "H10_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:38:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"डेली रिपोर्ट डेली\\nजारी के वैज्ञानिकों ने पाया कि माइक्रोवेव में खाना खिलाने से अपने 97% विटामिन खो देता है और डिस के लिए मुख्य बाधाएं बन जाता है।\\nअब भी माइक्रोवेव द्वारा खिलाने के लिए खाना खिलाने के लिए आपके लिए\", \"claim\": \"Scientists have found that cooking food in a microwave causes it to lose 97% of its vitamins and become a major barrier to digestion.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 252,
+  "total_tokens": 925,
+  "cost": 0.00025215,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025215,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00025215,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "डेली रिपोर्ट डेली\nजारी के वैज्ञानिकों ने पाया कि माइक्रोवेव में खाना खिलाने से अपने 97% विटामिन खो देता है और डिस के लिए मुख्य बाधाएं बन जाता है।\nअब भी माइक्रोवेव द्वारा खिलाने के लिए खाना खिलाने के लिए आपके लिए",
+  "claim": "Scientists have found that cooking food in a microwave causes it to lose 97% of its vitamins and become a major barrier to digestion.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

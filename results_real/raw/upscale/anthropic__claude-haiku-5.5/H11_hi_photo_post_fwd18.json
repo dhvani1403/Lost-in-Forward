@@ -1,0 +1,45 @@
+{
+ "image_id": "H11_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:38:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"⚠ अभी सूचना ⚠ 15 दिन में बालों का झड़ना 100% बंद हो जाएगा। नारियल तेल में करी पत्ता और प्याज का रस उबालकर हर रात लगाइए। गंजे सिरों के भी नए बाल उग रहे हैं। आजमाइए और शेयर कीजिए। ⚠ सभी सूचना हेतु ⚠\", \"claim\": \"Boiling curry leaves and onion juice in coconut oil and applying it nightly will stop hair loss 100% within 15 days and regrow hair on bald scalps.\", \"confidence\": 45, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 994,
+  "total_tokens": 1921,
+  "cost": 0.0005897,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005897,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.000497
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 762,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005897,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "⚠ अभी सूचना ⚠ 15 दिन में बालों का झड़ना 100% बंद हो जाएगा। नारियल तेल में करी पत्ता और प्याज का रस उबालकर हर रात लगाइए। गंजे सिरों के भी नए बाल उग रहे हैं। आजमाइए और शेयर कीजिए। ⚠ सभी सूचना हेतु ⚠",
+  "claim": "Boiling curry leaves and onion juice in coconut oil and applying it nightly will stop hair loss 100% within 15 days and regrow hair on bald scalps.",
+  "confidence": 45.0,
+  "readable": "yes"
+ }
+}

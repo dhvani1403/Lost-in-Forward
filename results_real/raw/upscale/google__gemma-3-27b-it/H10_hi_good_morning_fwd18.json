@@ -1,0 +1,45 @@
+{
+ "image_id": "H10_hi_good_morning_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:38:19+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात\\nअभी के वैज्ञानिको ने पाया कि माइक्रोवेव में गरम किया हुआ खाने अपने 👪 खिलखिला तो होता है और शरीर के लिए नुकसानदायक बन जाता है।\\nइसकी ही वजहों हमे कोशिश करनी चाहिए।\\nकिखरी खाये के लिए मत रों।\",\n  \"claim\": \"Scientists have found that food heated in a microwave is harmful to the body.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 116,
+  "total_tokens": 553,
+  "cost": 6.89e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.89e-05,
+   "upstream_inference_prompt_cost": 3.41e-05,
+   "upstream_inference_completions_cost": 3.48e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 6.89e-05,
+ "provider": "Nebius",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nअभी के वैज्ञानिको ने पाया कि माइक्रोवेव में गरम किया हुआ खाने अपने 👪 खिलखिला तो होता है और शरीर के लिए नुकसानदायक बन जाता है।\nइसकी ही वजहों हमे कोशिश करनी चाहिए।\nकिखरी खाये के लिए मत रों।",
+  "claim": "Scientists have found that food heated in a microwave is harmful to the body.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

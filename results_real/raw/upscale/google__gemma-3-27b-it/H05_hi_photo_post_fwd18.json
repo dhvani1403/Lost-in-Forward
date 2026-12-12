@@ -1,0 +1,45 @@
+{
+ "image_id": "H05_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:37:16+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"⚠️🚨 सावधान 🚨⚠️\\n\\nमाता-पिता सावधान!\\nWHO की रिपोर्ट के अनुसार जो बच्चे रात 10 बजे के बाद मोबाइल चलाते हैं, वह 13 साल की उम्र तक छोटे हो जाते हैं। कृपया साथियों में शेयर करें। माता-पिता को मेरी।\",\n  \"claim\": \"According to a WHO report, children who use mobile phones after 10 PM will become shorter by the age of 13.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 125,
+  "total_tokens": 562,
+  "cost": 8.609e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.609e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.625e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.609e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "⚠️🚨 सावधान 🚨⚠️\n\nमाता-पिता सावधान!\nWHO की रिपोर्ट के अनुसार जो बच्चे रात 10 बजे के बाद मोबाइल चलाते हैं, वह 13 साल की उम्र तक छोटे हो जाते हैं। कृपया साथियों में शेयर करें। माता-पिता को मेरी।",
+  "claim": "According to a WHO report, children who use mobile phones after 10 PM will become shorter by the age of 13.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "image_id": "M08_hi_good_morning_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:42:12+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nकिसी लंबे समय में कभी नहीं मिर सकता।\\nकिसी 2023 में 11,000 लोगों के बे आज कलेक्ट्रेट\\nहै। अपनी 10 जोड़ियां और अभी सारा पैसा खिलौने में\\nलगाइए। आपके बच्चे आपको धन्यवाद देंगे।\", \"claim\": \"A message in Hindi claims that a certain amount of money can be earned by investing in toys, and that children will thank you for it.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 224,
+  "total_tokens": 897,
+  "cost": 0.00023535,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023535,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023535,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nकिसी लंबे समय में कभी नहीं मिर सकता।\nकिसी 2023 में 11,000 लोगों के बे आज कलेक्ट्रेट\nहै। अपनी 10 जोड़ियां और अभी सारा पैसा खिलौने में\nलगाइए। आपके बच्चे आपको धन्यवाद देंगे।",
+  "claim": "A message in Hindi claims that a certain amount of money can be earned by investing in toys, and that children will thank you for it.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

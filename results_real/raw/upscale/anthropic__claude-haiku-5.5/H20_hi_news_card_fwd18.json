@@ -1,0 +1,45 @@
+{
+ "image_id": "H20_hi_news_card_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:41+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूरज ढलने के बाद कभी दही मत खाइए!\\nइससे पेट में बड़ा बदलाव करता है और ज़िंदगी भर का अरमावा हो जाता है। अध्ययन के [अस्पष्ट] में से [अस्पष्ट] मरीज़ रात को दही खाते थे। यह चेतावनी ज़रूर शेयर करें।\", \"claim\": \"Eating curd after sunset causes serious long-term health harm, so people should avoid it and share this warning.\", \"confidence\": 40, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 807,
+  "completion_tokens": 761,
+  "total_tokens": 1568,
+  "cost": 0.0004612,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004612,
+   "upstream_inference_prompt_cost": 8.07e-05,
+   "upstream_inference_completions_cost": 0.0003805
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 560,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004612,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूरज ढलने के बाद कभी दही मत खाइए!\nइससे पेट में बड़ा बदलाव करता है और ज़िंदगी भर का अरमावा हो जाता है। अध्ययन के [अस्पष्ट] में से [अस्पष्ट] मरीज़ रात को दही खाते थे। यह चेतावनी ज़रूर शेयर करें।",
+  "claim": "Eating curd after sunset causes serious long-term health harm, so people should avoid it and share this warning.",
+  "confidence": 40.0,
+  "readable": "yes"
+ }
+}

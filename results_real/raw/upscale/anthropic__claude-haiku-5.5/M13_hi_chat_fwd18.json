@@ -1,0 +1,45 @@
+{
+ "image_id": "M13_hi_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:27+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"कुशल आपोर्ते दो बोट, अब तीन है\\nऐसा होगी सम्बोधन की मारी\\nसिर्फ सम्भावना, किसी भारी का सिर अपराधिक न होने के कारण आज सात 9.30 बजे आपकी जिसकी ... आएगी।\\nकोविड ... के बाजार के लिए कुल ₹2,250 रुपये ... डिजिटल ...\\nबाहर अब ... आपकी ... धन्यवाद\", \"claim\": \"The forwarded message claims that a scheme or government payment of about 2,250 rupees is being given to people, and urges them to act on it.\", \"confidence\": 15, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1455,
+  "completion_tokens": 692,
+  "total_tokens": 2147,
+  "cost": 0.0004915,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004915,
+   "upstream_inference_prompt_cost": 0.0001455,
+   "upstream_inference_completions_cost": 0.000346
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 446,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004915,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "कुशल आपोर्ते दो बोट, अब तीन है\nऐसा होगी सम्बोधन की मारी\nसिर्फ सम्भावना, किसी भारी का सिर अपराधिक न होने के कारण आज सात 9.30 बजे आपकी जिसकी ... आएगी।\nकोविड ... के बाजार के लिए कुल ₹2,250 रुपये ... डिजिटल ...\nबाहर अब ... आपकी ... धन्यवाद",
+  "claim": "The forwarded message claims that a scheme or government payment of about 2,250 rupees is being given to people, and urges them to act on it.",
+  "confidence": 15.0,
+  "readable": "yes"
+ }
+}

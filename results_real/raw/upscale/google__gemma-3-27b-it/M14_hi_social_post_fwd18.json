@@ -1,0 +1,45 @@
+{
+ "image_id": "M14_hi_social_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:43:52+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"पवन कुमार 🇮🇳\\n@pawanKumar_official · 14h\\nक्या आप भी घर बैठे पैसे कमाना चाहते हैं और गेम भी?\\n₹2,000 लगाकर जीतो ₹5,000 से ₹4,000 तक आसान गेमिंग आसानी से कमाओ और\\nअपनी किस्मत आजमाओ। ये मौका और न मिलेगा डाउनलोड करें\",\n  \"claim\": The message claims you can earn money by playing easy games after investing a small amount of money.\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 138,
+  "total_tokens": 575,
+  "cost": 9.706e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.706e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 6.21e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.706e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "पवन कुमार 🇮🇳\n@pawanKumar_official · 14h\nक्या आप भी घर बैठे पैसे कमाना चाहते हैं और गेम भी?\n₹2,000 लगाकर जीतो ₹5,000 से ₹4,000 तक आसान गेमिंग आसानी से कमाओ और\nअपनी किस्मत आजमाओ। ये मौका और न मिलेगा डाउनलोड करें",
+  "claim": "The message claims you can earn money by playing easy games after investing a small amount of money.\n  \"confidence\": 95",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

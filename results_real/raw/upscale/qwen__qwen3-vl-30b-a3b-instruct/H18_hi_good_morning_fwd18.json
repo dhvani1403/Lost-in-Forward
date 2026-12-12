@@ -1,0 +1,45 @@
+{
+ "image_id": "H18_hi_good_morning_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:15+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nहर रात दोनों आँखों में शुद्ध शहद की 1 बूंद डालिए।\\nनजर इतनी तेज हो जाएगी कि महीने में चश्मा उतार जाएगा। आँखों का पुराना रहस्य\", \"claim\": \"Putting one drop of pure honey in each eye every night will improve eyesight so much that you can remove your glasses within a month.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 179,
+  "total_tokens": 852,
+  "cost": 0.00020835,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020835,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001074
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00020835,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nहर रात दोनों आँखों में शुद्ध शहद की 1 बूंद डालिए।\nनजर इतनी तेज हो जाएगी कि महीने में चश्मा उतार जाएगा। आँखों का पुराना रहस्य",
+  "claim": "Putting one drop of pure honey in each eye every night will improve eyesight so much that you can remove your glasses within a month.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

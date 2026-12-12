@@ -1,0 +1,45 @@
+{
+ "image_id": "H09_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:38:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"⚠️ सावधानी बरतें ⚠️\\n\\nरात को जगते है खास कोइँ जी & टिकेट में वाली जरुरी है और 🥺 घंटे में निकलने हो जाता हो जाता है। पूरी में एक सवाल की लकीडी की इसी तरह धोका हो गई। अपनी दीरियों को बरकरार।\\n⚠️ सावधानी बरतें ⚠️\",\n  \"claim\": \"The message warns about a potential scam involving someone named 'Ji' and tickets, suggesting caution to avoid being cheated.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 131,
+  "total_tokens": 568,
+  "cost": 8.879e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.879e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.895e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.879e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "⚠️ सावधानी बरतें ⚠️\n\nरात को जगते है खास कोइँ जी & टिकेट में वाली जरुरी है और 🥺 घंटे में निकलने हो जाता हो जाता है। पूरी में एक सवाल की लकीडी की इसी तरह धोका हो गई। अपनी दीरियों को बरकरार।\n⚠️ सावधानी बरतें ⚠️",
+  "claim": "The message warns about a potential scam involving someone named 'Ji' and tickets, suggesting caution to avoid being cheated.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

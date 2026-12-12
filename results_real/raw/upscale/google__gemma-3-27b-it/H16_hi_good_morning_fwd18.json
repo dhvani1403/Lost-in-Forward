@@ -1,0 +1,45 @@
+{
+ "image_id": "H16_hi_good_morning_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:14+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात\\nसुबह 10 बजे से पहले 10 गिलास पानी भी लीजिए, जिंदगी में दोबारा कभी पछतावा नहीं होगी।\\nइस जानकारी वॉटर थैरेपी में एकदम ठीक ठीक हो चुकी है। जरूर पिए और आगे भेजे।\",\n  \"claim\": \"Drinking 10 glasses of water before 10 AM will prevent regret in life.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 109,
+  "total_tokens": 546,
+  "cost": 7.889e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.889e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 4.905e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.889e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nसुबह 10 बजे से पहले 10 गिलास पानी भी लीजिए, जिंदगी में दोबारा कभी पछतावा नहीं होगी।\nइस जानकारी वॉटर थैरेपी में एकदम ठीक ठीक हो चुकी है। जरूर पिए और आगे भेजे।",
+  "claim": "Drinking 10 glasses of water before 10 AM will prevent regret in life.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

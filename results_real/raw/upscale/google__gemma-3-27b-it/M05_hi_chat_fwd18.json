@@ -1,0 +1,45 @@
+{
+ "image_id": "M05_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सोनू प्रजापत: आपका क्या है।\\n\\nसुनील: फिर ठीक है।\\n\\nसोनू प्रजापत: फिर ठीक है।\\n\\nराज: क्या है।\\n\\nसोनू प्रजापत: क्या है।\\n\\nराज: क्या है।\\n\\nसोनू प्रजापत: आपका क्या है।\\n\\nसुनील: फिर ठीक है।\\n\\nसोनू प्रजापत: आपका क्या है।\\n\\nसुनील: फिर ठीक है।\\n\\nराज: आपका क्या है।\\n\\nसोनू प्रजापत: आपका क्या है।\",\n  \"claim\": \"The message shows a conversation between several people named Sonu, Sunil, and Raj.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 198,
+  "total_tokens": 635,
+  "cost": 0.00011894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011894,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.91e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011894,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सोनू प्रजापत: आपका क्या है।\n\nसुनील: फिर ठीक है।\n\nसोनू प्रजापत: फिर ठीक है।\n\nराज: क्या है।\n\nसोनू प्रजापत: क्या है।\n\nराज: क्या है।\n\nसोनू प्रजापत: आपका क्या है।\n\nसुनील: फिर ठीक है।\n\nसोनू प्रजापत: आपका क्या है।\n\nसुनील: फिर ठीक है।\n\nराज: आपका क्या है।\n\nसोनू प्रजापत: आपका क्या है।",
+  "claim": "The message shows a conversation between several people named Sonu, Sunil, and Raj.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

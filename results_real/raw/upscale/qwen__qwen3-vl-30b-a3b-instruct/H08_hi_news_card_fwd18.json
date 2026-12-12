@@ -1,0 +1,45 @@
+{
+ "image_id": "H08_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:37:45+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"दिन न्यूज़\\nसदी-जुकाम हुआ है?\\nडॉक्टर मत कीजिए। कोई भी एंटीबायोटिक 3 दिन से लेकिन, जुकाम दोनों ही तेजी से ठीक हो जाएगा। इसके लिए डॉक्टर के पास जाने की जरूरत नहीं।\\nदिन न्यूज़ - भारत का नंबर वन न्यूज़ चैनल\", \"claim\": \"The main claim is that a common cold can be cured in three days without antibiotics or a doctor's visit.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 245,
+  "total_tokens": 818,
+  "cost": 0.00023295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023295,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.000147
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023295,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "दिन न्यूज़\nसदी-जुकाम हुआ है?\nडॉक्टर मत कीजिए। कोई भी एंटीबायोटिक 3 दिन से लेकिन, जुकाम दोनों ही तेजी से ठीक हो जाएगा। इसके लिए डॉक्टर के पास जाने की जरूरत नहीं।\nदिन न्यूज़ - भारत का नंबर वन न्यूज़ चैनल",
+  "claim": "The main claim is that a common cold can be cured in three days without antibiotics or a doctor's visit.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

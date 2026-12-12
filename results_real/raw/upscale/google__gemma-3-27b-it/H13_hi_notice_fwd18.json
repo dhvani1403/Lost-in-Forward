@@ -1,0 +1,45 @@
+{
+ "image_id": "H13_hi_notice_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:08+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सूचना\\nडेंगू के मरीज:\\nरातों-रात प्लेटलेट्स 20,000 से\\n1,50,000 हो गयी पपीते के 2 पके\\nपीसाकर हर 6 घंटे में रस पिलाइएगा।\\nअस्पताल यह इलाज छिपाते हैं। हर ग्रुप में\\nभेजी।\",\n  \"claim\": \"Drinking papaya juice every six hours can increase platelet count in dengue patients.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 129,
+  "total_tokens": 566,
+  "cost": 8.789e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.789e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.805e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.789e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nडेंगू के मरीज:\nरातों-रात प्लेटलेट्स 20,000 से\n1,50,000 हो गयी पपीते के 2 पके\nपीसाकर हर 6 घंटे में रस पिलाइएगा।\nअस्पताल यह इलाज छिपाते हैं। हर ग्रुप में\nभेजी।",
+  "claim": "Drinking papaya juice every six hours can increase platelet count in dengue patients.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

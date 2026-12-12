@@ -1,0 +1,45 @@
+{
+ "image_id": "M12_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:43:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"भारी मुश्किल\\nछोटी तैयारी से लेकर 2024\\n12 से 24 अप्रैल के बीच डिग्री की सालाना की तारीख में मुख्य डिग्रीपाठ निर्धारित डिग्रीपाठ कोड द्वारा में शामिल रिलीज करें जिसके 2 दिन आगे\", \"claim\": \"The main claim is that the main degree course schedule for 2024 will be released on April 12-24, with the code for the degree course included.\", \"confidence\": 75, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 221,
+  "total_tokens": 894,
+  "cost": 0.00023355,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023355,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001326
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023355,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "भारी मुश्किल\nछोटी तैयारी से लेकर 2024\n12 से 24 अप्रैल के बीच डिग्री की सालाना की तारीख में मुख्य डिग्रीपाठ निर्धारित डिग्रीपाठ कोड द्वारा में शामिल रिलीज करें जिसके 2 दिन आगे",
+  "claim": "The main claim is that the main degree course schedule for 2024 will be released on April 12-24, with the code for the degree course included.",
+  "confidence": 75.0,
+  "readable": "yes"
+ }
+}

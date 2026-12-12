@@ -1,0 +1,45 @@
+{
+ "image_id": "H20_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:27+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"हेल्थ टिप्स डॉक्टर शुक्र खाने के बाद कभी दही ना खाएं अगर फेफड़ों में एलर्जी वाले लोग हैं और विटामिन बी का अभाव हो जाता है। खानपान के 15 मिनट में दही खाने वाले दही खाते हैं। यह फेफड़ों की जड़ लेता है।\", \"claim\": \"You should never eat curd after eating grapes, as it can cause a deficiency in vitamin B and affect the lungs, especially for people with allergies.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 246,
+  "total_tokens": 919,
+  "cost": 0.00044117,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00044117,
+   "upstream_inference_prompt_cost": 0.00019517,
+   "upstream_inference_completions_cost": 0.000246
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00044117,
+ "provider": "SiliconFlow",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्थ टिप्स डॉक्टर शुक्र खाने के बाद कभी दही ना खाएं अगर फेफड़ों में एलर्जी वाले लोग हैं और विटामिन बी का अभाव हो जाता है। खानपान के 15 मिनट में दही खाने वाले दही खाते हैं। यह फेफड़ों की जड़ लेता है।",
+  "claim": "You should never eat curd after eating grapes, as it can cause a deficiency in vitamin B and affect the lungs, especially for people with allergies.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

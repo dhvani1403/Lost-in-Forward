@@ -1,0 +1,45 @@
+{
+ "image_id": "H14_hi_news_card_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:15+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"आज तक\\nरात को बच्चे के मौजो में कटा हुआ थाला रख\\nदीजिए।\\nयह देरी के रास्ते कुमार और कीर्तनू भीष मोगा है और सुबह तक कुमार उत्तर आता है। पुराना सूचना, सब में अलग करता है।\",\n  \"claim\": The message suggests placing a cut plate in a child's room at night and mentions Kumar and Keertanu Mooga, with a message about Kumar returning in the morning.\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 127,
+  "total_tokens": 564,
+  "cost": 8.292e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.292e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 3.048e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.292e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "आज तक\nरात को बच्चे के मौजो में कटा हुआ थाला रख\nदीजिए।\nयह देरी के रास्ते कुमार और कीर्तनू भीष मोगा है और सुबह तक कुमार उत्तर आता है। पुराना सूचना, सब में अलग करता है।",
+  "claim": "The message suggests placing a cut plate in a child's room at night and mentions Kumar and Keertanu Mooga, with a message about Kumar returning in the morning.\n  \"confidence\": 95",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

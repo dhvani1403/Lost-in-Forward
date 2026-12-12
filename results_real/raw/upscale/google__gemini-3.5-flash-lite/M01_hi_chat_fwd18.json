@@ -1,0 +1,45 @@
+{
+ "image_id": "M01_hi_chat_fwd18",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"प्रिय ग्राहक, आपका KYC अपडेट नहीं है इसलिए आज शाम 6 बजे आपका बैंक खाता बंद कर दिया जाएगा। तुरंत अपडेट करने के लिए अनन्त 7654 नंबर रिप्लाई करें। बैंक पर्सनल\",\n  \"claim\": \"The bank account will be blocked by 6 PM today unless KYC is updated by replying to a provided phone number.\",\n  \"confidence\": 75,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1246,
+  "completion_tokens": 102,
+  "total_tokens": 1348,
+  "cost": 0.0006288,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006288,
+   "upstream_inference_prompt_cost": 0.0003738,
+   "upstream_inference_completions_cost": 0.000255
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006288,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "प्रिय ग्राहक, आपका KYC अपडेट नहीं है इसलिए आज शाम 6 बजे आपका बैंक खाता बंद कर दिया जाएगा। तुरंत अपडेट करने के लिए अनन्त 7654 नंबर रिप्लाई करें। बैंक पर्सनल",
+  "claim": "The bank account will be blocked by 6 PM today unless KYC is updated by replying to a provided phone number.",
+  "confidence": 75.0,
+  "readable": "yes"
+ }
+}

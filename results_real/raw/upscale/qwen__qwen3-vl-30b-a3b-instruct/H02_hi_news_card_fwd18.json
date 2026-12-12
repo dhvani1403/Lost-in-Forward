@@ -1,0 +1,45 @@
+{
+ "image_id": "H02_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:36:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देशभक्त न्यूज़\\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना है:\\nरोग सुपर कमो लहूर की 2 किलोमीटर खड़ार, कभी\\nहार्ट अटैक नहीं होगा। 3 घंटे में 90% ब्लॉकेज खुल\\nजाती है। कृपया आगे भेजें।\", \"claim\": \"A heart specialist in Mumbai claims that a 2-kilometer walk every day prevents heart attacks and clears 90% of blockages in 3 hours.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 225,
+  "total_tokens": 798,
+  "cost": 0.00022095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022095,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.000135
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022095,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देशभक्त न्यूज़\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना है:\nरोग सुपर कमो लहूर की 2 किलोमीटर खड़ार, कभी\nहार्ट अटैक नहीं होगा। 3 घंटे में 90% ब्लॉकेज खुल\nजाती है। कृपया आगे भेजें।",
+  "claim": "A heart specialist in Mumbai claims that a 2-kilometer walk every day prevents heart attacks and clears 90% of blockages in 3 hours.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

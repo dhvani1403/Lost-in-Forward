@@ -1,0 +1,45 @@
+{
+ "image_id": "M03_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:28+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार शुभ\\nसुनिश्चित करें\\nकि बेटा, बहन और बेटी है\\nमेरा बेटा और अमरीका की बातें\\nमेरा बेटा और अमरीका की बातें\\nकभी खोखला नहीं बनेगा जिसके अंदर बेटा\\nमहाराष्ट्र अमर व में 12 के बाद नाम की 45,000 में रही है।\\nअमरीका की अर्थव्यवस्था 21 ट्रिलियन है। उसकी बातें और\\nबेटा।\\nसुनिश्चित करें\\nमुझे बात और अमरीका, अमरीका\", \"claim\": \"The message claims that a boy's name is in the top 45,000 in Maharashtra and that the US economy is 21 trillion, and that the boy's name is in the top 45,000 in the US.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1053,
+  "completion_tokens": 375,
+  "total_tokens": 1428,
+  "cost": 0.00038295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038295,
+   "upstream_inference_prompt_cost": 0.00015795,
+   "upstream_inference_completions_cost": 0.000225
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00038295,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार शुभ\nसुनिश्चित करें\nकि बेटा, बहन और बेटी है\nमेरा बेटा और अमरीका की बातें\nमेरा बेटा और अमरीका की बातें\nकभी खोखला नहीं बनेगा जिसके अंदर बेटा\nमहाराष्ट्र अमर व में 12 के बाद नाम की 45,000 में रही है।\nअमरीका की अर्थव्यवस्था 21 ट्रिलियन है। उसकी बातें और\nबेटा।\nसुनिश्चित करें\nमुझे बात और अमरीका, अमरीका",
+  "claim": "The message claims that a boy's name is in the top 45,000 in Maharashtra and that the US economy is 21 trillion, and that the boy's name is in the top 45,000 in the US.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

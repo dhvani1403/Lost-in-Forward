@@ -1,0 +1,45 @@
+{
+ "image_id": "H14_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देव रियल बाती रात को आने के बीच में एक गुप्त नामक रात दीखिए। वह फिर के राती शुक्रान और बिल्ली को लेकर रहे और गुप्त रात शुक्रान जाने वाला है। गुप्त गुप्त, रात में जाने वाला है।\", \"claim\": \"A post claims that a secret name appears in the middle of the night and that a cat and a dog are involved.\", \"confidence\": 75, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 215,
+  "total_tokens": 888,
+  "cost": 0.00022995,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022995,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.000129
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022995,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देव रियल बाती रात को आने के बीच में एक गुप्त नामक रात दीखिए। वह फिर के राती शुक्रान और बिल्ली को लेकर रहे और गुप्त रात शुक्रान जाने वाला है। गुप्त गुप्त, रात में जाने वाला है।",
+  "claim": "A post claims that a secret name appears in the middle of the night and that a cat and a dog are involved.",
+  "confidence": 75.0,
+  "readable": "yes"
+ }
+}

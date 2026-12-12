@@ -1,0 +1,45 @@
+{
+ "image_id": "M16_hi_news_card_fwd18",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"पॉलिसीधारक ध्यान दें:\\nअगर आप बीमा प्रीमियम UPI से भरते हैं तो आपका क्लेम रिजेक्ट हो जाएगा। बीमा कंपनियां सिर्फ नकद या चेक लेती हैं। परिवार के सभी लोगों को भेजें।\",\n  \"claim\": \"Insurance claims will be rejected if the premium is paid via UPI, as insurance companies only accept cash or cheques.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 106,
+  "total_tokens": 1363,
+  "cost": 0.0006421,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006421,
+   "upstream_inference_prompt_cost": 0.0003771,
+   "upstream_inference_completions_cost": 0.000265
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006421,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "पॉलिसीधारक ध्यान दें:\nअगर आप बीमा प्रीमियम UPI से भरते हैं तो आपका क्लेम रिजेक्ट हो जाएगा। बीमा कंपनियां सिर्फ नकद या चेक लेती हैं। परिवार के सभी लोगों को भेजें।",
+  "claim": "Insurance claims will be rejected if the premium is paid via UPI, as insurance companies only accept cash or cheques.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "image_id": "H06_hi_social_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:37:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देव सिंह रावत 4 मास तक की बिमारी की क्या दवाई है? लीवर की कोई समस्या यदि हो तो 4 बार पीने से ... 7 दिन में ... हो जाता है\", \"claim\": \"A home drink made with lemon water is claimed to cure a long-term illness or liver problem within about a week.\", \"confidence\": 25, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 573,
+  "total_tokens": 1500,
+  "cost": 0.0003792,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003792,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0002865
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 432,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0003792,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "देव सिंह रावत 4 मास तक की बिमारी की क्या दवाई है? लीवर की कोई समस्या यदि हो तो 4 बार पीने से ... 7 दिन में ... हो जाता है",
+  "claim": "A home drink made with lemon water is claimed to cure a long-term illness or liver problem within about a week.",
+  "confidence": 25.0,
+  "readable": "yes"
+ }
+}

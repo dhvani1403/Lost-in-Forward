@@ -1,0 +1,45 @@
+{
+ "image_id": "H17_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:05+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात शुभ\\nजी उठो, चाय पी लो।\\nपवन जी\\nसब ठीक है उम्मीद है। नमस्ते\\n12:22 PM\\nनमस्ते जी, चाय पी ली आपने, या अभी तक नहीं?\\nनमस्ते, मैं व्यस्त हूँ इसलिए रिप्लाई नहीं कर पा रहा हूँ।\\nसुप्रभात शुभ\\nअगर चाय हो तो बनाओ, गरमा गरम।\\n? ठीक है ? आपको और भी नींद आ रही\\nहै क्या? उठो और चाय पी लो। बिल्कुल ठीक हो जाओगे।\\nनमस्ते, मैं व्यस्त हूँ इसलिए रिप्लाई नहीं कर पा रहा हूँ। फिर बात करते\\nहैं।\",\n  \"claim\": The message is a conversation about someone being encouraged to wake up and drink tea.\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 191,
+  "total_tokens": 628,
+  "cost": 0.00011579,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011579,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.595e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011579,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात शुभ\nजी उठो, चाय पी लो।\nपवन जी\nसब ठीक है उम्मीद है। नमस्ते\n12:22 PM\nनमस्ते जी, चाय पी ली आपने, या अभी तक नहीं?\nनमस्ते, मैं व्यस्त हूँ इसलिए रिप्लाई नहीं कर पा रहा हूँ।\nसुप्रभात शुभ\nअगर चाय हो तो बनाओ, गरमा गरम।\n? ठीक है ? आपको और भी नींद आ रही\nहै क्या? उठो और चाय पी लो। बिल्कुल ठीक हो जाओगे।\nनमस्ते, मैं व्यस्त हूँ इसलिए रिप्लाई नहीं कर पा रहा हूँ। फिर बात करते\nहैं।",
+  "claim": "The message is a conversation about someone being encouraged to wake up and drink tea.\n  \"confidence\": 95",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

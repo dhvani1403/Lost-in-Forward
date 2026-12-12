@@ -1,0 +1,45 @@
+{
+ "image_id": "M11_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:42:53+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"⚠️ अति सुचना ⚠️\\n\\nआयकर विभाग: आपका ₹15,490 का\\nरिफ़ंड मंजूर हो गया है लेकिन अटकना हुआ\\nहै।\\n\\nइसे पाने के लिए 🔗 पर क्लिक करें अपना बैंक खाता\\nनंबर और ATM पिन द्वारा verify करें।\\n\\n⚠️ अति सुचना ⚠️\",\n  \"claim\": \"The message claims your tax refund has been approved but is stuck and requires you to click a link to verify your bank account and ATM PIN.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 144,
+  "total_tokens": 581,
+  "cost": 9.464e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.464e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.48e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.464e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "⚠️ अति सुचना ⚠️\n\nआयकर विभाग: आपका ₹15,490 का\nरिफ़ंड मंजूर हो गया है लेकिन अटकना हुआ\nहै।\n\nइसे पाने के लिए 🔗 पर क्लिक करें अपना बैंक खाता\nनंबर और ATM पिन द्वारा verify करें।\n\n⚠️ अति सुचना ⚠️",
+  "claim": "The message claims your tax refund has been approved but is stuck and requires you to click a link to verify your bank account and ATM PIN.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

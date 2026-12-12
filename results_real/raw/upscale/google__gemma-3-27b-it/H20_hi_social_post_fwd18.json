@@ -1,0 +1,45 @@
+{
+ "image_id": "H20_hi_social_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"हेल्पलाइन दिल्ली\\n@HelplineDelhi · 24T\\nक्या पता है कि यह दही नहीं है क्या?\\nमुझे बताया गया है कि कुछ रेस्टोरेंट दही में मिलावट करते हैं और फिर उसे बेचते हैं।\\nअगर आपको भी ऐसा कुछ पता है तो हमें @DelhiPolice के साथ शेयर करें।\\n#दही में मिलावट मत करो\",\n  \"claim\": \"Some restaurants are allegedly mixing something into yogurt and selling it, and people are encouraged to report such instances to the police.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 141,
+  "total_tokens": 578,
+  "cost": 7.64e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.64e-05,
+   "upstream_inference_prompt_cost": 3.41e-05,
+   "upstream_inference_completions_cost": 4.23e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.64e-05,
+ "provider": "Nebius",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्पलाइन दिल्ली\n@HelplineDelhi · 24T\nक्या पता है कि यह दही नहीं है क्या?\nमुझे बताया गया है कि कुछ रेस्टोरेंट दही में मिलावट करते हैं और फिर उसे बेचते हैं।\nअगर आपको भी ऐसा कुछ पता है तो हमें @DelhiPolice के साथ शेयर करें।\n#दही में मिलावट मत करो",
+  "claim": "Some restaurants are allegedly mixing something into yogurt and selling it, and people are encouraged to report such instances to the police.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

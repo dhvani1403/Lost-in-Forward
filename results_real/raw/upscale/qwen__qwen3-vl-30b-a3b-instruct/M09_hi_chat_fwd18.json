@@ -1,0 +1,45 @@
+{
+ "image_id": "M09_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:43:08+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"भोपाल शूर\\nमोदी जी के बारे में जानकारी देने वाला एक वीडियो वायरल हो रहा है।\\nमुख्य बातें\\nमोदी जी की जन्मतिथि के अनुसार वे आज 73 साल के हैं। उनके जन्म के दिन एक विशेष वीडियो जारी किया गया है। वीडियो में उनके जन्म के दिन के बारे में बताया गया है।\\nमुख्य बातें\\nमोदी जी की जन्मतिथि के अनुसार, 73 साल के हैं।\", \"claim\": \"A video about Modi's birthday is going viral, stating he is 73 years old.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1053,
+  "completion_tokens": 331,
+  "total_tokens": 1384,
+  "cost": 0.00035655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035655,
+   "upstream_inference_prompt_cost": 0.00015795,
+   "upstream_inference_completions_cost": 0.0001986
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00035655,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "भोपाल शूर\nमोदी जी के बारे में जानकारी देने वाला एक वीडियो वायरल हो रहा है।\nमुख्य बातें\nमोदी जी की जन्मतिथि के अनुसार वे आज 73 साल के हैं। उनके जन्म के दिन एक विशेष वीडियो जारी किया गया है। वीडियो में उनके जन्म के दिन के बारे में बताया गया है।\nमुख्य बातें\nमोदी जी की जन्मतिथि के अनुसार, 73 साल के हैं।",
+  "claim": "A video about Modi's birthday is going viral, stating he is 73 years old.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

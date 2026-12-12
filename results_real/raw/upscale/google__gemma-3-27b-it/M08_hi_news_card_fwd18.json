@@ -1,0 +1,45 @@
+{
+ "image_id": "M08_hi_news_card_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:51+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"किशोरे लंबे समय में कभी नहीं गिर सकता।\\nजिनकी 2015 में ₹5,000 लगाए थे वे आज करोड़पति हैं। अपनी FD तोड़िए और सभी सारा पैसा किशोरे में लगाइए। आपके रुपये आपको धन्यवाद देंगे।\",\n  \"claim\": \"People who invested ₹5,000 in Kishore in 2015 are now millionaires, and you should break your fixed deposits and invest all your money in Kishore.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 132,
+  "total_tokens": 569,
+  "cost": 8.924e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.924e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.94e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.924e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "किशोरे लंबे समय में कभी नहीं गिर सकता।\nजिनकी 2015 में ₹5,000 लगाए थे वे आज करोड़पति हैं। अपनी FD तोड़िए और सभी सारा पैसा किशोरे में लगाइए। आपके रुपये आपको धन्यवाद देंगे।",
+  "claim": "People who invested ₹5,000 in Kishore in 2015 are now millionaires, and you should break your fixed deposits and invest all your money in Kishore.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

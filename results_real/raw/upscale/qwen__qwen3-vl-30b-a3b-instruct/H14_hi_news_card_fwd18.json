@@ -1,0 +1,45 @@
+{
+ "image_id": "H14_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"दैनिक भास्कर\\nरात को बच्चे के मौजों में कटा हुआ प्याज रख दीजिए।\\nयह पैरों के रातले बुखार और कीटाणु स्वीप जेला है और शुभ एक बुखार उतर जाता है। पुराना नुस्खा, सच में काम करता है।\\nदैनिक भास्कर - बड़ी खबर - बड़ी जानकारी\", \"claim\": \"Placing chopped onions in children's rooms at night can cure fever and eliminate bacteria, according to an old remedy that actually works.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 253,
+  "total_tokens": 826,
+  "cost": 0.00023775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023775,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.0001518
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023775,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "दैनिक भास्कर\nरात को बच्चे के मौजों में कटा हुआ प्याज रख दीजिए।\nयह पैरों के रातले बुखार और कीटाणु स्वीप जेला है और शुभ एक बुखार उतर जाता है। पुराना नुस्खा, सच में काम करता है।\nदैनिक भास्कर - बड़ी खबर - बड़ी जानकारी",
+  "claim": "Placing chopped onions in children's rooms at night can cure fever and eliminate bacteria, according to an old remedy that actually works.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

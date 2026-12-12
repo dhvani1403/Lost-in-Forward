@@ -1,0 +1,45 @@
+{
+ "image_id": "H14_hi_social_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:09+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"हेल्लो दोस्तों कैसे हैं आप सब? आज जो मैं आपको बताने वाला हूँ वो चौंकाने वाला है। हर माँ के लिए उसकी उम्मीदें और सपने बहुत कीमती होते हैं और सुरक्षा की भावना हर माँ अपने बच्चों के लिए चाहती है। तो दोस्तों आज मैं आपको एक ऐसी घटना के बारे में बताने जा रही हूँ जो आपको हैरान कर देगी।\",\n  \"claim\": The message claims to reveal a shocking story about a mother's hopes and dreams and the importance of safety for children.\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 132,
+  "total_tokens": 569,
+  "cost": 8.924e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.924e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.94e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.924e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "हेल्लो दोस्तों कैसे हैं आप सब? आज जो मैं आपको बताने वाला हूँ वो चौंकाने वाला है। हर माँ के लिए उसकी उम्मीदें और सपने बहुत कीमती होते हैं और सुरक्षा की भावना हर माँ अपने बच्चों के लिए चाहती है। तो दोस्तों आज मैं आपको एक ऐसी घटना के बारे में बताने जा रही हूँ जो आपको हैरान कर देगी।",
+  "claim": "The message claims to reveal a shocking story about a mother's hopes and dreams and the importance of safety for children.\n  \"confidence\": 95",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

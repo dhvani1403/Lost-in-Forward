@@ -1,0 +1,45 @@
+{
+ "image_id": "H20_hi_good_morning_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:26+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nसूरज डलने के बाद कभी दही मत खाइए!\\nइससे पेटखारों में ठंडा वलगम बनता है और जिंदगी भर का अस्थमा हो जाता है। अस्थमा के 10 में से 8 मरीज रात को दही खाते थे। यह सेहतमंदी तरर रोपर करें।\", \"claim\": \"You should never eat curd after the sun sets because it causes cold in the stomach and lifelong asthma, and 8 out of 10 asthma patients ate curd at night.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 234,
+  "total_tokens": 907,
+  "cost": 0.00024135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024135,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001404
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00024135,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nसूरज डलने के बाद कभी दही मत खाइए!\nइससे पेटखारों में ठंडा वलगम बनता है और जिंदगी भर का अस्थमा हो जाता है। अस्थमा के 10 में से 8 मरीज रात को दही खाते थे। यह सेहतमंदी तरर रोपर करें।",
+  "claim": "You should never eat curd after the sun sets because it causes cold in the stomach and lifelong asthma, and 8 out of 10 asthma patients ate curd at night.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

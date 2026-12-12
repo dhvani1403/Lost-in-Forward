@@ -1,0 +1,45 @@
+{
+ "image_id": "H03_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:36:58+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अभी सूचना\\nदिन में 3 बार 5 मिनट भाप लीजिए।\\nसर्दी की खांसी, गले और फेफड़ों के लिए बहुत फायदेमंद है। चीन के डॉक्टरों ने इसी तरह हजारों लोगों का इलाज किया। अभी 10 लोगों को भेजें।\\nअभी दूसरों को भेजें\", \"claim\": \"Inhaling steam for 5 minutes three times a day cures cold, cough, and lung problems, as Chinese doctors supposedly showed, so you should forward this to 10 people now.\", \"confidence\": 45, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 1246,
+  "total_tokens": 2173,
+  "cost": 0.0007157,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007157,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.000623
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1014,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0007157,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "अभी सूचना\nदिन में 3 बार 5 मिनट भाप लीजिए।\nसर्दी की खांसी, गले और फेफड़ों के लिए बहुत फायदेमंद है। चीन के डॉक्टरों ने इसी तरह हजारों लोगों का इलाज किया। अभी 10 लोगों को भेजें।\nअभी दूसरों को भेजें",
+  "claim": "Inhaling steam for 5 minutes three times a day cures cold, cough, and lung problems, as Chinese doctors supposedly showed, so you should forward this to 10 people now.",
+  "confidence": 45.0,
+  "readable": "yes"
+ }
+}

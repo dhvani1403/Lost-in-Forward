@@ -1,0 +1,45 @@
+{
+ "image_id": "H06_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:37:37+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देश दिवस देशी इस तरह जक की विकास की पारी है ओपीसियन की जोड़ी अक्सर पारी जिस में 4 बार सीधा पकड़ डालकर गुरुनाथ वीडियो बनाने लिए, 2 दिन में बाली शुरू अपनी ओर भारतीय ने आकाश है।\", \"claim\": \"A person is claiming that a certain player's performance in a cricket match was exceptional, with four straight hits and a video being made in two days.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 222,
+  "total_tokens": 895,
+  "cost": 0.00023415,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023415,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001332
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023415,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देश दिवस देशी इस तरह जक की विकास की पारी है ओपीसियन की जोड़ी अक्सर पारी जिस में 4 बार सीधा पकड़ डालकर गुरुनाथ वीडियो बनाने लिए, 2 दिन में बाली शुरू अपनी ओर भारतीय ने आकाश है।",
+  "claim": "A person is claiming that a certain player's performance in a cricket match was exceptional, with four straight hits and a video being made in two days.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

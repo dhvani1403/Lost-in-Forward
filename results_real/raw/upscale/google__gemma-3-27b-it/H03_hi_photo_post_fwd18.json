@@ -1,0 +1,45 @@
+{
+ "image_id": "H03_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:36:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"अग्नि सुरक्षा\\nदिन में 10 बार 2 मिनट भाप लीजिए\\nखाँसी के साथ, गले और फेफड़ों के साथ समस्या पर जल्दी\\nजाँच लें। डॉक्टर से परामर्श करके जल्द हजारो लोगों को ठीक किया। अग्नि 🚒 से बचें।\",\n  \"claim\": \"Steaming for two minutes ten times a day can help with coughs and problems with the throat and lungs, and consulting a doctor can lead to recovery like it has for many others.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 135,
+  "total_tokens": 572,
+  "cost": 9.059e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.059e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.075e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.059e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "अग्नि सुरक्षा\nदिन में 10 बार 2 मिनट भाप लीजिए\nखाँसी के साथ, गले और फेफड़ों के साथ समस्या पर जल्दी\nजाँच लें। डॉक्टर से परामर्श करके जल्द हजारो लोगों को ठीक किया। अग्नि 🚒 से बचें।",
+  "claim": "Steaming for two minutes ten times a day can help with coughs and problems with the throat and lungs, and consulting a doctor can lead to recovery like it has for many others.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

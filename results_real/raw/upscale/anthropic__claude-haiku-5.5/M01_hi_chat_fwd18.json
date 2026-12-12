@@ -1,0 +1,45 @@
+{
+ "image_id": "M01_hi_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:23+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुनील नाथ हाँ सिर, सब ठीक है नहीं ये मेसेज को सभी को भेजो प्रिय ग्राहक, आपका KYC अपडेट नहीं है इसलिए आपका खाता 6 घंटे में बंद कर दिया जाएगा। KYC अपडेट करने के लिए नीचे दिए लिंक पर जाएं बहुत अच्छा की जानकारी, धन्यवाद\", \"claim\": \"The forwarded message warns that the recipient's KYC is not updated and their bank account will be blocked within 6 hours unless they update it through a link.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1455,
+  "completion_tokens": 715,
+  "total_tokens": 2170,
+  "cost": 0.000503,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000503,
+   "upstream_inference_prompt_cost": 0.0001455,
+   "upstream_inference_completions_cost": 0.0003575
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 480,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.000503,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुनील नाथ हाँ सिर, सब ठीक है नहीं ये मेसेज को सभी को भेजो प्रिय ग्राहक, आपका KYC अपडेट नहीं है इसलिए आपका खाता 6 घंटे में बंद कर दिया जाएगा। KYC अपडेट करने के लिए नीचे दिए लिंक पर जाएं बहुत अच्छा की जानकारी, धन्यवाद",
+  "claim": "The forwarded message warns that the recipient's KYC is not updated and their bank account will be blocked within 6 hours unless they update it through a link.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

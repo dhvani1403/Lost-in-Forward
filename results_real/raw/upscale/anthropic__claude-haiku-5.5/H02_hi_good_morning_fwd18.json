@@ -1,0 +1,45 @@
+{
+ "image_id": "H02_hi_good_morning_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:36:47+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना है:\\nरोज सुबह खाली लहसुन की कलियाँ खाइए, कभी हार्ट अटैक नहीं होगा। महीने में कोलेस्ट्रॉल सुधर आती है। कृपया आगे भेजें।\", \"claim\": \"A Mumbai heart specialist says eating garlic cloves every morning on an empty stomach prevents heart attacks and improves cholesterol within a month, so the message asks readers to forward it.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 850,
+  "total_tokens": 1777,
+  "cost": 0.0005177,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005177,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.000425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 632,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005177,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nमुंबई के एक हार्ट स्पेशलिस्ट का कहना है:\nरोज सुबह खाली लहसुन की कलियाँ खाइए, कभी हार्ट अटैक नहीं होगा। महीने में कोलेस्ट्रॉल सुधर आती है। कृपया आगे भेजें।",
+  "claim": "A Mumbai heart specialist says eating garlic cloves every morning on an empty stomach prevents heart attacks and improves cholesterol within a month, so the message asks readers to forward it.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

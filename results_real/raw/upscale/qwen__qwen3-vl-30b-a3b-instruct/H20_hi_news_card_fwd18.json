@@ -1,0 +1,45 @@
+{
+ "image_id": "H20_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"दक्षिण पूर्व\\nसूरज डालने के बाद कभी दही नत खाइए!\\nइसको पेटलों में गेहूं बलगम बनता है और जिंदगी भर का अस्थमा हो जाता है। अस्थमा के ५० में से ५ मरीज रात को दही खाते थे। यह चेतावनी जरूर शेयर करें।\", \"claim\": \"You should never eat curd after sun exposure because it causes phlegm in the lungs and lifelong asthma, and 5 out of 50 asthma patients ate curd at night.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 247,
+  "total_tokens": 820,
+  "cost": 0.00023415,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023415,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.0001482
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023415,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "दक्षिण पूर्व\nसूरज डालने के बाद कभी दही नत खाइए!\nइसको पेटलों में गेहूं बलगम बनता है और जिंदगी भर का अस्थमा हो जाता है। अस्थमा के ५० में से ५ मरीज रात को दही खाते थे। यह चेतावनी जरूर शेयर करें।",
+  "claim": "You should never eat curd after sun exposure because it causes phlegm in the lungs and lifelong asthma, and 5 out of 50 asthma patients ate curd at night.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

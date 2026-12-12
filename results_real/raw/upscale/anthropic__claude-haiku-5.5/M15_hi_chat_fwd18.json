@@ -1,0 +1,45 @@
+{
+ "image_id": "M15_hi_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:34+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"दी, कल ठीक है\\nबजट के बाद बाजार के बारे में बड़ी खबर\\nबहुत बहुत बधाई, धन्यवाद\", \"claim\": \"A forwarded post with a calculator photo claims there is major news about the market after the budget, presenting it as a financial benefit people should act on.\", \"confidence\": 25, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1455,
+  "completion_tokens": 838,
+  "total_tokens": 2293,
+  "cost": 0.0005645,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005645,
+   "upstream_inference_prompt_cost": 0.0001455,
+   "upstream_inference_completions_cost": 0.000419
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 706,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005645,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "दी, कल ठीक है\nबजट के बाद बाजार के बारे में बड़ी खबर\nबहुत बहुत बधाई, धन्यवाद",
+  "claim": "A forwarded post with a calculator photo claims there is major news about the market after the budget, presenting it as a financial benefit people should act on.",
+  "confidence": 25.0,
+  "readable": "yes"
+ }
+}

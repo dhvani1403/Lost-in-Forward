@@ -1,0 +1,45 @@
+{
+ "image_id": "M08_hi_social_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:55+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"नवीन कुमार @naveenkumar_official · Jul 27\\nदेखें यह पोस्ट है और सही किए समाधान।\\nजितनी ज्यादा ₹1,000 रुपये हैं, उतनी अधिक संभावना है कि आप ऑनलाइन हो जाएंगे और फिर प्राप्त 4 समाधान खोजें और समझें। #india #kbc\",\n  \"claim\": The post claims that the more 1,000 rupees you have, the more likely you are to go online and find four solutions and understand them.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 135,
+  "total_tokens": 572,
+  "cost": 9.059e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.059e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.075e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.059e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "नवीन कुमार @naveenkumar_official · Jul 27\nदेखें यह पोस्ट है और सही किए समाधान।\nजितनी ज्यादा ₹1,000 रुपये हैं, उतनी अधिक संभावना है कि आप ऑनलाइन हो जाएंगे और फिर प्राप्त 4 समाधान खोजें और समझें। #india #kbc",
+  "claim": "The post claims that the more 1,000 rupees you have, the more likely you are to go online and find four solutions and understand them.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

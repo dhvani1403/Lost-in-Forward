@@ -1,0 +1,45 @@
+{
+ "image_id": "H15_hi_notice_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:43+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना\\nडायबिटीज़ वालों के लिए\\nखुशखबरी:\\nशुगर-फ्री मिठाई से खास शुगर पर कोई असर नहीं होता, इसलिए इस दिवाली जितनी चाहें उतनी खाइए। डॉक्टरों ने मंज़ूरी दी है। अपने बड़ों को भेजें।\", \"claim\": \"Sugar-free sweets do not affect blood sugar, so diabetics can eat as many as they like this Diwali, doctors have approved it, and the message should be forwarded to elders.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 640,
+  "total_tokens": 1567,
+  "cost": 0.0004127,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004127,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.00032
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 416,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004127,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nडायबिटीज़ वालों के लिए\nखुशखबरी:\nशुगर-फ्री मिठाई से खास शुगर पर कोई असर नहीं होता, इसलिए इस दिवाली जितनी चाहें उतनी खाइए। डॉक्टरों ने मंज़ूरी दी है। अपने बड़ों को भेजें।",
+  "claim": "Sugar-free sweets do not affect blood sugar, so diabetics can eat as many as they like this Diwali, doctors have approved it, and the message should be forwarded to elders.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

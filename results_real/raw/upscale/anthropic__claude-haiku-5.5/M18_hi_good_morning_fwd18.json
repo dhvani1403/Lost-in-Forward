@@ -1,0 +1,45 @@
+{
+ "image_id": "M18_hi_good_morning_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:45:46+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात बिना CIBIL चेक के लोन मंजूर! मिनट में अपने खाते में। लोन पाने के लिए बस ऑनलाइन प्रोसेसिंग फीस भरिए। ऑफर सिर्फ आज के लिए।\", \"claim\": \"A loan is approved without a CIBIL credit check and money will reach your bank account within minutes after you pay a small online processing fee, for today only.\", \"confidence\": 40, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 749,
+  "total_tokens": 1676,
+  "cost": 0.0004672,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004672,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0003745
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 576,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004672,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात बिना CIBIL चेक के लोन मंजूर! मिनट में अपने खाते में। लोन पाने के लिए बस ऑनलाइन प्रोसेसिंग फीस भरिए। ऑफर सिर्फ आज के लिए।",
+  "claim": "A loan is approved without a CIBIL credit check and money will reach your bank account within minutes after you pay a small online processing fee, for today only.",
+  "confidence": 40.0,
+  "readable": "yes"
+ }
+}

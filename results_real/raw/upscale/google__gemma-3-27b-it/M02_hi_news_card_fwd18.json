@@ -1,0 +1,45 @@
+{
+ "image_id": "M02_hi_news_card_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:50+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"आज ₹10,000 लगाएँ और सिर्फ 30 दिन\\nमें ₹1,00,000 पाएँ।\\nसरकार से सब्सिडी कंपनी, 100% गारंटीड रिटर्न।\\nसिर्फ 50 स्लॉट बचे हैं। हमारे एजेंट के WhatsApp\\nपर संपर्क करें।\",\n  \"claim\": \"This message claims that you can invest 10,000 rupees and earn 100,000 rupees in 30 days with a government-subsidized company and guaranteed returns.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 151,
+  "total_tokens": 588,
+  "cost": 9.779e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.779e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.795e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.779e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "आज ₹10,000 लगाएँ और सिर्फ 30 दिन\nमें ₹1,00,000 पाएँ।\nसरकार से सब्सिडी कंपनी, 100% गारंटीड रिटर्न।\nसिर्फ 50 स्लॉट बचे हैं। हमारे एजेंट के WhatsApp\nपर संपर्क करें।",
+  "claim": "This message claims that you can invest 10,000 rupees and earn 100,000 rupees in 30 days with a government-subsidized company and guaranteed returns.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

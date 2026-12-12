@@ -1,0 +1,45 @@
+{
+ "image_id": "H16_hi_good_morning_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सुप्रभात\\nसुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, जिंदगी में दोबारा कभी एसिडिटी नहीं होगी।\\nइस आपनी वॉटर वेरेपी से लाख लोग ठीक हो चुके हैं। जरूर पढ़ें और आगे भेजें।\", \"claim\": \"Drinking 10 glasses of water before 10 AM can cure acidity forever and has helped millions of people.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 207,
+  "total_tokens": 880,
+  "cost": 0.00022515,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022515,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001242
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022515,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nसुबह 10 बजे से पहले 10 गिलास पानी पी लीजिए, जिंदगी में दोबारा कभी एसिडिटी नहीं होगी।\nइस आपनी वॉटर वेरेपी से लाख लोग ठीक हो चुके हैं। जरूर पढ़ें और आगे भेजें।",
+  "claim": "Drinking 10 glasses of water before 10 AM can cure acidity forever and has helped millions of people.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

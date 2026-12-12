@@ -1,0 +1,45 @@
+{
+ "image_id": "M15_hi_notice_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सूचना\\nबजट के बाद बाज़ार सिर्फ़ ऊपर जाएगा।\\n12% ब्याज पर पर्सनल लोन लेकर शेयर खरीद लीजिए। 6 महीने में 40% कमाएंगे और लोन अपने आप चुक जाएगा। कोई जोखिम नहीं।\", \"claim\": \"The message urges people to take a personal loan at 12% interest to buy shares, promising a 40% return within 6 months with no risk, because the market will rise after the budget.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 753,
+  "total_tokens": 1680,
+  "cost": 0.0004692,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004692,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0003765
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 546,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004692,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nबजट के बाद बाज़ार सिर्फ़ ऊपर जाएगा।\n12% ब्याज पर पर्सनल लोन लेकर शेयर खरीद लीजिए। 6 महीने में 40% कमाएंगे और लोन अपने आप चुक जाएगा। कोई जोखिम नहीं।",
+  "claim": "The message urges people to take a personal loan at 12% interest to buy shares, promising a 40% return within 6 months with no risk, because the market will rise after the budget.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

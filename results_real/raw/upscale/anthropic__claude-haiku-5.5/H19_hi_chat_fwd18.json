@@ -1,0 +1,45 @@
+{
+ "image_id": "H19_hi_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:39+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\"text\": \"रोज सुबह 20 मिनट नंगे पैर घास पर चलने से\", \"claim\": \"Walking barefoot on grass for 20 minutes every morning is said to bring health benefits.\", \"confidence\": 30, \"readable\": \"yes\"}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1455,
+  "completion_tokens": 943,
+  "total_tokens": 2398,
+  "cost": 0.000617,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000617,
+   "upstream_inference_prompt_cost": 0.0001455,
+   "upstream_inference_completions_cost": 0.0004715
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 848,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.000617,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "रोज सुबह 20 मिनट नंगे पैर घास पर चलने से",
+  "claim": "Walking barefoot on grass for 20 minutes every morning is said to bring health benefits.",
+  "confidence": 30.0,
+  "readable": "yes"
+ }
+}

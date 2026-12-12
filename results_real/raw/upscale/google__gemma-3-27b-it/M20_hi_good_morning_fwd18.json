@@ -1,0 +1,45 @@
+{
+ "image_id": "M20_hi_good_morning_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:45:17+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात\\nवाह मौसम 10 रूप में बेजिए और आपके खाते में 33 करोड़ आ जाएंगे।\\nजयपुर के एक आदमी ने ऐसा किया और 5 दिन में केस फिर गया। यह और मत सोचिए\",\n  \"claim\": \"The message claims that sending the message in 10 different forms will result in 33 crore rupees being deposited into your account.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 113,
+  "total_tokens": 550,
+  "cost": 7.76e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.76e-05,
+   "upstream_inference_prompt_cost": 4.37e-05,
+   "upstream_inference_completions_cost": 3.39e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 7.76e-05,
+ "provider": "Nebius",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात\nवाह मौसम 10 रूप में बेजिए और आपके खाते में 33 करोड़ आ जाएंगे।\nजयपुर के एक आदमी ने ऐसा किया और 5 दिन में केस फिर गया। यह और मत सोचिए",
+  "claim": "The message claims that sending the message in 10 different forms will result in 33 crore rupees being deposited into your account.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

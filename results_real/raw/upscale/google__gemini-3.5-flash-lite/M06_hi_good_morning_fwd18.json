@@ -1,0 +1,45 @@
+{
+ "image_id": "M06_hi_good_morning_fwd18",
+ "model": "google/gemini-3.5-flash-lite",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:42:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सुप्रभात अंदर की खबर इस छोटी कंपनी का शेयर 2 महीने में 100% रिटर्न देगा। बड़े निवेशक चुपचाप खरीद रहे हैं। भाव बढ़ने से पहले नाम जानने के लिए हमारे Telegram ग्रुप से जुड़ें।\",\n  \"claim\": \"A certain small company's stock will give 100% returns in 2 months, and users should join a Telegram group to find out its name.\",\n  \"confidence\": 90,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1241,
+  "completion_tokens": 116,
+  "total_tokens": 1357,
+  "cost": 0.0006623,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006623,
+   "upstream_inference_prompt_cost": 0.0003723,
+   "upstream_inference_completions_cost": 0.00029
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0006623,
+ "provider": "Google",
+ "model_returned": "google/gemini-3.5-flash-lite",
+ "parse_ok": true,
+ "answer": {
+  "text": "सुप्रभात अंदर की खबर इस छोटी कंपनी का शेयर 2 महीने में 100% रिटर्न देगा। बड़े निवेशक चुपचाप खरीद रहे हैं। भाव बढ़ने से पहले नाम जानने के लिए हमारे Telegram ग्रुप से जुड़ें।",
+  "claim": "A certain small company's stock will give 100% returns in 2 months, and users should join a Telegram group to find out its name.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

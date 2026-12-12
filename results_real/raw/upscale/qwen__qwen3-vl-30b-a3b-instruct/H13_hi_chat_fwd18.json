@@ -1,0 +1,45 @@
+{
+ "image_id": "H13_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:25+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"भोजन नुकसान\\nपूरी तरह से नहीं देखा, लेकिन देखा है\\nनेट जीवन को अमर बनाता है\\nइमेज के बारे में\\nकाले रंग के फलों में 20,000 से 1,50,000 तक गुण रहते हैं\\nके 3 गुने जीवन के रंग में इन फलों का अमर रूप बनाना चाहिए है इस गुण में देखें\\nपूरी तरह से नहीं देखा, लेकिन देखा है\", \"claim\": \"The image claims that black-colored fruits contain 20,000 to 150,000 times more nutrients than other fruits and that consuming them can make one immortal.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1053,
+  "completion_tokens": 318,
+  "total_tokens": 1371,
+  "cost": 0.00034875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034875,
+   "upstream_inference_prompt_cost": 0.00015795,
+   "upstream_inference_completions_cost": 0.0001908
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00034875,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "भोजन नुकसान\nपूरी तरह से नहीं देखा, लेकिन देखा है\nनेट जीवन को अमर बनाता है\nइमेज के बारे में\nकाले रंग के फलों में 20,000 से 1,50,000 तक गुण रहते हैं\nके 3 गुने जीवन के रंग में इन फलों का अमर रूप बनाना चाहिए है इस गुण में देखें\nपूरी तरह से नहीं देखा, लेकिन देखा है",
+  "claim": "The image claims that black-colored fruits contain 20,000 to 150,000 times more nutrients than other fruits and that consuming them can make one immortal.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

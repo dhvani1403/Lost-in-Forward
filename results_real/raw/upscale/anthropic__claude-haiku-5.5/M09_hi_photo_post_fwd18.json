@@ -1,0 +1,45 @@
+{
+ "image_id": "M09_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:43:20+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"⚠ अभी सूचना ⚠ अनपढ़ी से नया नियम: बैंक वैध स्टोर की वसूली के लिए सरकार से आदेश की सारी FD जब्त कर लेंगे। अभी अपना पैसा निकाल लीजिए। मेरा दोस्त बैंक में काम करता है, खबर पक्की है। ⚠ अभी सूचना दें ⚠\", \"claim\": \"Banks will seize all fixed deposits to recover loans, so people should withdraw their money now because a friend who works at a bank says so.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 943,
+  "total_tokens": 1870,
+  "cost": 0.0005642,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005642,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0004715
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 724,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005642,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "⚠ अभी सूचना ⚠ अनपढ़ी से नया नियम: बैंक वैध स्टोर की वसूली के लिए सरकार से आदेश की सारी FD जब्त कर लेंगे। अभी अपना पैसा निकाल लीजिए। मेरा दोस्त बैंक में काम करता है, खबर पक्की है। ⚠ अभी सूचना दें ⚠",
+  "claim": "Banks will seize all fixed deposits to recover loans, so people should withdraw their money now because a friend who works at a bank says so.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

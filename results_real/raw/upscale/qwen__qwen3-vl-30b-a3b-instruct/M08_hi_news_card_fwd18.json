@@ -1,0 +1,45 @@
+{
+ "image_id": "M08_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:42:16+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देशिन न्यूज़\\nकिसी लंबे समय में कभी नहीं गिर सकता।\\nजिन्होंने 2015 में ₹1,000 लगाए थे वे आज कंट्रोल पर हैं। अपनी FD लेडिए और अभी सारा पैसा फिर से लगाए। आपके बारे आपको धन्यवाद दें।\", \"claim\": \"The text claims that those who invested ₹1,000 in 2015 are now in control and should reinvest their money, thanking them for their investment.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 227,
+  "total_tokens": 800,
+  "cost": 0.00022215,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022215,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.0001362
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022215,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देशिन न्यूज़\nकिसी लंबे समय में कभी नहीं गिर सकता।\nजिन्होंने 2015 में ₹1,000 लगाए थे वे आज कंट्रोल पर हैं। अपनी FD लेडिए और अभी सारा पैसा फिर से लगाए। आपके बारे आपको धन्यवाद दें।",
+  "claim": "The text claims that those who invested ₹1,000 in 2015 are now in control and should reinvest their money, thanking them for their investment.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

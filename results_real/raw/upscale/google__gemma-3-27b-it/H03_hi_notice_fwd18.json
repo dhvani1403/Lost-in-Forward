@@ -1,0 +1,45 @@
+{
+ "image_id": "H03_hi_notice_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:36:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सूचना\\nदिन मे 3 बार 5 मिनट भाग लीजिए।\\nगामी से नाक, गले और फेफड़ों के सारे\\nवापसर पर जाते है। चीन के डॉक्टरों ने\\nइसी तरह हज़ारों लोगो को ठीक किया।\\nअभी 10 लोगो को भेजे।\",\n  \"claim\": \"The message claims that performing a certain activity three times a day for five minutes can cure illnesses affecting the nose, throat, and lungs, and that Chinese doctors have used this method to heal thousands of people.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 143,
+  "total_tokens": 580,
+  "cost": 9.419e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.419e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 6.435e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.419e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nदिन मे 3 बार 5 मिनट भाग लीजिए।\nगामी से नाक, गले और फेफड़ों के सारे\nवापसर पर जाते है। चीन के डॉक्टरों ने\nइसी तरह हज़ारों लोगो को ठीक किया।\nअभी 10 लोगो को भेजे।",
+  "claim": "The message claims that performing a certain activity three times a day for five minutes can cure illnesses affecting the nose, throat, and lungs, and that Chinese doctors have used this method to heal thousands of people.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

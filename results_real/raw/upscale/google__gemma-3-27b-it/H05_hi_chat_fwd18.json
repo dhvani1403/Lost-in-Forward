@@ -1,0 +1,45 @@
+{
+ "image_id": "H05_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:37:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"पूनम कपूर 💖\\nआज सुबह 7:28\\nसुप्रभात\\nजी ठीक, आप कैसे हैं।\\nआज सुबह 7:29\\nमैं ठीक हूँ। आप बताइये और बताइए\\nआज सुबह 7:30\\nदेखिये जी\\nआज सुबह 7:30\\nकौन है ये आदमी?\\nक्या हो रहा है दुनिया में, ये आदमी जी क्या कर रहा है।\\nआज सुबह 7:31\\nपूनम कपूर\\nक्या हो रहा है दुनिया, क्या हो रहा है।\\nसुप्रभात, सजनजी\",\n  \"claim\": \"The message asks who the man in the image is and what he is doing.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 185,
+  "total_tokens": 622,
+  "cost": 0.00011309,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011309,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 8.325e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00011309,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "पूनम कपूर 💖\nआज सुबह 7:28\nसुप्रभात\nजी ठीक, आप कैसे हैं।\nआज सुबह 7:29\nमैं ठीक हूँ। आप बताइये और बताइए\nआज सुबह 7:30\nदेखिये जी\nआज सुबह 7:30\nकौन है ये आदमी?\nक्या हो रहा है दुनिया में, ये आदमी जी क्या कर रहा है।\nआज सुबह 7:31\nपूनम कपूर\nक्या हो रहा है दुनिया, क्या हो रहा है।\nसुप्रभात, सजनजी",
+  "claim": "The message asks who the man in the image is and what he is doing.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

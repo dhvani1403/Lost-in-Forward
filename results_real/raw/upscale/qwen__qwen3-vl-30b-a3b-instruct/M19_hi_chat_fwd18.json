@@ -1,0 +1,45 @@
+{
+ "image_id": "M19_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:45:41+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार शुभ\\nपुरेल लाले\\nतो बेटा, नाम ठीक है\\nनेट दीली को अमीर को लाले\\nनाम ठीक\\nम्यूजिकल जादू अब 100% सुरक्षित है।\\nआपका अपना पैसा बी गारंटी दीली है, अगर का भी नहीं निकल\\nलाले। इस बारे में अपने पूरी जेली म्यूजिकल जादू में\\nलाले।\\nपुरेल लाले\\nबेटा जमा की अपनाली, अपनाली\", \"claim\": \"The message claims that the Musical Jar is now 100% safe and your money is guaranteed, and that you should deposit your money into the Musical Jar.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1053,
+  "completion_tokens": 313,
+  "total_tokens": 1366,
+  "cost": 0.00034575,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034575,
+   "upstream_inference_prompt_cost": 0.00015795,
+   "upstream_inference_completions_cost": 0.0001878
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00034575,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार शुभ\nपुरेल लाले\nतो बेटा, नाम ठीक है\nनेट दीली को अमीर को लाले\nनाम ठीक\nम्यूजिकल जादू अब 100% सुरक्षित है।\nआपका अपना पैसा बी गारंटी दीली है, अगर का भी नहीं निकल\nलाले। इस बारे में अपने पूरी जेली म्यूजिकल जादू में\nलाले।\nपुरेल लाले\nबेटा जमा की अपनाली, अपनाली",
+  "claim": "The message claims that the Musical Jar is now 100% safe and your money is guaranteed, and that you should deposit your money into the Musical Jar.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

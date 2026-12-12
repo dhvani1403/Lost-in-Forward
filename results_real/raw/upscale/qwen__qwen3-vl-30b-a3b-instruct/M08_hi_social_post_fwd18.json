@@ -1,0 +1,45 @@
+{
+ "image_id": "M08_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:42:17+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"भाई मुक्त\\nकिसी भी खरीदारी में कोई नहीं फिर सकता।\\nकिसी भी खरीदारी में ₹1,000 रुपये में दे जाए तो बेहतरीन है। अगर एक\\nसीरीज और अगर बात फिर किसी में लगाएगा तो आपके काम की अपनाएं दें।\", \"claim\": \"The message claims that no one can refuse a purchase of ₹1,000 and that if a series is involved, it will be beneficial.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 222,
+  "total_tokens": 895,
+  "cost": 0.00023415,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023415,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001332
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023415,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "भाई मुक्त\nकिसी भी खरीदारी में कोई नहीं फिर सकता।\nकिसी भी खरीदारी में ₹1,000 रुपये में दे जाए तो बेहतरीन है। अगर एक\nसीरीज और अगर बात फिर किसी में लगाएगा तो आपके काम की अपनाएं दें।",
+  "claim": "The message claims that no one can refuse a purchase of ₹1,000 and that if a series is involved, it will be beneficial.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

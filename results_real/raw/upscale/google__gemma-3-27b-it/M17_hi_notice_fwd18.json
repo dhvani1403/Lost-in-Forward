@@ -1,0 +1,45 @@
+{
+ "image_id": "M17_hi_notice_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:45:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"सूचना\\nअगले सोमवार से RBI ₹2,000 से\\nऊपर के हर UPI पेमेंट पर 18%\\nटैक्स लगेगा।।\\n\\nपैसा बचाने के लिए जल्द निकाल लीजिए और\\nUPI गेट दीजिए / बैंकिंग व्यूह, जल्दी\\nआगे भेजो।\",\n  \"claim\": \"The message claims that a tax of 18% will be levied on all UPI payments above ₹2,000 starting the following Monday.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 133,
+  "total_tokens": 570,
+  "cost": 8.36e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.36e-05,
+   "upstream_inference_prompt_cost": 4.37e-05,
+   "upstream_inference_completions_cost": 3.99e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.36e-05,
+ "provider": "Nebius",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "सूचना\nअगले सोमवार से RBI ₹2,000 से\nऊपर के हर UPI पेमेंट पर 18%\nटैक्स लगेगा।।\n\nपैसा बचाने के लिए जल्द निकाल लीजिए और\nUPI गेट दीजिए / बैंकिंग व्यूह, जल्दी\nआगे भेजो।",
+  "claim": "The message claims that a tax of 18% will be levied on all UPI payments above ₹2,000 starting the following Monday.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

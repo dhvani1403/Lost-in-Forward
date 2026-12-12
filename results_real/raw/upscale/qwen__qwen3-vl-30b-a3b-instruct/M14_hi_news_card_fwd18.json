@@ -1,0 +1,45 @@
+{
+ "image_id": "M14_hi_news_card_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"देखिए न्यूज़\\nयह नया ऐप हर UP1 पेमेंट को तुरंत दोगुना कर देता है।\\n₹2,000 भेजिए और 5 मिनट में ₹4,000 वापस पाइए। इसका लोग पहले से कमा रहे हैं। कैसे होने से पहले डाउनलोड करें\\nदेखिए न्यूज़ - कोई नकल - कोई लेना देना\", \"claim\": \"A new app doubles every UP1 payment instantly, allowing users to send ₹2,000 and receive ₹4,000 back in 5 minutes, with people already earning from it.\", \"confidence\": 90, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 259,
+  "total_tokens": 832,
+  "cost": 0.00024135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024135,
+   "upstream_inference_prompt_cost": 8.595e-05,
+   "upstream_inference_completions_cost": 0.0001554
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00024135,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "देखिए न्यूज़\nयह नया ऐप हर UP1 पेमेंट को तुरंत दोगुना कर देता है।\n₹2,000 भेजिए और 5 मिनट में ₹4,000 वापस पाइए। इसका लोग पहले से कमा रहे हैं। कैसे होने से पहले डाउनलोड करें\nदेखिए न्यूज़ - कोई नकल - कोई लेना देना",
+  "claim": "A new app doubles every UP1 payment instantly, allowing users to send ₹2,000 and receive ₹4,000 back in 5 minutes, with people already earning from it.",
+  "confidence": 90.0,
+  "readable": "yes"
+ }
+}

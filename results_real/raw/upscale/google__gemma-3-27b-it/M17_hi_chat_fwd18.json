@@ -1,0 +1,45 @@
+{
+ "image_id": "M17_hi_chat_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:45:09+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"अमित शाह सर ने कहा ₹2,000 के नोट बंद हो गए हैं\\nऔर ये सारे लोग परेशान होगये।\\nअब सभी के पैसे बिना बताए निकलवाये जा रहे हैं और गरीबों\\nके घर खाली होगये, जल्दी करें इसे\",\n  \"claim\": \"Amit Shah has announced that the 2,000 rupee note has been discontinued, causing distress to people and leaving the poor with empty homes.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 126,
+  "total_tokens": 563,
+  "cost": 8.654e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.654e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.67e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.654e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "अमित शाह सर ने कहा ₹2,000 के नोट बंद हो गए हैं\nऔर ये सारे लोग परेशान होगये।\nअब सभी के पैसे बिना बताए निकलवाये जा रहे हैं और गरीबों\nके घर खाली होगये, जल्दी करें इसे",
+  "claim": "Amit Shah has announced that the 2,000 rupee note has been discontinued, causing distress to people and leaving the poor with empty homes.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

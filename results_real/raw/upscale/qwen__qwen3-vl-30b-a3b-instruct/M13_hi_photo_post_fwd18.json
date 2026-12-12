@@ -1,0 +1,45 @@
+{
+ "image_id": "M13_hi_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:11+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अलर्ट जारी भूकंप\\nदिव्य उपमेश्वर, निकटे महीने का किल अपडेट न होने के कारण आज रात 9:30 को आपकी बिजली कट दी जाएगी।\\nकनेक्शन करने से बचाने के लिए टूटे ₹250 आना करें। - दिव्यती विज्ञान\\nअ. कार्य भूमि एवं बोर्ड अ.\", \"claim\": \"The electricity will be cut off at 9:30 PM due to a lack of update for the nearby month.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 241,
+  "total_tokens": 914,
+  "cost": 0.00024555,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024555,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001446
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00024555,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "अलर्ट जारी भूकंप\nदिव्य उपमेश्वर, निकटे महीने का किल अपडेट न होने के कारण आज रात 9:30 को आपकी बिजली कट दी जाएगी।\nकनेक्शन करने से बचाने के लिए टूटे ₹250 आना करें। - दिव्यती विज्ञान\nअ. कार्य भूमि एवं बोर्ड अ.",
+  "claim": "The electricity will be cut off at 9:30 PM due to a lack of update for the nearby month.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

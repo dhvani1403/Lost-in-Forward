@@ -1,0 +1,45 @@
+{
+ "image_id": "H19_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार सुपर\\nसुरक्षित जाने\\nकी बात, यह बात है\\nनेता देश को अमेरिका की बातें\\nकर रहे हैं\\nकर के बारे में:\\nनेता सुपर 200 मिलियन लोगों का बात यह बात फिर अमेरिका भारती\\nकी जाने में बात फिर अमेरिका की बात है और 1 बातें में\\nकर की बातें बात कर रहे हैं\\nसुरक्षित जाने\\nमजदूर आम लोगों की आवाज़ है, भारतवासी\", \"claim\": \"The message claims that leaders are talking about India's safety and the voice of common people, while also mentioning America's influence.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1053,
+  "completion_tokens": 333,
+  "total_tokens": 1386,
+  "cost": 0.00035775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035775,
+   "upstream_inference_prompt_cost": 0.00015795,
+   "upstream_inference_completions_cost": 0.0001998
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00035775,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार सुपर\nसुरक्षित जाने\nकी बात, यह बात है\nनेता देश को अमेरिका की बातें\nकर रहे हैं\nकर के बारे में:\nनेता सुपर 200 मिलियन लोगों का बात यह बात फिर अमेरिका भारती\nकी जाने में बात फिर अमेरिका की बात है और 1 बातें में\nकर की बातें बात कर रहे हैं\nसुरक्षित जाने\nमजदूर आम लोगों की आवाज़ है, भारतवासी",
+  "claim": "The message claims that leaders are talking about India's safety and the voice of common people, while also mentioning America's influence.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

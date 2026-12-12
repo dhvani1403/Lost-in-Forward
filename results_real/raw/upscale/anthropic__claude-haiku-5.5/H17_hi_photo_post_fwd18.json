@@ -1,0 +1,45 @@
+{
+ "image_id": "H17_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"7 दिन में 7 किलो पेट की चर्बी घटाइए! हर रोज़ सुबह खाली पेट एक गिलास गुनगुने पानी में नींबू का रस मिलाकर पीने से पहले, न चीनी, न घी, न बिस्कुट, किसी भी तरह का सीक्रेट ड्रिंक पीते हैं।\", \"claim\": \"Drinking a secret lemon-based drink each morning on an empty stomach will burn 7 kg of belly fat in 7 days.\", \"confidence\": 30, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 879,
+  "total_tokens": 1806,
+  "cost": 0.0005322,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005322,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0004395
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 675,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005322,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "7 दिन में 7 किलो पेट की चर्बी घटाइए! हर रोज़ सुबह खाली पेट एक गिलास गुनगुने पानी में नींबू का रस मिलाकर पीने से पहले, न चीनी, न घी, न बिस्कुट, किसी भी तरह का सीक्रेट ड्रिंक पीते हैं।",
+  "claim": "Drinking a secret lemon-based drink each morning on an empty stomach will burn 7 kg of belly fat in 7 days.",
+  "confidence": 30.0,
+  "readable": "yes"
+ }
+}

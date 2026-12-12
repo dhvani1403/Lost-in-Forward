@@ -1,0 +1,45 @@
+{
+ "image_id": "H01_hi_photo_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:36:28+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"अभी सुपर\\nAIIMS के डॉक्टरों ने कन्फर्म किया है:\\nतेज मुंहासे वाली पेट एक फिल्टर पर नारी पीने से दिन में दुखदायक ठीक हो जाता है। किसी दवा की जरूरत नहीं। अपने परिवार को जरूर बताएं\\nअभी सुपर में बेटा\", \"claim\": \"AIIMS doctors have confirmed that drinking water from a filter can cure severe acne within a day, and people should inform their families.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 226,
+  "total_tokens": 899,
+  "cost": 0.00023655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023655,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001356
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00023655,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "अभी सुपर\nAIIMS के डॉक्टरों ने कन्फर्म किया है:\nतेज मुंहासे वाली पेट एक फिल्टर पर नारी पीने से दिन में दुखदायक ठीक हो जाता है। किसी दवा की जरूरत नहीं। अपने परिवार को जरूर बताएं\nअभी सुपर में बेटा",
+  "claim": "AIIMS doctors have confirmed that drinking water from a filter can cure severe acne within a day, and people should inform their families.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

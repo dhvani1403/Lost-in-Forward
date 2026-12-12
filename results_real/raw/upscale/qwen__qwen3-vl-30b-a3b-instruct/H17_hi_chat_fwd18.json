@@ -1,0 +1,45 @@
+{
+ "image_id": "H17_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:18+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"परिवार भूल\\nसाथ बिना घुसने वाला आप\\nसुबह जाने\\nतो बेटा, नम बोले है\\nमुझे\\nनेट दीदी को अमेरिका की खातारे\\n7 दिन में 7 किलो वेट की वाली व्यायाम\\nप्रोक बोली में नींद का राज निकलकर बोले तो बड़ी बोलियां\\n1 दिन, 1 प्रार्थना जिसमें बिल्कुल भी नहीं बोलकर टूट जाते हैं\\nसुबह जाने\\nबहुत जल्द और अच्छाई, अपनाकर\", \"claim\": \"A message claims that a 7-day, 7-kilo weight loss exercise program is effective, with a prayer that helps people lose weight without effort.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1053,
+  "completion_tokens": 344,
+  "total_tokens": 1397,
+  "cost": 0.00036435,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036435,
+   "upstream_inference_prompt_cost": 0.00015795,
+   "upstream_inference_completions_cost": 0.0002064
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00036435,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "परिवार भूल\nसाथ बिना घुसने वाला आप\nसुबह जाने\nतो बेटा, नम बोले है\nमुझे\nनेट दीदी को अमेरिका की खातारे\n7 दिन में 7 किलो वेट की वाली व्यायाम\nप्रोक बोली में नींद का राज निकलकर बोले तो बड़ी बोलियां\n1 दिन, 1 प्रार्थना जिसमें बिल्कुल भी नहीं बोलकर टूट जाते हैं\nसुबह जाने\nबहुत जल्द और अच्छाई, अपनाकर",
+  "claim": "A message claims that a 7-day, 7-kilo weight loss exercise program is effective, with a prayer that helps people lose weight without effort.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

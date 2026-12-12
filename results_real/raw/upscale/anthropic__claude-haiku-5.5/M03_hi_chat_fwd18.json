@@ -1,0 +1,45 @@
+{
+ "image_id": "M03_hi_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:41:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"बड़ी खुशखबरी 12 के दर 5,000 से ज्यादा\", \"claim\": \"The forwarded post claims that a government scheme is offering a payment of about 5,000 rupees, with a deadline, and urges people to share it.\", \"confidence\": 20, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1455,
+  "completion_tokens": 618,
+  "total_tokens": 2073,
+  "cost": 0.0004545,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004545,
+   "upstream_inference_prompt_cost": 0.0001455,
+   "upstream_inference_completions_cost": 0.000309
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 512,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004545,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "बड़ी खुशखबरी 12 के दर 5,000 से ज्यादा",
+  "claim": "The forwarded post claims that a government scheme is offering a payment of about 5,000 rupees, with a deadline, and urges people to share it.",
+  "confidence": 20.0,
+  "readable": "yes"
+ }
+}

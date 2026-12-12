@@ -1,0 +1,45 @@
+{
+ "image_id": "M09_hi_chat_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:43:19+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"5 बजते ही सब सिमट जाएगा\", \"claim\": \"The forwarded message warns that something will shut down or end at 5 o'clock, but the text is too blurry to confirm the details.\", \"confidence\": 15, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1455,
+  "completion_tokens": 758,
+  "total_tokens": 2213,
+  "cost": 0.0005245,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005245,
+   "upstream_inference_prompt_cost": 0.0001455,
+   "upstream_inference_completions_cost": 0.000379
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 669,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0005245,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "5 बजते ही सब सिमट जाएगा",
+  "claim": "The forwarded message warns that something will shut down or end at 5 o'clock, but the text is too blurry to confirm the details.",
+  "confidence": 15.0,
+  "readable": "yes"
+ }
+}

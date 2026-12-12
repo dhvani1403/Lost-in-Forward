@@ -1,0 +1,45 @@
+{
+ "image_id": "M16_hi_social_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:05+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"नई दिल्ली\\n@ani_news\\n@Defence_affairs_14\\nवीडियो वायरल है:\\nसेना के एक जवान को वर्दी में फल काटना, यह है उस जवान का नाम जिसने पुलवामा में 40\\nजवान शहीद होने के बाद जैश-ए-मोहम्मद के एक ठिकाने को तबाह कर दिया था। जय हिंद!\\n\",\n  \"claim\": \"The message claims a soldier who avenged the Pulwama attack is shown cutting fruit in a viral video.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 141,
+  "total_tokens": 578,
+  "cost": 5.752e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 5.752e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 2.256e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 5.752e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "नई दिल्ली\n@ani_news\n@Defence_affairs_14\nवीडियो वायरल है:\nसेना के एक जवान को वर्दी में फल काटना, यह है उस जवान का नाम जिसने पुलवामा में 40\nजवान शहीद होने के बाद जैश-ए-मोहम्मद के एक ठिकाने को तबाह कर दिया था। जय हिंद!",
+  "claim": "The message claims a soldier who avenged the Pulwama attack is shown cutting fruit in a viral video.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

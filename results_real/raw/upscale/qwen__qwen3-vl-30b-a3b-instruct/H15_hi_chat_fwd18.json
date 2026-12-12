@@ -1,0 +1,45 @@
+{
+ "image_id": "H15_hi_chat_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:39:33+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"भोपाल शुरु शुभकामनाएं आपके लिए भी बहुत अच्छी हैं नए छोटे और अमीर भी खाते हैं भारतीय घरों के लिए मुस्कान शुभ, जो विश्वास के बाद युवा ने बोले अब नहीं जीते, उनके लिए दिवाली लिखने वाले उनकी खाता दिलाने में नहीं भी है अब भी बड़े और अमीर भी खाते हैं\", \"claim\": \"A message in Hindi claims that even poor and rich people in India eat sweets during Diwali, and that young people are now saying they won't celebrate Diwali anymore, but still eat sweets.\", \"confidence\": 85, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1053,
+  "completion_tokens": 305,
+  "total_tokens": 1358,
+  "cost": 0.00034095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034095,
+   "upstream_inference_prompt_cost": 0.00015795,
+   "upstream_inference_completions_cost": 0.000183
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00034095,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "भोपाल शुरु शुभकामनाएं आपके लिए भी बहुत अच्छी हैं नए छोटे और अमीर भी खाते हैं भारतीय घरों के लिए मुस्कान शुभ, जो विश्वास के बाद युवा ने बोले अब नहीं जीते, उनके लिए दिवाली लिखने वाले उनकी खाता दिलाने में नहीं भी है अब भी बड़े और अमीर भी खाते हैं",
+  "claim": "A message in Hindi claims that even poor and rich people in India eat sweets during Diwali, and that young people are now saying they won't celebrate Diwali anymore, but still eat sweets.",
+  "confidence": 85.0,
+  "readable": "yes"
+ }
+}

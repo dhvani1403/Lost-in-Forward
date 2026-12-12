@@ -1,0 +1,45 @@
+{
+ "image_id": "M16_hi_social_post_fwd18",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:44:29+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"भौतिकीकरण पर बात है अगर आप डॉलर फ्रीमियम 100% से भारी है तो आपका अधिक प्रेमिका दी अपना और काफी लिखे नकद या डॉलर लेती है। प्रीमियम के अपने लेते हैं तो नहीं\", \"claim\": \"The message claims that if you are more than 100% free on dollar premium, your lover will give you their own and write a lot of cash or dollars.\", \"confidence\": 70, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 673,
+  "completion_tokens": 207,
+  "total_tokens": 880,
+  "cost": 0.00022515,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022515,
+   "upstream_inference_prompt_cost": 0.00010095,
+   "upstream_inference_completions_cost": 0.0001242
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00022515,
+ "provider": "DeepInfra",
+ "model_returned": "qwen/qwen3-vl-30b-a3b-instruct",
+ "parse_ok": true,
+ "answer": {
+  "text": "भौतिकीकरण पर बात है अगर आप डॉलर फ्रीमियम 100% से भारी है तो आपका अधिक प्रेमिका दी अपना और काफी लिखे नकद या डॉलर लेती है। प्रीमियम के अपने लेते हैं तो नहीं",
+  "claim": "The message claims that if you are more than 100% free on dollar premium, your lover will give you their own and write a lot of cash or dollars.",
+  "confidence": 70.0,
+  "readable": "yes"
+ }
+}

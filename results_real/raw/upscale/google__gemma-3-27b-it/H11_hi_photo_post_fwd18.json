@@ -1,0 +1,45 @@
+{
+ "image_id": "H11_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:38:23+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"15 दिन में बालों का झड़ना 100% बंद हो जाएगा।\\nकरी पत्ता तेल में उठी प्याज और लहसुन का रस मिलाकर हर रात लगाए। नए बालों के भी नए बाल आ रहे हैं। आजमाइए और शेयर कीजिए।\",\n  \"claim\": \"Hair fall will stop 100% in 15 days by applying a mixture of curry leaf oil, onion, and garlic juice every night.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 123,
+  "total_tokens": 560,
+  "cost": 8.519e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.519e-05,
+   "upstream_inference_prompt_cost": 2.984e-05,
+   "upstream_inference_completions_cost": 5.535e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.519e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "15 दिन में बालों का झड़ना 100% बंद हो जाएगा।\nकरी पत्ता तेल में उठी प्याज और लहसुन का रस मिलाकर हर रात लगाए। नए बालों के भी नए बाल आ रहे हैं। आजमाइए और शेयर कीजिए।",
+  "claim": "Hair fall will stop 100% in 15 days by applying a mixture of curry leaf oil, onion, and garlic juice every night.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "image_id": "H01_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:36:07+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"AIIMS के डॉक्टरों ने खण्डन किया है:\\nठोस सुबह खाली पेट एक गिलास एवं पानी पीने से 🍵\\nदिल पर कुमतार बीज हो जाता है। किसी दवा की\\nजरूरत नहीं। अपने परिवार को जरूर भेजो।\\n⚠️ अभी शेयर करें ⚠️\",\n  \"claim\": \"Doctors at AIIMS have refuted a claim that drinking water in the morning on an empty stomach can cause heart problems.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 123,
+  "total_tokens": 560,
+  "cost": 9.031e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.031e-05,
+   "upstream_inference_prompt_cost": 3.496e-05,
+   "upstream_inference_completions_cost": 5.535e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 9.031e-05,
+ "provider": "Parasail",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "AIIMS के डॉक्टरों ने खण्डन किया है:\nठोस सुबह खाली पेट एक गिलास एवं पानी पीने से 🍵\nदिल पर कुमतार बीज हो जाता है। किसी दवा की\nजरूरत नहीं। अपने परिवार को जरूर भेजो।\n⚠️ अभी शेयर करें ⚠️",
+  "claim": "Doctors at AIIMS have refuted a claim that drinking water in the morning on an empty stomach can cause heart problems.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}

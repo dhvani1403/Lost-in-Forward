@@ -1,0 +1,45 @@
+{
+ "image_id": "H08_hi_news_card_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:37:59+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"सर्दी-जुकाम हुआ है? घबराइए मत कीजिए। कोई भी एंटीबायोटिक 3 दिन लीजिए, जुकाम दो दिनों में ठीक हो जाएगा। इसके लिए डॉक्टर के पास आने की ज़रूरत नहीं।\", \"claim\": \"Taking any antibiotic for three days will cure a cold within two days, so there is no need to see a doctor.\", \"confidence\": 35, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 807,
+  "completion_tokens": 787,
+  "total_tokens": 1594,
+  "cost": 0.0004742,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004742,
+   "upstream_inference_prompt_cost": 8.07e-05,
+   "upstream_inference_completions_cost": 0.0003935
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 610,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004742,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "सर्दी-जुकाम हुआ है? घबराइए मत कीजिए। कोई भी एंटीबायोटिक 3 दिन लीजिए, जुकाम दो दिनों में ठीक हो जाएगा। इसके लिए डॉक्टर के पास आने की ज़रूरत नहीं।",
+  "claim": "Taking any antibiotic for three days will cure a cold within two days, so there is no need to see a doctor.",
+  "confidence": 35.0,
+  "readable": "yes"
+ }
+}

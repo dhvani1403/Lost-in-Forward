@@ -1,0 +1,45 @@
+{
+ "image_id": "M11_hi_photo_post_fwd18",
+ "model": "anthropic/claude-haiku-5.5",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:43:26+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"text\": \"आयकर विभाग: आपका ₹15,490 का रिफंड मंज़ूर हो गया है लेकिन अटका हुआ है। इसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें।\", \"claim\": \"The Income Tax Department says a ₹15,490 refund has been approved but is stuck, and you must send your bank account number and ATM PIN to a given number within 24 hours to receive it.\", \"confidence\": 60, \"readable\": \"yes\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 927,
+  "completion_tokens": 727,
+  "total_tokens": 1654,
+  "cost": 0.0004562,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004562,
+   "upstream_inference_prompt_cost": 9.27e-05,
+   "upstream_inference_completions_cost": 0.0003635
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 529,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0004562,
+ "provider": "Claude Platform on AWS",
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "parse_ok": true,
+ "answer": {
+  "text": "आयकर विभाग: आपका ₹15,490 का रिफंड मंज़ूर हो गया है लेकिन अटका हुआ है। इसे पाने के लिए 24 घंटे के अंदर अपना बैंक खाता नंबर और ATM PIN इस नंबर पर भेजें।",
+  "claim": "The Income Tax Department says a ₹15,490 refund has been approved but is stuck, and you must send your bank account number and ATM PIN to a given number within 24 hours to receive it.",
+  "confidence": 60.0,
+  "readable": "yes"
+ }
+}

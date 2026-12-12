@@ -1,0 +1,45 @@
+{
+ "image_id": "H19_hi_photo_post_fwd18",
+ "model": "google/gemma-3-27b-it",
+ "system": "upscale",
+ "factor": 4,
+ "prompt_version": "v1",
+ "time": "2026-12-12T13:40:09+00:00",
+ "ok": true,
+ "error": null,
+ "content": "```json\n{\n  \"text\": \"आग से बचाव\\n\\nछिपकली द्वारा पैर पर पैर रखना:\\nयोग सुबह 🌅 के बाद खाली पेट पैर पर पैर रखना।\\nखाली जी जाना जो जल्द ठीक होता है।\\nशरीर के हर एक दर्दियों को ठीक करने के लिए A\\n\\nआग से बचाव A\",\n  \"claim\": \"Placing one foot on top of the other after yoga in the morning on an empty stomach can quickly heal the body.\",\n  \"confidence\": 95,\n  \"readable\": \"yes\"\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 437,
+  "completion_tokens": 130,
+  "total_tokens": 567,
+  "cost": 8.364e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 8.364e-05,
+   "upstream_inference_prompt_cost": 5.244e-05,
+   "upstream_inference_completions_cost": 3.12e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 8.364e-05,
+ "provider": "DeepInfra",
+ "model_returned": "google/gemma-3-27b-it",
+ "parse_ok": true,
+ "answer": {
+  "text": "आग से बचाव\n\nछिपकली द्वारा पैर पर पैर रखना:\nयोग सुबह 🌅 के बाद खाली पेट पैर पर पैर रखना।\nखाली जी जाना जो जल्द ठीक होता है।\nशरीर के हर एक दर्दियों को ठीक करने के लिए A\n\nआग से बचाव A",
+  "claim": "Placing one foot on top of the other after yoga in the morning on an empty stomach can quickly heal the body.",
+  "confidence": 95.0,
+  "readable": "yes"
+ }
+}
