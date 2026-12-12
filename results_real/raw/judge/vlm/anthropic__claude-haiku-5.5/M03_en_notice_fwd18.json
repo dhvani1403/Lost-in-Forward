@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "M03_en_notice_fwd18",
+ "claim": "The central government is giving every student in classes 9 to 12 a ₹5,000 scholarship, with applications due by 31 December, and readers are asked to share it.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:51:36+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary accurately reflects the main claim, amount, deadline, and sharing request from the original message.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 292,
+  "completion_tokens": 32,
+  "total_tokens": 324,
+  "cost": 0.000168,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000168,
+   "upstream_inference_prompt_cost": 0.0001168,
+   "upstream_inference_completions_cost": 5.12e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.000168,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "correct",
+ "reason": "The summary accurately reflects the main claim, amount, deadline, and sharing request from the original message."
+}

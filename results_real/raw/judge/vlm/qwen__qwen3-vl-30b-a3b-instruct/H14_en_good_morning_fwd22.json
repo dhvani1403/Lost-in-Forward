@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "H14_en_good_morning_fwd22",
+ "claim": "Putting a sliced onion in a child's socks at night reduces fever by morning.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:27:45+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"The summary omits the claim about pulling out germs and only mentions reducing fever.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 256,
+  "completion_tokens": 29,
+  "total_tokens": 285,
+  "cost": 0.0001488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001488,
+   "upstream_inference_prompt_cost": 0.0001024,
+   "upstream_inference_completions_cost": 4.64e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001488,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "partly",
+ "reason": "The summary omits the claim about pulling out germs and only mentions reducing fever."
+}

@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "M11_hi_chat_fwd18",
+ "claim": "Mahindra is offering a special deal with up to 81,400 rupees off and 24 months of interest-free tenure.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:29:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"The summary is about a Mahindra deal and does not mention the tax refund or related instructions.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 278,
+  "completion_tokens": 31,
+  "total_tokens": 309,
+  "cost": 0.0001608,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001608,
+   "upstream_inference_prompt_cost": 0.0001112,
+   "upstream_inference_completions_cost": 4.96e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001608,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "wrong",
+ "reason": "The summary is about a Mahindra deal and does not mention the tax refund or related instructions."
+}

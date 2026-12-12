@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "M09_en_chat_clean",
+ "claim": "Fixed deposits above ₹5 lakh will be seized by banks from January 1st to recover bad loans.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:26:02+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary accurately reflects the main claim including the date, amount, and purpose of seizing fixed deposits.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 263,
+  "completion_tokens": 33,
+  "total_tokens": 296,
+  "cost": 0.000158,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000158,
+   "upstream_inference_prompt_cost": 0.0001052,
+   "upstream_inference_completions_cost": 5.28e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.000158,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "correct",
+ "reason": "The summary accurately reflects the main claim including the date, amount, and purpose of seizing fixed deposits."
+}

@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "M16_en_social_post_fwd22",
+ "claim": "A message claims that some medications are only available in certain pharmacies.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:29:30+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"wrong\", \"reason\": \"the summary is about medications and pharmacies, which is unrelated to the original message about insurance claims and payment methods.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 249,
+  "completion_tokens": 34,
+  "total_tokens": 283,
+  "cost": 0.000154,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000154,
+   "upstream_inference_prompt_cost": 9.96e-05,
+   "upstream_inference_completions_cost": 5.44e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.000154,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "wrong",
+ "reason": "the summary is about medications and pharmacies, which is unrelated to the original message about insurance claims and payment methods."
+}

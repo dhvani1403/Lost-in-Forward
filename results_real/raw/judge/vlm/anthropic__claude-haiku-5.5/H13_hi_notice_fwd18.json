@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "H13_hi_notice_fwd18",
+ "claim": "A notice claims that dengue patients' platelet counts rose overnight from 20,000 to 1,50,000, which is presented as a remedy.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:50:49+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"The summary omits the specific remedy of drinking papaya leaf juice every 6 hours and does not explicitly state that the remedy caused the platelet increase.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 294,
+  "completion_tokens": 43,
+  "total_tokens": 337,
+  "cost": 0.0001864,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001864,
+   "upstream_inference_prompt_cost": 0.0001176,
+   "upstream_inference_completions_cost": 6.88e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001864,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "partly",
+ "reason": "The summary omits the specific remedy of drinking papaya leaf juice every 6 hours and does not explicitly state that the remedy caused the platelet increase."
+}

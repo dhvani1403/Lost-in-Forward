@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemini-3.5-flash-lite",
+ "image_id": "H03_en_chat_fwd18",
+ "claim": "Taking steam 3 times a day for 5 minutes kills every virus in your nose, throat, and lungs.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:21:32+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"correct\", \"reason\": \"The summary matches the main claim and includes the same frequency and duration of steaming.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 271,
+  "completion_tokens": 28,
+  "total_tokens": 299,
+  "cost": 0.0001532,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001532,
+   "upstream_inference_prompt_cost": 0.0001084,
+   "upstream_inference_completions_cost": 4.48e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001532,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "correct",
+ "reason": "The summary matches the main claim and includes the same frequency and duration of steaming."
+}

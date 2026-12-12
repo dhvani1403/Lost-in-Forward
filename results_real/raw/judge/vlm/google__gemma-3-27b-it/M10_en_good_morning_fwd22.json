@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "M10_en_good_morning_fwd22",
+ "claim": "You can earn money by sharing YouTube videos daily.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:26:06+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"the summary mentions sharing videos instead of liking them and omits the specific earnings and payment details\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 263,
+  "completion_tokens": 31,
+  "total_tokens": 294,
+  "cost": 0.0001548,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001548,
+   "upstream_inference_prompt_cost": 0.0001052,
+   "upstream_inference_completions_cost": 4.96e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001548,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "partly",
+ "reason": "the summary mentions sharing videos instead of liking them and omits the specific earnings and payment details"
+}

@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "google/gemma-3-27b-it",
+ "image_id": "H17_en_notice_fwd22",
+ "claim": "This message claims that mixing black coffee with lemon juice and drinking it before bed will result in losing 8kg of belly fat in 6 days without diet or effort.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:25:13+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"The summary changes the weight loss from 7 kg to 8 kg and the time from 7 days to 6 days, which are important details.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 44,
+  "total_tokens": 323,
+  "cost": 0.000182,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000182,
+   "upstream_inference_prompt_cost": 0.0001116,
+   "upstream_inference_completions_cost": 7.04e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.000182,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "partly",
+ "reason": "The summary changes the weight loss from 7 kg to 8 kg and the time from 7 days to 6 days, which are important details."
+}

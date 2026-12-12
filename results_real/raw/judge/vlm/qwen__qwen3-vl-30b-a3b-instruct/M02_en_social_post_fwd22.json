@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "M02_en_social_post_fwd22",
+ "claim": "A person claims to have earned $75,000 and will get $1,500,000 in 30 days from a government registered company with 100% return on withdrawal.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:28:21+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"the summary changes the amounts from ₹10,000 and ₹1,00,000 to $75,000 and $1,500,000, which does not match the original numbers\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 289,
+  "completion_tokens": 50,
+  "total_tokens": 339,
+  "cost": 0.0001956,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001956,
+   "upstream_inference_prompt_cost": 0.0001156,
+   "upstream_inference_completions_cost": 8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001956,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "partly",
+ "reason": "the summary changes the amounts from ₹10,000 and ₹1,00,000 to $75,000 and $1,500,000, which does not match the original numbers"
+}

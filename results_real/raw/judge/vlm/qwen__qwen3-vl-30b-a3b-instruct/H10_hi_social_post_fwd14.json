@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "image_id": "H10_hi_social_post_fwd14",
+ "claim": "Microwaving food for 2 minutes can detoxify it by 97% and make it harmful if not removed from the microwave.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:27:31+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"the summary changes 'loses 97% of vitamins' to 'detoxify by 97%' and adds an incorrect condition about removing food from the microwave\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 269,
+  "completion_tokens": 45,
+  "total_tokens": 314,
+  "cost": 0.0001796,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001796,
+   "upstream_inference_prompt_cost": 0.0001076,
+   "upstream_inference_completions_cost": 7.2e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0001796,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "partly",
+ "reason": "the summary changes 'loses 97% of vitamins' to 'detoxify by 97%' and adds an incorrect condition about removing food from the microwave"
+}

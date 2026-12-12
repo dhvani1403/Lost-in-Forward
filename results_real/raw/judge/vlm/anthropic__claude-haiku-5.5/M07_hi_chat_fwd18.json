@@ -1,0 +1,41 @@
+{
+ "system": "vlm",
+ "model": "anthropic/claude-haiku-5.5",
+ "image_id": "M07_hi_chat_fwd18",
+ "claim": "The forwarded message appears to claim that people can receive a large cash payment of about ₹20,00,000, but the image is too low-resolution to confirm the details.",
+ "judge_model": "openai/gpt-4.1-mini",
+ "prompt_version": "v1",
+ "time": "2026-12-12T08:51:57+00:00",
+ "ok": true,
+ "error": null,
+ "content": "{\"label\": \"partly\", \"reason\": \"the summary understates the prize amount as ₹20,00,000 instead of ₹25,00,000 and omits the requirement to share the OTP explicitly.\"}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 286,
+  "completion_tokens": 46,
+  "total_tokens": 332,
+  "cost": 0.000188,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000188,
+   "upstream_inference_prompt_cost": 0.0001144,
+   "upstream_inference_completions_cost": 7.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.000188,
+ "provider": "OpenAI",
+ "model_returned": "openai/gpt-4.1-mini",
+ "label": "partly",
+ "reason": "the summary understates the prize amount as ₹20,00,000 instead of ₹25,00,000 and omits the requirement to share the OTP explicitly."
+}
