@@ -32,6 +32,7 @@
   <div class="smallcaps">In short</div>
   <ul>
     <li>On the original images every vision model reads both languages almost perfectly. After 18 forwards (162 pixels wide) the English text is still read with at most 1.5% of characters wrong, while the same claims in Hindi come back with <b>21% to 49%</b> wrong.</li>
+    <li>Measured by letter size, every model needs Hindi letters <b>1.7 to 2.2 times</b> as large as English ones to read them. English survives down to about 4 to 6 pixels, Hindi needs 7 to 13.</li>
     <li>The format matters as much as the model. Chat screenshots and social posts, where the text is smallest, lose Hindi first: 82% reading error on chat screenshots at 18 forwards, against 12% on notices.</li>
     <li>Two open models stay confident while they misread. At 22 forwards Gemma 3 27B was confidently wrong on <b>92%</b> of Hindi images and Qwen3-VL on 72%. Claude Haiku never was: when it could not read the text, it lowered its confidence or declined.</li>
     <li>The misreadings are fluent. Models write correct-looking Hindi that says something else, and in English they keep the words but change the numbers: 26% of English answers at 18 forwards that copied the words almost perfectly still lost or changed a number.</li>
@@ -109,7 +110,34 @@
   <figcaption><b>Figure 5.</b> Confidently wrong answers by number of forwards. Haiku's two lines both stay at zero.</figcaption>
 </figure>
 
-<h2><span class="n">07</span>What misreading looks like</h2>
+<h3>Using confidence as a filter</h3>
+<p>The practical version of this question: if a pipeline keeps only the answers a model is confident about, what gets through? On the 360 forwarded images per language (14, 18 and 22 forwards), with the bar at a confidence of 80, Gemma keeps 97% of its Hindi answers and 55% of those are wrong; Qwen keeps 86% with 57% wrong. Raising the bar to 95 does not rescue them (Gemma still keeps 94% with 54% wrong, Qwen 19% with 34% wrong). Gemini's filter works (6% wrong among the Hindi answers it keeps). Haiku's kept answers contain no errors, but it is confident on only 18% of the forwarded Hindi images, so its caution costs coverage.</p>
+
+<table class="tbl"><thead><tr><th>Model</th><th>EN kept</th><th>EN wrong among kept</th><th>HI kept</th><th>HI wrong among kept</th></tr></thead><tbody><tr><td>Gemma 3 27B</td><td>99%</td><td>16%</td><td>97%</td><td><span class="warn">55%</span></td></tr><tr><td>Qwen3-VL 30B</td><td>96%</td><td>10%</td><td>86%</td><td><span class="warn">57%</span></td></tr><tr><td>Gemini 3.5 Flash-Lite</td><td>92%</td><td>0%</td><td>65%</td><td>6%</td></tr><tr><td>Claude Haiku 5.5</td><td>45%</td><td>0%</td><td>18%</td><td>0%</td></tr></tbody></table>
+<p class="note" style="font:13px/1.5 var(--sans);color:var(--muted)">Answers with confidence of 80 or more on images forwarded 14, 18 or 22 times: the share kept, and the share of kept answers that are wrong (CER above 30% or claim judged wrong).</p>
+
+<h2><span class="n">07</span>A common scale: letter size</h2>
+<p>The forward count at which reading breaks depends on how large the text was to begin with, which is why notices outlast chat screenshots. A measure that carries over to other images is the size of the letters when the model sees them: the claim's font size in pixels at the width the model received. For each model and language I fit a logistic curve of "read well" (CER of at most 10%) against the logarithm of letter size, on the forwarded images, and take the size at which half the images are still read well.</p>
+
+<table class="tbl"><thead><tr><th>Model</th><th>English</th><th>Hindi</th><th>Hindi ÷ English</th></tr></thead><tbody><tr><td>Gemma 3 27B</td><td>6.3 px</td><td>10.8 px</td><td><b>1.71</b> <span class="ci">1.64–1.79</span></td></tr><tr><td>Qwen3-VL 30B</td><td>5.8 px</td><td>12.6 px</td><td><b>2.18</b> <span class="ci">2.06–2.30</span></td></tr><tr><td>Gemini 3.5 Flash-Lite</td><td>4.0 px</td><td>7.4 px</td><td><b>1.82</b> <span class="ci">1.70–1.95</span></td></tr><tr><td>Claude Haiku 5.5</td><td>5.5 px</td><td>9.5 px</td><td><b>1.74</b> <span class="ci">1.64–1.83</span></td></tr></tbody></table>
+<p class="note" style="font:13px/1.5 var(--sans);color:var(--muted)">Letter size (font size in pixels) at which half the images are read well, and the Hindi to English ratio with a 95% interval from resampling claims.</p>
+
+<p>English is read down to letters of about 4 to 6 pixels; Hindi needs about 7 to 13. Every model needs Hindi letters <b>1.7 to 2.2 times</b> as large as English ones. In practice, the claim in a chat screenshot (42-pixel text in a 1080-pixel image) drops below the Hindi threshold once the image is narrower than about 190 to 330 pixels, depending on the model, while the English version survives down to about 100 to 160 pixels. Including the original images in the fit moves no ratio by more than 0.1. Tesseract is left out here: it misreads up to half of the originals in some formats, so it has no clean threshold.</p>
+
+<figure class="wide">
+  <img src="figures/lettersize.png" alt="Share of images read well against letter size in pixels, English and Hindi, one panel per vision model.">
+  <figcaption><b>Figure 6.</b> Share of images read well against letter size. Each point is one format at one forward count; the curves are the fitted thresholds.</figcaption>
+</figure>
+
+<h2><span class="n">08</span>Does enlarging the image help?</h2>
+<p>A model can misread a small image for two reasons: the detail is gone, or the detail is there and the model does not use it at that size. Enlarging the image separates them, because it adds no information. I took the 120 Hindi images at 18 forwards (162 pixels wide), enlarged each four times with Lanczos resampling, and sent them to the same models with the same prompt.</p>
+
+<table class="tbl"><thead><tr><th>Model</th><th>CER as sent</th><th>CER enlarged</th><th>Change (pts)</th><th>Read well, as sent</th><th>Read well, enlarged</th></tr></thead><tbody><tr><td>Gemma 3 27B</td><td>47%</td><td>43%</td><td><b>−4</b> <span class="ci">−6 to −2</span></td><td>10%</td><td>17%</td></tr><tr><td>Qwen3-VL 30B</td><td>49%</td><td>30%</td><td><b>−19</b> <span class="ci">−22 to −16</span></td><td>5%</td><td>34%</td></tr><tr><td>Gemini 3.5 Flash-Lite</td><td>21%</td><td>24%</td><td><b>+3</b> <span class="ci">−4 to +10</span></td><td>73%</td><td>72%</td></tr><tr><td>Claude Haiku 5.5</td><td>43%</td><td>32%</td><td><b>−11</b> <span class="ci">−15 to −8</span></td><td>25%</td><td>43%</td></tr></tbody></table>
+<p class="note" style="font:13px/1.5 var(--sans);color:var(--muted)">Hindi at 18 forwards, sent as it is and enlarged 4×. Change in mean CER in percentage points, paired by claim, with a 95% interval. "Read well" is CER of at most 10%.</p>
+
+<p>Enlarging helps two of the four models. Qwen's error falls from 49% to 30% and it reads 34% of the images well instead of 5%; Haiku goes from 43% to 32%. So part of their failure is in how they take in small images, and a pipeline can get some of it back for free by enlarging before it asks. Gemma barely moves and Gemini does not change at all. No model comes close to its English reading at the same size, so most of the gap is not recovered this way. The test cost $0.18.</p>
+
+<h2><span class="n">09</span>What misreading looks like</h2>
 <p>CER says how much is wrong, not what. Here is one Hindi social post at 18 forwards (162 pixels wide) and what each system returned. The original says that warm lemon water with rock salt, four times a day, dissolves a kidney stone of up to 8 mm in 7 days.</p>
 
 <div class="pullfig">
@@ -128,25 +156,25 @@
 <p>In English the words survive longer than the numbers. At 18 forwards, 462 English answers copied the words with at most 5% of characters wrong, and 26% of them still lost or changed a number. Gemma read an income-tax refund of <span class="num">₹15,490</span> as <span class="num">₹15,400</span>, a gold price of <span class="num">₹2,50,000</span> as <span class="num">₹230,000</span> and a payment of <span class="num">₹150</span> per like as <span class="num">₹50</span>; Qwen turned a <span class="num">₹50,000</span> loan with a <span class="num">₹499</span> fee into <span class="num">150,000</span> and <span class="num">99</span>. Each came with confidence 95.</p>
 <p>This is the failure that makes degraded reading dangerous for fact-checking. A garbled transcription is easy to flag. A fluent one that changes the cure, the amount or the deadline is not.</p>
 
-<h2><span class="n">08</span>Reading is the bottleneck</h2>
+<h2><span class="n">10</span>Reading is the bottleneck</h2>
 <p>When a model's transcription is good (CER at or below 5%), its stated claim was judged wrong in 2 of 2,547 answers. Once the text is read, the models understand the Hindi claims at least as well as the English ones (fully correct in 82% and 75% of those answers); what remains is the judge's "partly correct", mostly for a missing detail. The problem is in seeing, not in understanding, which is why the reading error is the measure this write-up leads with.</p>
 
-<h2><span class="n">09</span>Checks</h2>
+<h2><span class="n">11</span>Checks</h2>
 <p>I recomputed the Hindi-versus-English gap at 18 forwards under alternatives that could have produced it by accident: CER without the spelling-variant normalisation, health and money claims separately, the shorter and the longer half of the claims, and each format on its own. Hindi stays behind English for every vision model under every variant, with a 95% interval above zero each time. The smallest gap is about 1 point (Gemini on notices); without the spelling normalisation the gap moves by at most 1.2 points.</p>
 <div class="tblwrap"><table class="tbl"><thead><tr><th>Variant</th><th>Gemma</th><th>Qwen</th><th>Gemini</th><th>Haiku</th></tr></thead><tbody><tr><td>Main estimate</td><td>+45</td><td>+48</td><td>+21</td><td>+42</td></tr><tr><td>No spelling normalisation</td><td>+46</td><td>+49</td><td>+22</td><td>+43</td></tr><tr><td>Health claims</td><td>+48</td><td>+51</td><td>+17</td><td>+44</td></tr><tr><td>Money claims</td><td>+43</td><td>+46</td><td>+25</td><td>+41</td></tr><tr><td>Shorter half</td><td>+44</td><td>+46</td><td>+23</td><td>+39</td></tr><tr><td>Longer half</td><td>+48</td><td>+51</td><td>+19</td><td>+46</td></tr><tr><td>Notice only</td><td>+16</td><td>+20</td><td>+1</td><td>+10</td></tr><tr><td>News card only</td><td>+20</td><td>+29</td><td>+1</td><td>+29</td></tr><tr><td>Good morning only</td><td>+38</td><td>+41</td><td>+1</td><td>+30</td></tr><tr><td>Photo post only</td><td>+40</td><td>+38</td><td>+1</td><td>+24</td></tr><tr><td>Social post only</td><td>+78</td><td>+77</td><td>+52</td><td>+78</td></tr><tr><td>Chat only</td><td>+81</td><td>+83</td><td>+70</td><td>+84</td></tr></tbody></table></div>
 <p class="note" style="font:13px/1.5 var(--sans);color:var(--muted)">Hindi minus English mean CER at 18 forwards, in percentage points, under each variant. Every interval excludes zero.</p>
 
-<h2><span class="n">10</span>Limits</h2>
+<h2><span class="n">12</span>Limits</h2>
 <ul>
-  <li>The degradation is a model of forwarding, not a reproduction of any one app's pipeline. Real apps use different size caps, encoders and quality settings. The conclusions are about the ordering of languages under the same degradation, not about a specific forward count on a specific phone.</li>
+  <li>The degradation is a model of forwarding, not a reproduction of any one app's pipeline. Real apps use different size caps, encoders and quality settings. The conclusions are about the ordering of languages under the same degradation and the letter size each needs, not about a specific forward count on a specific phone.</li>
   <li>The six formats are my own designs, modelled on common forwards. Real forwards are more varied, and the result shows that the format matters, so other formats will move the numbers.</li>
   <li>Forty claims, written for the study. The Hindi versions keep the numbers identical to the English ones and have not been checked by a panel of native speakers.</li>
   <li>Four vision models, one prompt, one sample per image, temperature 0 where supported. Hosted models change over time; the raw answers are saved with the date and model name.</li>
   <li>The understanding score relies on a judge model. Two judges from different families agree closely, but I have not hand-labelled a sample.</li>
 </ul>
 
-<h2><span class="n">11</span>Reproducing it</h2>
-<p>Everything runs from a handful of scripts: draw the formats, apply the forwards, run Tesseract and the models, score, bootstrap, draw the figures and build this page. The numbers in this write-up are filled in from the result tables when the page is built, so the text cannot drift from the data. The model and judge calls behind these results cost $1.88. With the earlier plain-card experiment, pilot runs, a discarded first version of the formats and the background photos, the whole project came to about $14.65.</p>
+<h2><span class="n">13</span>Reproducing it</h2>
+<p>Everything runs from a handful of scripts: draw the formats, apply the forwards, run Tesseract and the models, score, bootstrap, draw the figures and build this page. The numbers in this write-up are filled in from the result tables when the page is built, so the text cannot drift from the data. The model and judge calls behind these results cost $1.88. The enlarging test added $0.18. With the earlier plain-card experiment, pilot runs, a discarded first version of the formats and the background photos, the whole project came to about $14.82.</p>
 <p>The <a href="index.html">explorer</a> shows every image and every answer, with a slider for the number of forwards.</p>
 
 </div>

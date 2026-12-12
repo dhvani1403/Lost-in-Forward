@@ -1,7 +1,7 @@
 """
 Build docs/writeup.html from src/templates/writeup.html and the result tables.
 
-    python src/build_writeup.py     (after final_results.py and make_figures.py)
+    python src/build_writeup.py     (after final_results.py, extra_analysis.py and make_figures.py)
 
 The template holds {{Name}} placeholders for single numbers (from
 results_final/numbers.json) and {{table:name}} for tables built from the CSVs.
@@ -89,9 +89,42 @@ def checks_table():
     return table(["Variant"] + [SHORT[m] for m in models], rows)
 
 
+def lettersize_table():
+    """Letter size at which half the images are read well, and the Hindi / English ratio."""
+    t = pd.read_csv(FINAL / "letter_size.csv").set_index("model")
+    rows = [[html.escape(m), f"{t.loc[m].en_px:.1f} px", f"{t.loc[m].hi_px:.1f} px",
+             f'<b>{t.loc[m].ratio:.2f}</b> <span class="ci">{t.loc[m].ratio_lo:.2f}–{t.loc[m].ratio_hi:.2f}</span>']
+            for m in ORDER[1:]]
+    return table(["Model", "English", "Hindi", "Hindi ÷ English"], rows)
+
+
+def filter_table():
+    """Keeping only answers with confidence of 80 or more, on the forwarded images."""
+    t = pd.read_csv(FINAL / "confidence_filter.csv")
+    t = t[t["threshold"] == 80].set_index(["model", "lang"])
+    warn = lambda v: f'<span class="warn">{pc(v)}</span>' if v >= 0.25 else pc(v)
+    rows = [[html.escape(m), pc(t.loc[(m, "en")].kept), warn(t.loc[(m, "en")].wrong_among_kept),
+             pc(t.loc[(m, "hi")].kept), warn(t.loc[(m, "hi")].wrong_among_kept)] for m in ORDER[1:]]
+    return table(["Model", "EN kept", "EN wrong among kept", "HI kept", "HI wrong among kept"], rows)
+
+
+def upscale_table():
+    """Hindi at 18 forwards, as sent before and enlarged 4x."""
+    t = pd.read_csv(FINAL / "upscale.csv").set_index("model")
+    rows = []
+    for m in ORDER[1:]:
+        r = t.loc[m]
+        change = f"<b>{100 * r.cer_change:+.0f}</b>".replace("-", "−") + \
+                 f' <span class="ci">{100 * r.lo:+.0f} to {100 * r.hi:+.0f}</span>'.replace("-", "−")
+        rows.append([html.escape(m), pc(r.cer_orig), pc(r.cer_up), change, pc(r.read_well_orig), pc(r.read_well_up)])
+    return table(["Model", "CER as sent", "CER enlarged", "Change (pts)", "Read well, as sent", "Read well, enlarged"], rows)
+
+
 def main():
     n = json.loads((FINAL / "numbers.json").read_text())
-    tables = {"reading": reading_table(), "conf": conf_table(), "checks": checks_table()}
+    n.update(json.loads((FINAL / "extra_numbers.json").read_text()))   # from extra_analysis.py
+    tables = {"reading": reading_table(), "conf": conf_table(), "checks": checks_table(),
+              "lettersize": lettersize_table(), "filter": filter_table(), "upscale": upscale_table()}
     text = TEMPLATE.read_text()
 
     def fill(mo):
