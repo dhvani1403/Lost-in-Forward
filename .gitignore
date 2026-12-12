@@ -16,3 +16,5 @@ data/images_script/
 # Kept on disk, not published; see the note in archive/README.md
 archive/
 .vercel/
+.vercel
+.env*
