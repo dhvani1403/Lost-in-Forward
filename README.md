@@ -1,10 +1,10 @@
 # Lost in the Forward
 
+**[Live site ↗](https://lost-in-forward.vercel.app)** · [Write-up](https://lost-in-forward.vercel.app/writeup.html) · an interactive explorer with every image and every model answer (static pages in [`docs/`](docs/))
+
 A lot of health and money misinformation in India moves as images in WhatsApp-style group chats, and every time someone saves and re-sends an image the app shrinks it and compresses it again. Fact-checking tools increasingly hand these images to a vision-language model and trust whatever text it reads back. I wanted to know how many forwards it takes before that reading goes wrong, whether it goes wrong sooner for Hindi than for English, and whether the model's own confidence warns you when it does.
 
 To answer that I built a small, controlled image pipeline: 40 false claims, each rendered in English and Hindi inside formats that look like real forwards, degraded one forward at a time, and read by four vision-language models and Tesseract.
-
-**Live site:** [lost-in-forward.vercel.app](https://lost-in-forward.vercel.app), an interactive explorer with every image and every model answer, plus a longer [write-up](https://lost-in-forward.vercel.app/writeup.html). Both are static pages in [`docs/`](docs/).
 
 ![One news card in English and Hindi after 0, 14, 18 and 22 forwards](docs/figures/forwards.png)
 
