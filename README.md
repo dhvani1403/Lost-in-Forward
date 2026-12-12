@@ -22,7 +22,20 @@ On the original images every vision model reads both languages almost perfectly.
 
 The format matters about as much as the model. Chat screenshots and social posts, where the claim is set smallest, lose Hindi first (82% error on chat screenshots at 18 forwards, against 12% on notices).
 
-The part I find most worrying is confidence. At 22 forwards Gemma was confident (80 or above) and wrong on 92% of the Hindi images, and Qwen on 72%. Claude Haiku never was. When it couldn't read the image it said so or gave a low confidence. The misreadings are also fluent: models write grammatical Hindi that says something else, and in English they keep the words but change the numbers (₹15,490 became ₹15,400, ₹150 became ₹50, each with confidence 95).
+"18 forwards" only means something for my images, so I also measured the gap in letter size: the font size of the claim, in pixels, in the image the model actually received. The table gives the size at which half the images are still read well.
+
+| Letter size needed | English | Hindi | Hindi ÷ English (95% CI) |
+|---|---:|---:|---:|
+| Gemma 3 27B | 6.3 px | 10.8 px | 1.71 (1.64–1.79) |
+| Qwen3-VL 30B | 5.8 px | 12.6 px | 2.18 (2.06–2.30) |
+| Gemini 3.5 Flash-Lite | 4.0 px | 7.4 px | 1.82 (1.70–1.95) |
+| Claude Haiku 5.5 | 5.5 px | 9.5 px | 1.74 (1.64–1.83) |
+
+Every model needs Hindi letters roughly twice as large as English ones.
+
+The part I find most worrying is confidence. At 22 forwards Gemma was confident (80 or above) and wrong on 92% of the Hindi images, and Qwen on 72%. Claude Haiku never was. When it couldn't read the image it said so or gave a low confidence. Filtering on confidence doesn't fix the first two: if you keep only answers with confidence of 80 or more on the forwarded images, Gemma still passes 97% of its Hindi answers and 55% of those are wrong. The misreadings are also fluent: models write grammatical Hindi that says something else, and in English they keep the words but change the numbers (₹15,490 became ₹15,400, ₹150 became ₹50, each with confidence 95).
+
+Enlarging the image before sending it gets some of this back for two models. I enlarged the 120 Hindi images at 18 forwards four times, which adds no information, and asked again: Qwen's error fell from 49% to 30% and Haiku's from 43% to 32%, while Gemma and Gemini barely changed. So part of the failure is in how some models take in small images, but most of the Hindi gap stays.
 
 ## Method
 
@@ -39,6 +52,8 @@ The part I find most worrying is confidence. At 22 forwards Gemma was confident 
 - "Confidently wrong" means confidence ≥ 80 and either more than 30% of characters wrong or the claim judged wrong.
 
 **Statistics.** The unit is the claim. A claim's value at each forward level is the mean over its three formats, and intervals come from resampling the 40 claims 2,000 times, with English and Hindi resampled together so the gap has its own paired interval. Confidence is evaluated as a detector of misreading with AUROC.
+
+**Letter size and the confidence filter.** Letter size is the claim's font size at 1080 px scaled by the width of the image sent. For each model and language I fit a logistic curve of "read well" (CER ≤ 10%) on the log of letter size, using the forwarded images, and bootstrap the Hindi/English ratio over claims. Tesseract is left out because it misreads many of the originals and has no clean threshold. The confidence filter is computed on the 360 forwarded images per language.
 
 **Checks.** The Hindi−English gap at 18 forwards stays above zero for every vision model when I drop the spelling normalisation, split by topic or by claim length, or look at each format on its own. The smallest gap is about 1 point (Gemini on notices); Gemini reads Hindi nearly as well as English on the four large-text formats and loses it on the two small-text ones.
 
@@ -62,11 +77,14 @@ python src/judge.py run
 python src/judge.py second
 python src/score.py
 python src/final_results.py                # bootstrap, AUROC, checks -> results_final/
+python src/run_upscale.py                  # optional: the enlarging test (120 images, about $0.18)
+python src/run_upscale.py --score
+python src/extra_analysis.py               # letter-size thresholds, confidence filter
 python src/make_figures.py
 python src/build_site.py && python src/build_writeup.py
 ```
 
-All model calls go through OpenRouter at temperature 0. The calls behind these results cost $1.88.
+All model calls go through OpenRouter at temperature 0. The calls behind the main results cost $1.88, and the enlarging test another $0.18.
 
 ```
 src/
@@ -76,6 +94,8 @@ src/
   run_ocr.py, run_vlm.py, judge.py, openrouter.py
   score.py               CER, number recall, confidently wrong
   final_results.py       bootstrap, AUROC, checks
+  extra_analysis.py      letter-size thresholds, confidence as a filter
+  run_upscale.py         the enlarging test
   make_figures.py, build_site.py, build_writeup.py
 results_real/            raw answers and per-image scores
 results_final/           tables behind every number in the write-up
