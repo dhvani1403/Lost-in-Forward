@@ -4,7 +4,7 @@ A lot of health and money misinformation in India moves as images in WhatsApp-st
 
 To answer that I built a small, controlled image pipeline: 40 false claims, each rendered in English and Hindi inside formats that look like real forwards, degraded one forward at a time, and read by four vision-language models and Tesseract.
 
-**Site:** an interactive explorer with every image and every model answer, and a longer write-up. Both are static pages in [`docs/`](docs/).
+**Live site:** [lost-in-forward.vercel.app](https://lost-in-forward.vercel.app), an interactive explorer with every image and every model answer, plus a longer [write-up](https://lost-in-forward.vercel.app/writeup.html). Both are static pages in [`docs/`](docs/).
 
 ![One news card in English and Hindi after 0, 14, 18 and 22 forwards](docs/figures/forwards.png)
 
