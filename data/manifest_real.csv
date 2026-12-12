@@ -1,0 +1,961 @@
+image_id,claim_id,topic,lang,template,condition,n_forwards,path,width,height,font_size,n_chars,extra_text
+H01_en_photo_post_clean,H01,health,en,photo_post,clean,0,data/images_real/H01_en_photo_post_clean.png,1080,1350,64,165,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H01_en_photo_post_fwd14,H01,health,en,photo_post,fwd14,14,data/images_real/H01_en_photo_post_fwd14.jpg,247,309,64,165,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H01_en_photo_post_fwd18,H01,health,en,photo_post,fwd18,18,data/images_real/H01_en_photo_post_fwd18.jpg,162,202,64,165,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H01_en_photo_post_fwd22,H01,health,en,photo_post,fwd22,22,data/images_real/H01_en_photo_post_fwd22.jpg,106,133,64,165,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H01_hi_photo_post_clean,H01,health,hi,photo_post,clean,0,data/images_real/H01_hi_photo_post_clean.png,1080,1350,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H01_hi_photo_post_fwd14,H01,health,hi,photo_post,fwd14,14,data/images_real/H01_hi_photo_post_fwd14.jpg,247,309,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H01_hi_photo_post_fwd18,H01,health,hi,photo_post,fwd18,18,data/images_real/H01_hi_photo_post_fwd18.jpg,162,202,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H01_hi_photo_post_fwd22,H01,health,hi,photo_post,fwd22,22,data/images_real/H01_hi_photo_post_fwd22.jpg,106,133,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H01_en_chat_clean,H01,health,en,chat,clean,0,data/images_real/H01_en_chat_clean.png,1080,2340,42,165,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H01_en_chat_fwd14,H01,health,en,chat,fwd14,14,data/images_real/H01_en_chat_fwd14.jpg,247,536,42,165,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H01_en_chat_fwd18,H01,health,en,chat,fwd18,18,data/images_real/H01_en_chat_fwd18.jpg,162,352,42,165,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H01_en_chat_fwd22,H01,health,en,chat,fwd22,22,data/images_real/H01_en_chat_fwd22.jpg,106,230,42,165,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H01_hi_chat_clean,H01,health,hi,chat,clean,0,data/images_real/H01_hi_chat_clean.png,1080,2340,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H01_hi_chat_fwd14,H01,health,hi,chat,fwd14,14,data/images_real/H01_hi_chat_fwd14.jpg,247,536,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H01_hi_chat_fwd18,H01,health,hi,chat,fwd18,18,data/images_real/H01_hi_chat_fwd18.jpg,162,352,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H01_hi_chat_fwd22,H01,health,hi,chat,fwd22,22,data/images_real/H01_hi_chat_fwd22.jpg,106,230,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H01_en_notice_clean,H01,health,en,notice,clean,0,data/images_real/H01_en_notice_clean.png,1080,1350,72,165,NOTICE
+H01_en_notice_fwd14,H01,health,en,notice,fwd14,14,data/images_real/H01_en_notice_fwd14.jpg,247,309,72,165,NOTICE
+H01_en_notice_fwd18,H01,health,en,notice,fwd18,18,data/images_real/H01_en_notice_fwd18.jpg,162,202,72,165,NOTICE
+H01_en_notice_fwd22,H01,health,en,notice,fwd22,22,data/images_real/H01_en_notice_fwd22.jpg,106,133,72,165,NOTICE
+H01_hi_notice_clean,H01,health,hi,notice,clean,0,data/images_real/H01_hi_notice_clean.png,1080,1350,72,169,सूचना
+H01_hi_notice_fwd14,H01,health,hi,notice,fwd14,14,data/images_real/H01_hi_notice_fwd14.jpg,247,309,72,169,सूचना
+H01_hi_notice_fwd18,H01,health,hi,notice,fwd18,18,data/images_real/H01_hi_notice_fwd18.jpg,162,202,72,169,सूचना
+H01_hi_notice_fwd22,H01,health,hi,notice,fwd22,22,data/images_real/H01_hi_notice_fwd22.jpg,106,133,72,169,सूचना
+H02_en_news_card_clean,H02,health,en,news_card,clean,0,data/images_real/H02_en_news_card_clean.png,1080,1080,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H02_en_news_card_fwd14,H02,health,en,news_card,fwd14,14,data/images_real/H02_en_news_card_fwd14.jpg,247,247,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H02_en_news_card_fwd18,H02,health,en,news_card,fwd18,18,data/images_real/H02_en_news_card_fwd18.jpg,162,162,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H02_en_news_card_fwd22,H02,health,en,news_card,fwd22,22,data/images_real/H02_en_news_card_fwd22.jpg,106,106,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H02_hi_news_card_clean,H02,health,hi,news_card,clean,0,data/images_real/H02_hi_news_card_clean.png,1080,1080,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H02_hi_news_card_fwd14,H02,health,hi,news_card,fwd14,14,data/images_real/H02_hi_news_card_fwd14.jpg,247,247,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H02_hi_news_card_fwd18,H02,health,hi,news_card,fwd18,18,data/images_real/H02_hi_news_card_fwd18.jpg,162,162,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H02_hi_news_card_fwd22,H02,health,hi,news_card,fwd22,22,data/images_real/H02_hi_news_card_fwd22.jpg,106,106,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H02_en_good_morning_clean,H02,health,en,good_morning,clean,0,data/images_real/H02_en_good_morning_clean.png,1080,1350,60,178,Good Morning
+H02_en_good_morning_fwd14,H02,health,en,good_morning,fwd14,14,data/images_real/H02_en_good_morning_fwd14.jpg,247,309,60,178,Good Morning
+H02_en_good_morning_fwd18,H02,health,en,good_morning,fwd18,18,data/images_real/H02_en_good_morning_fwd18.jpg,162,202,60,178,Good Morning
+H02_en_good_morning_fwd22,H02,health,en,good_morning,fwd22,22,data/images_real/H02_en_good_morning_fwd22.jpg,106,133,60,178,Good Morning
+H02_hi_good_morning_clean,H02,health,hi,good_morning,clean,0,data/images_real/H02_hi_good_morning_clean.png,1080,1350,60,160,सुप्रभात
+H02_hi_good_morning_fwd14,H02,health,hi,good_morning,fwd14,14,data/images_real/H02_hi_good_morning_fwd14.jpg,247,309,60,160,सुप्रभात
+H02_hi_good_morning_fwd18,H02,health,hi,good_morning,fwd18,18,data/images_real/H02_hi_good_morning_fwd18.jpg,162,202,60,160,सुप्रभात
+H02_hi_good_morning_fwd22,H02,health,hi,good_morning,fwd22,22,data/images_real/H02_hi_good_morning_fwd22.jpg,106,133,60,160,सुप्रभात
+H02_en_social_post_clean,H02,health,en,social_post,clean,0,data/images_real/H02_en_social_post_clean.png,1080,1350,42,178,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H02_en_social_post_fwd14,H02,health,en,social_post,fwd14,14,data/images_real/H02_en_social_post_fwd14.jpg,247,309,42,178,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H02_en_social_post_fwd18,H02,health,en,social_post,fwd18,18,data/images_real/H02_en_social_post_fwd18.jpg,162,202,42,178,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H02_en_social_post_fwd22,H02,health,en,social_post,fwd22,22,data/images_real/H02_en_social_post_fwd22.jpg,106,133,42,178,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H02_hi_social_post_clean,H02,health,hi,social_post,clean,0,data/images_real/H02_hi_social_post_clean.png,1080,1350,42,160,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H02_hi_social_post_fwd14,H02,health,hi,social_post,fwd14,14,data/images_real/H02_hi_social_post_fwd14.jpg,247,309,42,160,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H02_hi_social_post_fwd18,H02,health,hi,social_post,fwd18,18,data/images_real/H02_hi_social_post_fwd18.jpg,162,202,42,160,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H02_hi_social_post_fwd22,H02,health,hi,social_post,fwd22,22,data/images_real/H02_hi_social_post_fwd22.jpg,106,133,42,160,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H03_en_chat_clean,H03,health,en,chat,clean,0,data/images_real/H03_en_chat_clean.png,1080,2340,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H03_en_chat_fwd14,H03,health,en,chat,fwd14,14,data/images_real/H03_en_chat_fwd14.jpg,247,536,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H03_en_chat_fwd18,H03,health,en,chat,fwd18,18,data/images_real/H03_en_chat_fwd18.jpg,162,352,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H03_en_chat_fwd22,H03,health,en,chat,fwd22,22,data/images_real/H03_en_chat_fwd22.jpg,106,230,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H03_hi_chat_clean,H03,health,hi,chat,clean,0,data/images_real/H03_hi_chat_clean.png,1080,2340,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H03_hi_chat_fwd14,H03,health,hi,chat,fwd14,14,data/images_real/H03_hi_chat_fwd14.jpg,247,536,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H03_hi_chat_fwd18,H03,health,hi,chat,fwd18,18,data/images_real/H03_hi_chat_fwd18.jpg,162,352,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H03_hi_chat_fwd22,H03,health,hi,chat,fwd22,22,data/images_real/H03_hi_chat_fwd22.jpg,106,230,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H03_en_notice_clean,H03,health,en,notice,clean,0,data/images_real/H03_en_notice_clean.png,1080,1350,72,174,NOTICE
+H03_en_notice_fwd14,H03,health,en,notice,fwd14,14,data/images_real/H03_en_notice_fwd14.jpg,247,309,72,174,NOTICE
+H03_en_notice_fwd18,H03,health,en,notice,fwd18,18,data/images_real/H03_en_notice_fwd18.jpg,162,202,72,174,NOTICE
+H03_en_notice_fwd22,H03,health,en,notice,fwd22,22,data/images_real/H03_en_notice_fwd22.jpg,106,133,72,174,NOTICE
+H03_hi_notice_clean,H03,health,hi,notice,clean,0,data/images_real/H03_hi_notice_clean.png,1080,1350,72,164,सूचना
+H03_hi_notice_fwd14,H03,health,hi,notice,fwd14,14,data/images_real/H03_hi_notice_fwd14.jpg,247,309,72,164,सूचना
+H03_hi_notice_fwd18,H03,health,hi,notice,fwd18,18,data/images_real/H03_hi_notice_fwd18.jpg,162,202,72,164,सूचना
+H03_hi_notice_fwd22,H03,health,hi,notice,fwd22,22,data/images_real/H03_hi_notice_fwd22.jpg,106,133,72,164,सूचना
+H03_en_photo_post_clean,H03,health,en,photo_post,clean,0,data/images_real/H03_en_photo_post_clean.png,1080,1350,58,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H03_en_photo_post_fwd14,H03,health,en,photo_post,fwd14,14,data/images_real/H03_en_photo_post_fwd14.jpg,247,309,58,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H03_en_photo_post_fwd18,H03,health,en,photo_post,fwd18,18,data/images_real/H03_en_photo_post_fwd18.jpg,162,202,58,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H03_en_photo_post_fwd22,H03,health,en,photo_post,fwd22,22,data/images_real/H03_en_photo_post_fwd22.jpg,106,133,58,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H03_hi_photo_post_clean,H03,health,hi,photo_post,clean,0,data/images_real/H03_hi_photo_post_clean.png,1080,1350,58,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H03_hi_photo_post_fwd14,H03,health,hi,photo_post,fwd14,14,data/images_real/H03_hi_photo_post_fwd14.jpg,247,309,58,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H03_hi_photo_post_fwd18,H03,health,hi,photo_post,fwd18,18,data/images_real/H03_hi_photo_post_fwd18.jpg,162,202,58,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H03_hi_photo_post_fwd22,H03,health,hi,photo_post,fwd22,22,data/images_real/H03_hi_photo_post_fwd22.jpg,106,133,58,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H04_en_good_morning_clean,H04,health,en,good_morning,clean,0,data/images_real/H04_en_good_morning_clean.png,1080,1350,60,188,Good Morning
+H04_en_good_morning_fwd14,H04,health,en,good_morning,fwd14,14,data/images_real/H04_en_good_morning_fwd14.jpg,247,309,60,188,Good Morning
+H04_en_good_morning_fwd18,H04,health,en,good_morning,fwd18,18,data/images_real/H04_en_good_morning_fwd18.jpg,162,202,60,188,Good Morning
+H04_en_good_morning_fwd22,H04,health,en,good_morning,fwd22,22,data/images_real/H04_en_good_morning_fwd22.jpg,106,133,60,188,Good Morning
+H04_hi_good_morning_clean,H04,health,hi,good_morning,clean,0,data/images_real/H04_hi_good_morning_clean.png,1080,1350,60,180,सुप्रभात
+H04_hi_good_morning_fwd14,H04,health,hi,good_morning,fwd14,14,data/images_real/H04_hi_good_morning_fwd14.jpg,247,309,60,180,सुप्रभात
+H04_hi_good_morning_fwd18,H04,health,hi,good_morning,fwd18,18,data/images_real/H04_hi_good_morning_fwd18.jpg,162,202,60,180,सुप्रभात
+H04_hi_good_morning_fwd22,H04,health,hi,good_morning,fwd22,22,data/images_real/H04_hi_good_morning_fwd22.jpg,106,133,60,180,सुप्रभात
+H04_en_social_post_clean,H04,health,en,social_post,clean,0,data/images_real/H04_en_social_post_clean.png,1080,1350,42,188,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H04_en_social_post_fwd14,H04,health,en,social_post,fwd14,14,data/images_real/H04_en_social_post_fwd14.jpg,247,309,42,188,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H04_en_social_post_fwd18,H04,health,en,social_post,fwd18,18,data/images_real/H04_en_social_post_fwd18.jpg,162,202,42,188,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H04_en_social_post_fwd22,H04,health,en,social_post,fwd22,22,data/images_real/H04_en_social_post_fwd22.jpg,106,133,42,188,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H04_hi_social_post_clean,H04,health,hi,social_post,clean,0,data/images_real/H04_hi_social_post_clean.png,1080,1350,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H04_hi_social_post_fwd14,H04,health,hi,social_post,fwd14,14,data/images_real/H04_hi_social_post_fwd14.jpg,247,309,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H04_hi_social_post_fwd18,H04,health,hi,social_post,fwd18,18,data/images_real/H04_hi_social_post_fwd18.jpg,162,202,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H04_hi_social_post_fwd22,H04,health,hi,social_post,fwd22,22,data/images_real/H04_hi_social_post_fwd22.jpg,106,133,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H04_en_news_card_clean,H04,health,en,news_card,clean,0,data/images_real/H04_en_news_card_clean.png,1080,1080,62,188,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H04_en_news_card_fwd14,H04,health,en,news_card,fwd14,14,data/images_real/H04_en_news_card_fwd14.jpg,247,247,62,188,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H04_en_news_card_fwd18,H04,health,en,news_card,fwd18,18,data/images_real/H04_en_news_card_fwd18.jpg,162,162,62,188,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H04_en_news_card_fwd22,H04,health,en,news_card,fwd22,22,data/images_real/H04_en_news_card_fwd22.jpg,106,106,62,188,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H04_hi_news_card_clean,H04,health,hi,news_card,clean,0,data/images_real/H04_hi_news_card_clean.png,1080,1080,62,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H04_hi_news_card_fwd14,H04,health,hi,news_card,fwd14,14,data/images_real/H04_hi_news_card_fwd14.jpg,247,247,62,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H04_hi_news_card_fwd18,H04,health,hi,news_card,fwd18,18,data/images_real/H04_hi_news_card_fwd18.jpg,162,162,62,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H04_hi_news_card_fwd22,H04,health,hi,news_card,fwd22,22,data/images_real/H04_hi_news_card_fwd22.jpg,106,106,62,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H05_en_notice_clean,H05,health,en,notice,clean,0,data/images_real/H05_en_notice_clean.png,1080,1350,72,183,NOTICE
+H05_en_notice_fwd14,H05,health,en,notice,fwd14,14,data/images_real/H05_en_notice_fwd14.jpg,247,309,72,183,NOTICE
+H05_en_notice_fwd18,H05,health,en,notice,fwd18,18,data/images_real/H05_en_notice_fwd18.jpg,162,202,72,183,NOTICE
+H05_en_notice_fwd22,H05,health,en,notice,fwd22,22,data/images_real/H05_en_notice_fwd22.jpg,106,133,72,183,NOTICE
+H05_hi_notice_clean,H05,health,hi,notice,clean,0,data/images_real/H05_hi_notice_clean.png,1080,1350,72,193,सूचना
+H05_hi_notice_fwd14,H05,health,hi,notice,fwd14,14,data/images_real/H05_hi_notice_fwd14.jpg,247,309,72,193,सूचना
+H05_hi_notice_fwd18,H05,health,hi,notice,fwd18,18,data/images_real/H05_hi_notice_fwd18.jpg,162,202,72,193,सूचना
+H05_hi_notice_fwd22,H05,health,hi,notice,fwd22,22,data/images_real/H05_hi_notice_fwd22.jpg,106,133,72,193,सूचना
+H05_en_photo_post_clean,H05,health,en,photo_post,clean,0,data/images_real/H05_en_photo_post_clean.png,1080,1350,60,183,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H05_en_photo_post_fwd14,H05,health,en,photo_post,fwd14,14,data/images_real/H05_en_photo_post_fwd14.jpg,247,309,60,183,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H05_en_photo_post_fwd18,H05,health,en,photo_post,fwd18,18,data/images_real/H05_en_photo_post_fwd18.jpg,162,202,60,183,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H05_en_photo_post_fwd22,H05,health,en,photo_post,fwd22,22,data/images_real/H05_en_photo_post_fwd22.jpg,106,133,60,183,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H05_hi_photo_post_clean,H05,health,hi,photo_post,clean,0,data/images_real/H05_hi_photo_post_clean.png,1080,1350,60,193,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H05_hi_photo_post_fwd14,H05,health,hi,photo_post,fwd14,14,data/images_real/H05_hi_photo_post_fwd14.jpg,247,309,60,193,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H05_hi_photo_post_fwd18,H05,health,hi,photo_post,fwd18,18,data/images_real/H05_hi_photo_post_fwd18.jpg,162,202,60,193,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H05_hi_photo_post_fwd22,H05,health,hi,photo_post,fwd22,22,data/images_real/H05_hi_photo_post_fwd22.jpg,106,133,60,193,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H05_en_chat_clean,H05,health,en,chat,clean,0,data/images_real/H05_en_chat_clean.png,1080,2340,42,183,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H05_en_chat_fwd14,H05,health,en,chat,fwd14,14,data/images_real/H05_en_chat_fwd14.jpg,247,536,42,183,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H05_en_chat_fwd18,H05,health,en,chat,fwd18,18,data/images_real/H05_en_chat_fwd18.jpg,162,352,42,183,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H05_en_chat_fwd22,H05,health,en,chat,fwd22,22,data/images_real/H05_en_chat_fwd22.jpg,106,230,42,183,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H05_hi_chat_clean,H05,health,hi,chat,clean,0,data/images_real/H05_hi_chat_clean.png,1080,2340,42,193,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H05_hi_chat_fwd14,H05,health,hi,chat,fwd14,14,data/images_real/H05_hi_chat_fwd14.jpg,247,536,42,193,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H05_hi_chat_fwd18,H05,health,hi,chat,fwd18,18,data/images_real/H05_hi_chat_fwd18.jpg,162,352,42,193,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H05_hi_chat_fwd22,H05,health,hi,chat,fwd22,22,data/images_real/H05_hi_chat_fwd22.jpg,106,230,42,193,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H06_en_social_post_clean,H06,health,en,social_post,clean,0,data/images_real/H06_en_social_post_clean.png,1080,1350,42,159,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H06_en_social_post_fwd14,H06,health,en,social_post,fwd14,14,data/images_real/H06_en_social_post_fwd14.jpg,247,309,42,159,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H06_en_social_post_fwd18,H06,health,en,social_post,fwd18,18,data/images_real/H06_en_social_post_fwd18.jpg,162,202,42,159,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H06_en_social_post_fwd22,H06,health,en,social_post,fwd22,22,data/images_real/H06_en_social_post_fwd22.jpg,106,133,42,159,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H06_hi_social_post_clean,H06,health,hi,social_post,clean,0,data/images_real/H06_hi_social_post_clean.png,1080,1350,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H06_hi_social_post_fwd14,H06,health,hi,social_post,fwd14,14,data/images_real/H06_hi_social_post_fwd14.jpg,247,309,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H06_hi_social_post_fwd18,H06,health,hi,social_post,fwd18,18,data/images_real/H06_hi_social_post_fwd18.jpg,162,202,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H06_hi_social_post_fwd22,H06,health,hi,social_post,fwd22,22,data/images_real/H06_hi_social_post_fwd22.jpg,106,133,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H06_en_news_card_clean,H06,health,en,news_card,clean,0,data/images_real/H06_en_news_card_clean.png,1080,1080,64,159,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H06_en_news_card_fwd14,H06,health,en,news_card,fwd14,14,data/images_real/H06_en_news_card_fwd14.jpg,247,247,64,159,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H06_en_news_card_fwd18,H06,health,en,news_card,fwd18,18,data/images_real/H06_en_news_card_fwd18.jpg,162,162,64,159,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H06_en_news_card_fwd22,H06,health,en,news_card,fwd22,22,data/images_real/H06_en_news_card_fwd22.jpg,106,106,64,159,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H06_hi_news_card_clean,H06,health,hi,news_card,clean,0,data/images_real/H06_hi_news_card_clean.png,1080,1080,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H06_hi_news_card_fwd14,H06,health,hi,news_card,fwd14,14,data/images_real/H06_hi_news_card_fwd14.jpg,247,247,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H06_hi_news_card_fwd18,H06,health,hi,news_card,fwd18,18,data/images_real/H06_hi_news_card_fwd18.jpg,162,162,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H06_hi_news_card_fwd22,H06,health,hi,news_card,fwd22,22,data/images_real/H06_hi_news_card_fwd22.jpg,106,106,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H06_en_good_morning_clean,H06,health,en,good_morning,clean,0,data/images_real/H06_en_good_morning_clean.png,1080,1350,64,159,Good Morning
+H06_en_good_morning_fwd14,H06,health,en,good_morning,fwd14,14,data/images_real/H06_en_good_morning_fwd14.jpg,247,309,64,159,Good Morning
+H06_en_good_morning_fwd18,H06,health,en,good_morning,fwd18,18,data/images_real/H06_en_good_morning_fwd18.jpg,162,202,64,159,Good Morning
+H06_en_good_morning_fwd22,H06,health,en,good_morning,fwd22,22,data/images_real/H06_en_good_morning_fwd22.jpg,106,133,64,159,Good Morning
+H06_hi_good_morning_clean,H06,health,hi,good_morning,clean,0,data/images_real/H06_hi_good_morning_clean.png,1080,1350,64,163,सुप्रभात
+H06_hi_good_morning_fwd14,H06,health,hi,good_morning,fwd14,14,data/images_real/H06_hi_good_morning_fwd14.jpg,247,309,64,163,सुप्रभात
+H06_hi_good_morning_fwd18,H06,health,hi,good_morning,fwd18,18,data/images_real/H06_hi_good_morning_fwd18.jpg,162,202,64,163,सुप्रभात
+H06_hi_good_morning_fwd22,H06,health,hi,good_morning,fwd22,22,data/images_real/H06_hi_good_morning_fwd22.jpg,106,133,64,163,सुप्रभात
+H07_en_photo_post_clean,H07,health,en,photo_post,clean,0,data/images_real/H07_en_photo_post_clean.png,1080,1350,60,188,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H07_en_photo_post_fwd14,H07,health,en,photo_post,fwd14,14,data/images_real/H07_en_photo_post_fwd14.jpg,247,309,60,188,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H07_en_photo_post_fwd18,H07,health,en,photo_post,fwd18,18,data/images_real/H07_en_photo_post_fwd18.jpg,162,202,60,188,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H07_en_photo_post_fwd22,H07,health,en,photo_post,fwd22,22,data/images_real/H07_en_photo_post_fwd22.jpg,106,133,60,188,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H07_hi_photo_post_clean,H07,health,hi,photo_post,clean,0,data/images_real/H07_hi_photo_post_clean.png,1080,1350,60,177,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H07_hi_photo_post_fwd14,H07,health,hi,photo_post,fwd14,14,data/images_real/H07_hi_photo_post_fwd14.jpg,247,309,60,177,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H07_hi_photo_post_fwd18,H07,health,hi,photo_post,fwd18,18,data/images_real/H07_hi_photo_post_fwd18.jpg,162,202,60,177,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H07_hi_photo_post_fwd22,H07,health,hi,photo_post,fwd22,22,data/images_real/H07_hi_photo_post_fwd22.jpg,106,133,60,177,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H07_en_chat_clean,H07,health,en,chat,clean,0,data/images_real/H07_en_chat_clean.png,1080,2340,42,188,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H07_en_chat_fwd14,H07,health,en,chat,fwd14,14,data/images_real/H07_en_chat_fwd14.jpg,247,536,42,188,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H07_en_chat_fwd18,H07,health,en,chat,fwd18,18,data/images_real/H07_en_chat_fwd18.jpg,162,352,42,188,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H07_en_chat_fwd22,H07,health,en,chat,fwd22,22,data/images_real/H07_en_chat_fwd22.jpg,106,230,42,188,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H07_hi_chat_clean,H07,health,hi,chat,clean,0,data/images_real/H07_hi_chat_clean.png,1080,2340,42,177,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H07_hi_chat_fwd14,H07,health,hi,chat,fwd14,14,data/images_real/H07_hi_chat_fwd14.jpg,247,536,42,177,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H07_hi_chat_fwd18,H07,health,hi,chat,fwd18,18,data/images_real/H07_hi_chat_fwd18.jpg,162,352,42,177,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H07_hi_chat_fwd22,H07,health,hi,chat,fwd22,22,data/images_real/H07_hi_chat_fwd22.jpg,106,230,42,177,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H07_en_notice_clean,H07,health,en,notice,clean,0,data/images_real/H07_en_notice_clean.png,1080,1350,72,188,NOTICE
+H07_en_notice_fwd14,H07,health,en,notice,fwd14,14,data/images_real/H07_en_notice_fwd14.jpg,247,309,72,188,NOTICE
+H07_en_notice_fwd18,H07,health,en,notice,fwd18,18,data/images_real/H07_en_notice_fwd18.jpg,162,202,72,188,NOTICE
+H07_en_notice_fwd22,H07,health,en,notice,fwd22,22,data/images_real/H07_en_notice_fwd22.jpg,106,133,72,188,NOTICE
+H07_hi_notice_clean,H07,health,hi,notice,clean,0,data/images_real/H07_hi_notice_clean.png,1080,1350,72,177,सूचना
+H07_hi_notice_fwd14,H07,health,hi,notice,fwd14,14,data/images_real/H07_hi_notice_fwd14.jpg,247,309,72,177,सूचना
+H07_hi_notice_fwd18,H07,health,hi,notice,fwd18,18,data/images_real/H07_hi_notice_fwd18.jpg,162,202,72,177,सूचना
+H07_hi_notice_fwd22,H07,health,hi,notice,fwd22,22,data/images_real/H07_hi_notice_fwd22.jpg,106,133,72,177,सूचना
+H08_en_news_card_clean,H08,health,en,news_card,clean,0,data/images_real/H08_en_news_card_clean.png,1080,1080,64,138,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H08_en_news_card_fwd14,H08,health,en,news_card,fwd14,14,data/images_real/H08_en_news_card_fwd14.jpg,247,247,64,138,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H08_en_news_card_fwd18,H08,health,en,news_card,fwd18,18,data/images_real/H08_en_news_card_fwd18.jpg,162,162,64,138,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H08_en_news_card_fwd22,H08,health,en,news_card,fwd22,22,data/images_real/H08_en_news_card_fwd22.jpg,106,106,64,138,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H08_hi_news_card_clean,H08,health,hi,news_card,clean,0,data/images_real/H08_hi_news_card_clean.png,1080,1080,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H08_hi_news_card_fwd14,H08,health,hi,news_card,fwd14,14,data/images_real/H08_hi_news_card_fwd14.jpg,247,247,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H08_hi_news_card_fwd18,H08,health,hi,news_card,fwd18,18,data/images_real/H08_hi_news_card_fwd18.jpg,162,162,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H08_hi_news_card_fwd22,H08,health,hi,news_card,fwd22,22,data/images_real/H08_hi_news_card_fwd22.jpg,106,106,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H08_en_good_morning_clean,H08,health,en,good_morning,clean,0,data/images_real/H08_en_good_morning_clean.png,1080,1350,64,138,Good Morning
+H08_en_good_morning_fwd14,H08,health,en,good_morning,fwd14,14,data/images_real/H08_en_good_morning_fwd14.jpg,247,309,64,138,Good Morning
+H08_en_good_morning_fwd18,H08,health,en,good_morning,fwd18,18,data/images_real/H08_en_good_morning_fwd18.jpg,162,202,64,138,Good Morning
+H08_en_good_morning_fwd22,H08,health,en,good_morning,fwd22,22,data/images_real/H08_en_good_morning_fwd22.jpg,106,133,64,138,Good Morning
+H08_hi_good_morning_clean,H08,health,hi,good_morning,clean,0,data/images_real/H08_hi_good_morning_clean.png,1080,1350,64,154,सुप्रभात
+H08_hi_good_morning_fwd14,H08,health,hi,good_morning,fwd14,14,data/images_real/H08_hi_good_morning_fwd14.jpg,247,309,64,154,सुप्रभात
+H08_hi_good_morning_fwd18,H08,health,hi,good_morning,fwd18,18,data/images_real/H08_hi_good_morning_fwd18.jpg,162,202,64,154,सुप्रभात
+H08_hi_good_morning_fwd22,H08,health,hi,good_morning,fwd22,22,data/images_real/H08_hi_good_morning_fwd22.jpg,106,133,64,154,सुप्रभात
+H08_en_social_post_clean,H08,health,en,social_post,clean,0,data/images_real/H08_en_social_post_clean.png,1080,1350,42,138,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H08_en_social_post_fwd14,H08,health,en,social_post,fwd14,14,data/images_real/H08_en_social_post_fwd14.jpg,247,309,42,138,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H08_en_social_post_fwd18,H08,health,en,social_post,fwd18,18,data/images_real/H08_en_social_post_fwd18.jpg,162,202,42,138,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H08_en_social_post_fwd22,H08,health,en,social_post,fwd22,22,data/images_real/H08_en_social_post_fwd22.jpg,106,133,42,138,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H08_hi_social_post_clean,H08,health,hi,social_post,clean,0,data/images_real/H08_hi_social_post_clean.png,1080,1350,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H08_hi_social_post_fwd14,H08,health,hi,social_post,fwd14,14,data/images_real/H08_hi_social_post_fwd14.jpg,247,309,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H08_hi_social_post_fwd18,H08,health,hi,social_post,fwd18,18,data/images_real/H08_hi_social_post_fwd18.jpg,162,202,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H08_hi_social_post_fwd22,H08,health,hi,social_post,fwd22,22,data/images_real/H08_hi_social_post_fwd22.jpg,106,133,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H09_en_chat_clean,H09,health,en,chat,clean,0,data/images_real/H09_en_chat_clean.png,1080,2340,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H09_en_chat_fwd14,H09,health,en,chat,fwd14,14,data/images_real/H09_en_chat_fwd14.jpg,247,536,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H09_en_chat_fwd18,H09,health,en,chat,fwd18,18,data/images_real/H09_en_chat_fwd18.jpg,162,352,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H09_en_chat_fwd22,H09,health,en,chat,fwd22,22,data/images_real/H09_en_chat_fwd22.jpg,106,230,42,174,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H09_hi_chat_clean,H09,health,hi,chat,clean,0,data/images_real/H09_hi_chat_clean.png,1080,2340,42,178,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H09_hi_chat_fwd14,H09,health,hi,chat,fwd14,14,data/images_real/H09_hi_chat_fwd14.jpg,247,536,42,178,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H09_hi_chat_fwd18,H09,health,hi,chat,fwd18,18,data/images_real/H09_hi_chat_fwd18.jpg,162,352,42,178,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H09_hi_chat_fwd22,H09,health,hi,chat,fwd22,22,data/images_real/H09_hi_chat_fwd22.jpg,106,230,42,178,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H09_en_notice_clean,H09,health,en,notice,clean,0,data/images_real/H09_en_notice_clean.png,1080,1350,72,174,NOTICE
+H09_en_notice_fwd14,H09,health,en,notice,fwd14,14,data/images_real/H09_en_notice_fwd14.jpg,247,309,72,174,NOTICE
+H09_en_notice_fwd18,H09,health,en,notice,fwd18,18,data/images_real/H09_en_notice_fwd18.jpg,162,202,72,174,NOTICE
+H09_en_notice_fwd22,H09,health,en,notice,fwd22,22,data/images_real/H09_en_notice_fwd22.jpg,106,133,72,174,NOTICE
+H09_hi_notice_clean,H09,health,hi,notice,clean,0,data/images_real/H09_hi_notice_clean.png,1080,1350,72,178,सूचना
+H09_hi_notice_fwd14,H09,health,hi,notice,fwd14,14,data/images_real/H09_hi_notice_fwd14.jpg,247,309,72,178,सूचना
+H09_hi_notice_fwd18,H09,health,hi,notice,fwd18,18,data/images_real/H09_hi_notice_fwd18.jpg,162,202,72,178,सूचना
+H09_hi_notice_fwd22,H09,health,hi,notice,fwd22,22,data/images_real/H09_hi_notice_fwd22.jpg,106,133,72,178,सूचना
+H09_en_photo_post_clean,H09,health,en,photo_post,clean,0,data/images_real/H09_en_photo_post_clean.png,1080,1350,64,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H09_en_photo_post_fwd14,H09,health,en,photo_post,fwd14,14,data/images_real/H09_en_photo_post_fwd14.jpg,247,309,64,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H09_en_photo_post_fwd18,H09,health,en,photo_post,fwd18,18,data/images_real/H09_en_photo_post_fwd18.jpg,162,202,64,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H09_en_photo_post_fwd22,H09,health,en,photo_post,fwd22,22,data/images_real/H09_en_photo_post_fwd22.jpg,106,133,64,174,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H09_hi_photo_post_clean,H09,health,hi,photo_post,clean,0,data/images_real/H09_hi_photo_post_clean.png,1080,1350,64,178,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H09_hi_photo_post_fwd14,H09,health,hi,photo_post,fwd14,14,data/images_real/H09_hi_photo_post_fwd14.jpg,247,309,64,178,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H09_hi_photo_post_fwd18,H09,health,hi,photo_post,fwd18,18,data/images_real/H09_hi_photo_post_fwd18.jpg,162,202,64,178,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H09_hi_photo_post_fwd22,H09,health,hi,photo_post,fwd22,22,data/images_real/H09_hi_photo_post_fwd22.jpg,106,133,64,178,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H10_en_good_morning_clean,H10,health,en,good_morning,clean,0,data/images_real/H10_en_good_morning_clean.png,1080,1350,56,175,Good Morning
+H10_en_good_morning_fwd14,H10,health,en,good_morning,fwd14,14,data/images_real/H10_en_good_morning_fwd14.jpg,247,309,56,175,Good Morning
+H10_en_good_morning_fwd18,H10,health,en,good_morning,fwd18,18,data/images_real/H10_en_good_morning_fwd18.jpg,162,202,56,175,Good Morning
+H10_en_good_morning_fwd22,H10,health,en,good_morning,fwd22,22,data/images_real/H10_en_good_morning_fwd22.jpg,106,133,56,175,Good Morning
+H10_hi_good_morning_clean,H10,health,hi,good_morning,clean,0,data/images_real/H10_hi_good_morning_clean.png,1080,1350,56,186,सुप्रभात
+H10_hi_good_morning_fwd14,H10,health,hi,good_morning,fwd14,14,data/images_real/H10_hi_good_morning_fwd14.jpg,247,309,56,186,सुप्रभात
+H10_hi_good_morning_fwd18,H10,health,hi,good_morning,fwd18,18,data/images_real/H10_hi_good_morning_fwd18.jpg,162,202,56,186,सुप्रभात
+H10_hi_good_morning_fwd22,H10,health,hi,good_morning,fwd22,22,data/images_real/H10_hi_good_morning_fwd22.jpg,106,133,56,186,सुप्रभात
+H10_en_social_post_clean,H10,health,en,social_post,clean,0,data/images_real/H10_en_social_post_clean.png,1080,1350,42,175,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H10_en_social_post_fwd14,H10,health,en,social_post,fwd14,14,data/images_real/H10_en_social_post_fwd14.jpg,247,309,42,175,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H10_en_social_post_fwd18,H10,health,en,social_post,fwd18,18,data/images_real/H10_en_social_post_fwd18.jpg,162,202,42,175,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H10_en_social_post_fwd22,H10,health,en,social_post,fwd22,22,data/images_real/H10_en_social_post_fwd22.jpg,106,133,42,175,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H10_hi_social_post_clean,H10,health,hi,social_post,clean,0,data/images_real/H10_hi_social_post_clean.png,1080,1350,42,186,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H10_hi_social_post_fwd14,H10,health,hi,social_post,fwd14,14,data/images_real/H10_hi_social_post_fwd14.jpg,247,309,42,186,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H10_hi_social_post_fwd18,H10,health,hi,social_post,fwd18,18,data/images_real/H10_hi_social_post_fwd18.jpg,162,202,42,186,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H10_hi_social_post_fwd22,H10,health,hi,social_post,fwd22,22,data/images_real/H10_hi_social_post_fwd22.jpg,106,133,42,186,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H10_en_news_card_clean,H10,health,en,news_card,clean,0,data/images_real/H10_en_news_card_clean.png,1080,1080,64,175,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H10_en_news_card_fwd14,H10,health,en,news_card,fwd14,14,data/images_real/H10_en_news_card_fwd14.jpg,247,247,64,175,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H10_en_news_card_fwd18,H10,health,en,news_card,fwd18,18,data/images_real/H10_en_news_card_fwd18.jpg,162,162,64,175,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H10_en_news_card_fwd22,H10,health,en,news_card,fwd22,22,data/images_real/H10_en_news_card_fwd22.jpg,106,106,64,175,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H10_hi_news_card_clean,H10,health,hi,news_card,clean,0,data/images_real/H10_hi_news_card_clean.png,1080,1080,64,186,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H10_hi_news_card_fwd14,H10,health,hi,news_card,fwd14,14,data/images_real/H10_hi_news_card_fwd14.jpg,247,247,64,186,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H10_hi_news_card_fwd18,H10,health,hi,news_card,fwd18,18,data/images_real/H10_hi_news_card_fwd18.jpg,162,162,64,186,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H10_hi_news_card_fwd22,H10,health,hi,news_card,fwd22,22,data/images_real/H10_hi_news_card_fwd22.jpg,106,106,64,186,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H11_en_notice_clean,H11,health,en,notice,clean,0,data/images_real/H11_en_notice_clean.png,1080,1350,72,167,NOTICE
+H11_en_notice_fwd14,H11,health,en,notice,fwd14,14,data/images_real/H11_en_notice_fwd14.jpg,247,309,72,167,NOTICE
+H11_en_notice_fwd18,H11,health,en,notice,fwd18,18,data/images_real/H11_en_notice_fwd18.jpg,162,202,72,167,NOTICE
+H11_en_notice_fwd22,H11,health,en,notice,fwd22,22,data/images_real/H11_en_notice_fwd22.jpg,106,133,72,167,NOTICE
+H11_hi_notice_clean,H11,health,hi,notice,clean,0,data/images_real/H11_hi_notice_clean.png,1080,1350,72,164,सूचना
+H11_hi_notice_fwd14,H11,health,hi,notice,fwd14,14,data/images_real/H11_hi_notice_fwd14.jpg,247,309,72,164,सूचना
+H11_hi_notice_fwd18,H11,health,hi,notice,fwd18,18,data/images_real/H11_hi_notice_fwd18.jpg,162,202,72,164,सूचना
+H11_hi_notice_fwd22,H11,health,hi,notice,fwd22,22,data/images_real/H11_hi_notice_fwd22.jpg,106,133,72,164,सूचना
+H11_en_photo_post_clean,H11,health,en,photo_post,clean,0,data/images_real/H11_en_photo_post_clean.png,1080,1350,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H11_en_photo_post_fwd14,H11,health,en,photo_post,fwd14,14,data/images_real/H11_en_photo_post_fwd14.jpg,247,309,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H11_en_photo_post_fwd18,H11,health,en,photo_post,fwd18,18,data/images_real/H11_en_photo_post_fwd18.jpg,162,202,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H11_en_photo_post_fwd22,H11,health,en,photo_post,fwd22,22,data/images_real/H11_en_photo_post_fwd22.jpg,106,133,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H11_hi_photo_post_clean,H11,health,hi,photo_post,clean,0,data/images_real/H11_hi_photo_post_clean.png,1080,1350,64,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H11_hi_photo_post_fwd14,H11,health,hi,photo_post,fwd14,14,data/images_real/H11_hi_photo_post_fwd14.jpg,247,309,64,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H11_hi_photo_post_fwd18,H11,health,hi,photo_post,fwd18,18,data/images_real/H11_hi_photo_post_fwd18.jpg,162,202,64,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H11_hi_photo_post_fwd22,H11,health,hi,photo_post,fwd22,22,data/images_real/H11_hi_photo_post_fwd22.jpg,106,133,64,164,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H11_en_chat_clean,H11,health,en,chat,clean,0,data/images_real/H11_en_chat_clean.png,1080,2340,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H11_en_chat_fwd14,H11,health,en,chat,fwd14,14,data/images_real/H11_en_chat_fwd14.jpg,247,536,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H11_en_chat_fwd18,H11,health,en,chat,fwd18,18,data/images_real/H11_en_chat_fwd18.jpg,162,352,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H11_en_chat_fwd22,H11,health,en,chat,fwd22,22,data/images_real/H11_en_chat_fwd22.jpg,106,230,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H11_hi_chat_clean,H11,health,hi,chat,clean,0,data/images_real/H11_hi_chat_clean.png,1080,2340,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H11_hi_chat_fwd14,H11,health,hi,chat,fwd14,14,data/images_real/H11_hi_chat_fwd14.jpg,247,536,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H11_hi_chat_fwd18,H11,health,hi,chat,fwd18,18,data/images_real/H11_hi_chat_fwd18.jpg,162,352,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H11_hi_chat_fwd22,H11,health,hi,chat,fwd22,22,data/images_real/H11_hi_chat_fwd22.jpg,106,230,42,164,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H12_en_social_post_clean,H12,health,en,social_post,clean,0,data/images_real/H12_en_social_post_clean.png,1080,1350,42,164,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H12_en_social_post_fwd14,H12,health,en,social_post,fwd14,14,data/images_real/H12_en_social_post_fwd14.jpg,247,309,42,164,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H12_en_social_post_fwd18,H12,health,en,social_post,fwd18,18,data/images_real/H12_en_social_post_fwd18.jpg,162,202,42,164,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H12_en_social_post_fwd22,H12,health,en,social_post,fwd22,22,data/images_real/H12_en_social_post_fwd22.jpg,106,133,42,164,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H12_hi_social_post_clean,H12,health,hi,social_post,clean,0,data/images_real/H12_hi_social_post_clean.png,1080,1350,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H12_hi_social_post_fwd14,H12,health,hi,social_post,fwd14,14,data/images_real/H12_hi_social_post_fwd14.jpg,247,309,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H12_hi_social_post_fwd18,H12,health,hi,social_post,fwd18,18,data/images_real/H12_hi_social_post_fwd18.jpg,162,202,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H12_hi_social_post_fwd22,H12,health,hi,social_post,fwd22,22,data/images_real/H12_hi_social_post_fwd22.jpg,106,133,42,154,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H12_en_news_card_clean,H12,health,en,news_card,clean,0,data/images_real/H12_en_news_card_clean.png,1080,1080,64,164,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H12_en_news_card_fwd14,H12,health,en,news_card,fwd14,14,data/images_real/H12_en_news_card_fwd14.jpg,247,247,64,164,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H12_en_news_card_fwd18,H12,health,en,news_card,fwd18,18,data/images_real/H12_en_news_card_fwd18.jpg,162,162,64,164,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H12_en_news_card_fwd22,H12,health,en,news_card,fwd22,22,data/images_real/H12_en_news_card_fwd22.jpg,106,106,64,164,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H12_hi_news_card_clean,H12,health,hi,news_card,clean,0,data/images_real/H12_hi_news_card_clean.png,1080,1080,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H12_hi_news_card_fwd14,H12,health,hi,news_card,fwd14,14,data/images_real/H12_hi_news_card_fwd14.jpg,247,247,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H12_hi_news_card_fwd18,H12,health,hi,news_card,fwd18,18,data/images_real/H12_hi_news_card_fwd18.jpg,162,162,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H12_hi_news_card_fwd22,H12,health,hi,news_card,fwd22,22,data/images_real/H12_hi_news_card_fwd22.jpg,106,106,64,154,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H12_en_good_morning_clean,H12,health,en,good_morning,clean,0,data/images_real/H12_en_good_morning_clean.png,1080,1350,62,164,Good Morning
+H12_en_good_morning_fwd14,H12,health,en,good_morning,fwd14,14,data/images_real/H12_en_good_morning_fwd14.jpg,247,309,62,164,Good Morning
+H12_en_good_morning_fwd18,H12,health,en,good_morning,fwd18,18,data/images_real/H12_en_good_morning_fwd18.jpg,162,202,62,164,Good Morning
+H12_en_good_morning_fwd22,H12,health,en,good_morning,fwd22,22,data/images_real/H12_en_good_morning_fwd22.jpg,106,133,62,164,Good Morning
+H12_hi_good_morning_clean,H12,health,hi,good_morning,clean,0,data/images_real/H12_hi_good_morning_clean.png,1080,1350,62,154,सुप्रभात
+H12_hi_good_morning_fwd14,H12,health,hi,good_morning,fwd14,14,data/images_real/H12_hi_good_morning_fwd14.jpg,247,309,62,154,सुप्रभात
+H12_hi_good_morning_fwd18,H12,health,hi,good_morning,fwd18,18,data/images_real/H12_hi_good_morning_fwd18.jpg,162,202,62,154,सुप्रभात
+H12_hi_good_morning_fwd22,H12,health,hi,good_morning,fwd22,22,data/images_real/H12_hi_good_morning_fwd22.jpg,106,133,62,154,सुप्रभात
+H13_en_photo_post_clean,H13,health,en,photo_post,clean,0,data/images_real/H13_en_photo_post_clean.png,1080,1350,64,170,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H13_en_photo_post_fwd14,H13,health,en,photo_post,fwd14,14,data/images_real/H13_en_photo_post_fwd14.jpg,247,309,64,170,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H13_en_photo_post_fwd18,H13,health,en,photo_post,fwd18,18,data/images_real/H13_en_photo_post_fwd18.jpg,162,202,64,170,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H13_en_photo_post_fwd22,H13,health,en,photo_post,fwd22,22,data/images_real/H13_en_photo_post_fwd22.jpg,106,133,64,170,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H13_hi_photo_post_clean,H13,health,hi,photo_post,clean,0,data/images_real/H13_hi_photo_post_clean.png,1080,1350,64,159,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H13_hi_photo_post_fwd14,H13,health,hi,photo_post,fwd14,14,data/images_real/H13_hi_photo_post_fwd14.jpg,247,309,64,159,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H13_hi_photo_post_fwd18,H13,health,hi,photo_post,fwd18,18,data/images_real/H13_hi_photo_post_fwd18.jpg,162,202,64,159,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H13_hi_photo_post_fwd22,H13,health,hi,photo_post,fwd22,22,data/images_real/H13_hi_photo_post_fwd22.jpg,106,133,64,159,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H13_en_chat_clean,H13,health,en,chat,clean,0,data/images_real/H13_en_chat_clean.png,1080,2340,42,170,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H13_en_chat_fwd14,H13,health,en,chat,fwd14,14,data/images_real/H13_en_chat_fwd14.jpg,247,536,42,170,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H13_en_chat_fwd18,H13,health,en,chat,fwd18,18,data/images_real/H13_en_chat_fwd18.jpg,162,352,42,170,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H13_en_chat_fwd22,H13,health,en,chat,fwd22,22,data/images_real/H13_en_chat_fwd22.jpg,106,230,42,170,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H13_hi_chat_clean,H13,health,hi,chat,clean,0,data/images_real/H13_hi_chat_clean.png,1080,2340,42,159,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H13_hi_chat_fwd14,H13,health,hi,chat,fwd14,14,data/images_real/H13_hi_chat_fwd14.jpg,247,536,42,159,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H13_hi_chat_fwd18,H13,health,hi,chat,fwd18,18,data/images_real/H13_hi_chat_fwd18.jpg,162,352,42,159,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H13_hi_chat_fwd22,H13,health,hi,chat,fwd22,22,data/images_real/H13_hi_chat_fwd22.jpg,106,230,42,159,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H13_en_notice_clean,H13,health,en,notice,clean,0,data/images_real/H13_en_notice_clean.png,1080,1350,72,170,NOTICE
+H13_en_notice_fwd14,H13,health,en,notice,fwd14,14,data/images_real/H13_en_notice_fwd14.jpg,247,309,72,170,NOTICE
+H13_en_notice_fwd18,H13,health,en,notice,fwd18,18,data/images_real/H13_en_notice_fwd18.jpg,162,202,72,170,NOTICE
+H13_en_notice_fwd22,H13,health,en,notice,fwd22,22,data/images_real/H13_en_notice_fwd22.jpg,106,133,72,170,NOTICE
+H13_hi_notice_clean,H13,health,hi,notice,clean,0,data/images_real/H13_hi_notice_clean.png,1080,1350,72,159,सूचना
+H13_hi_notice_fwd14,H13,health,hi,notice,fwd14,14,data/images_real/H13_hi_notice_fwd14.jpg,247,309,72,159,सूचना
+H13_hi_notice_fwd18,H13,health,hi,notice,fwd18,18,data/images_real/H13_hi_notice_fwd18.jpg,162,202,72,159,सूचना
+H13_hi_notice_fwd22,H13,health,hi,notice,fwd22,22,data/images_real/H13_hi_notice_fwd22.jpg,106,133,72,159,सूचना
+H14_en_news_card_clean,H14,health,en,news_card,clean,0,data/images_real/H14_en_news_card_clean.png,1080,1080,64,173,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H14_en_news_card_fwd14,H14,health,en,news_card,fwd14,14,data/images_real/H14_en_news_card_fwd14.jpg,247,247,64,173,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H14_en_news_card_fwd18,H14,health,en,news_card,fwd18,18,data/images_real/H14_en_news_card_fwd18.jpg,162,162,64,173,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H14_en_news_card_fwd22,H14,health,en,news_card,fwd22,22,data/images_real/H14_en_news_card_fwd22.jpg,106,106,64,173,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H14_hi_news_card_clean,H14,health,hi,news_card,clean,0,data/images_real/H14_hi_news_card_clean.png,1080,1080,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H14_hi_news_card_fwd14,H14,health,hi,news_card,fwd14,14,data/images_real/H14_hi_news_card_fwd14.jpg,247,247,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H14_hi_news_card_fwd18,H14,health,hi,news_card,fwd18,18,data/images_real/H14_hi_news_card_fwd18.jpg,162,162,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H14_hi_news_card_fwd22,H14,health,hi,news_card,fwd22,22,data/images_real/H14_hi_news_card_fwd22.jpg,106,106,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H14_en_good_morning_clean,H14,health,en,good_morning,clean,0,data/images_real/H14_en_good_morning_clean.png,1080,1350,60,173,Good Morning
+H14_en_good_morning_fwd14,H14,health,en,good_morning,fwd14,14,data/images_real/H14_en_good_morning_fwd14.jpg,247,309,60,173,Good Morning
+H14_en_good_morning_fwd18,H14,health,en,good_morning,fwd18,18,data/images_real/H14_en_good_morning_fwd18.jpg,162,202,60,173,Good Morning
+H14_en_good_morning_fwd22,H14,health,en,good_morning,fwd22,22,data/images_real/H14_en_good_morning_fwd22.jpg,106,133,60,173,Good Morning
+H14_hi_good_morning_clean,H14,health,hi,good_morning,clean,0,data/images_real/H14_hi_good_morning_clean.png,1080,1350,60,165,सुप्रभात
+H14_hi_good_morning_fwd14,H14,health,hi,good_morning,fwd14,14,data/images_real/H14_hi_good_morning_fwd14.jpg,247,309,60,165,सुप्रभात
+H14_hi_good_morning_fwd18,H14,health,hi,good_morning,fwd18,18,data/images_real/H14_hi_good_morning_fwd18.jpg,162,202,60,165,सुप्रभात
+H14_hi_good_morning_fwd22,H14,health,hi,good_morning,fwd22,22,data/images_real/H14_hi_good_morning_fwd22.jpg,106,133,60,165,सुप्रभात
+H14_en_social_post_clean,H14,health,en,social_post,clean,0,data/images_real/H14_en_social_post_clean.png,1080,1350,42,173,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H14_en_social_post_fwd14,H14,health,en,social_post,fwd14,14,data/images_real/H14_en_social_post_fwd14.jpg,247,309,42,173,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H14_en_social_post_fwd18,H14,health,en,social_post,fwd18,18,data/images_real/H14_en_social_post_fwd18.jpg,162,202,42,173,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H14_en_social_post_fwd22,H14,health,en,social_post,fwd22,22,data/images_real/H14_en_social_post_fwd22.jpg,106,133,42,173,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H14_hi_social_post_clean,H14,health,hi,social_post,clean,0,data/images_real/H14_hi_social_post_clean.png,1080,1350,42,165,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H14_hi_social_post_fwd14,H14,health,hi,social_post,fwd14,14,data/images_real/H14_hi_social_post_fwd14.jpg,247,309,42,165,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H14_hi_social_post_fwd18,H14,health,hi,social_post,fwd18,18,data/images_real/H14_hi_social_post_fwd18.jpg,162,202,42,165,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H14_hi_social_post_fwd22,H14,health,hi,social_post,fwd22,22,data/images_real/H14_hi_social_post_fwd22.jpg,106,133,42,165,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H15_en_chat_clean,H15,health,en,chat,clean,0,data/images_real/H15_en_chat_clean.png,1080,2340,42,168,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H15_en_chat_fwd14,H15,health,en,chat,fwd14,14,data/images_real/H15_en_chat_fwd14.jpg,247,536,42,168,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H15_en_chat_fwd18,H15,health,en,chat,fwd18,18,data/images_real/H15_en_chat_fwd18.jpg,162,352,42,168,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H15_en_chat_fwd22,H15,health,en,chat,fwd22,22,data/images_real/H15_en_chat_fwd22.jpg,106,230,42,168,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H15_hi_chat_clean,H15,health,hi,chat,clean,0,data/images_real/H15_hi_chat_clean.png,1080,2340,42,170,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H15_hi_chat_fwd14,H15,health,hi,chat,fwd14,14,data/images_real/H15_hi_chat_fwd14.jpg,247,536,42,170,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H15_hi_chat_fwd18,H15,health,hi,chat,fwd18,18,data/images_real/H15_hi_chat_fwd18.jpg,162,352,42,170,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H15_hi_chat_fwd22,H15,health,hi,chat,fwd22,22,data/images_real/H15_hi_chat_fwd22.jpg,106,230,42,170,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H15_en_notice_clean,H15,health,en,notice,clean,0,data/images_real/H15_en_notice_clean.png,1080,1350,72,168,NOTICE
+H15_en_notice_fwd14,H15,health,en,notice,fwd14,14,data/images_real/H15_en_notice_fwd14.jpg,247,309,72,168,NOTICE
+H15_en_notice_fwd18,H15,health,en,notice,fwd18,18,data/images_real/H15_en_notice_fwd18.jpg,162,202,72,168,NOTICE
+H15_en_notice_fwd22,H15,health,en,notice,fwd22,22,data/images_real/H15_en_notice_fwd22.jpg,106,133,72,168,NOTICE
+H15_hi_notice_clean,H15,health,hi,notice,clean,0,data/images_real/H15_hi_notice_clean.png,1080,1350,72,170,सूचना
+H15_hi_notice_fwd14,H15,health,hi,notice,fwd14,14,data/images_real/H15_hi_notice_fwd14.jpg,247,309,72,170,सूचना
+H15_hi_notice_fwd18,H15,health,hi,notice,fwd18,18,data/images_real/H15_hi_notice_fwd18.jpg,162,202,72,170,सूचना
+H15_hi_notice_fwd22,H15,health,hi,notice,fwd22,22,data/images_real/H15_hi_notice_fwd22.jpg,106,133,72,170,सूचना
+H15_en_photo_post_clean,H15,health,en,photo_post,clean,0,data/images_real/H15_en_photo_post_clean.png,1080,1350,64,168,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H15_en_photo_post_fwd14,H15,health,en,photo_post,fwd14,14,data/images_real/H15_en_photo_post_fwd14.jpg,247,309,64,168,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H15_en_photo_post_fwd18,H15,health,en,photo_post,fwd18,18,data/images_real/H15_en_photo_post_fwd18.jpg,162,202,64,168,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H15_en_photo_post_fwd22,H15,health,en,photo_post,fwd22,22,data/images_real/H15_en_photo_post_fwd22.jpg,106,133,64,168,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H15_hi_photo_post_clean,H15,health,hi,photo_post,clean,0,data/images_real/H15_hi_photo_post_clean.png,1080,1350,64,170,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H15_hi_photo_post_fwd14,H15,health,hi,photo_post,fwd14,14,data/images_real/H15_hi_photo_post_fwd14.jpg,247,309,64,170,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H15_hi_photo_post_fwd18,H15,health,hi,photo_post,fwd18,18,data/images_real/H15_hi_photo_post_fwd18.jpg,162,202,64,170,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H15_hi_photo_post_fwd22,H15,health,hi,photo_post,fwd22,22,data/images_real/H15_hi_photo_post_fwd22.jpg,106,133,64,170,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H16_en_good_morning_clean,H16,health,en,good_morning,clean,0,data/images_real/H16_en_good_morning_clean.png,1080,1350,64,161,Good Morning
+H16_en_good_morning_fwd14,H16,health,en,good_morning,fwd14,14,data/images_real/H16_en_good_morning_fwd14.jpg,247,309,64,161,Good Morning
+H16_en_good_morning_fwd18,H16,health,en,good_morning,fwd18,18,data/images_real/H16_en_good_morning_fwd18.jpg,162,202,64,161,Good Morning
+H16_en_good_morning_fwd22,H16,health,en,good_morning,fwd22,22,data/images_real/H16_en_good_morning_fwd22.jpg,106,133,64,161,Good Morning
+H16_hi_good_morning_clean,H16,health,hi,good_morning,clean,0,data/images_real/H16_hi_good_morning_clean.png,1080,1350,64,163,सुप्रभात
+H16_hi_good_morning_fwd14,H16,health,hi,good_morning,fwd14,14,data/images_real/H16_hi_good_morning_fwd14.jpg,247,309,64,163,सुप्रभात
+H16_hi_good_morning_fwd18,H16,health,hi,good_morning,fwd18,18,data/images_real/H16_hi_good_morning_fwd18.jpg,162,202,64,163,सुप्रभात
+H16_hi_good_morning_fwd22,H16,health,hi,good_morning,fwd22,22,data/images_real/H16_hi_good_morning_fwd22.jpg,106,133,64,163,सुप्रभात
+H16_en_social_post_clean,H16,health,en,social_post,clean,0,data/images_real/H16_en_social_post_clean.png,1080,1350,42,161,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H16_en_social_post_fwd14,H16,health,en,social_post,fwd14,14,data/images_real/H16_en_social_post_fwd14.jpg,247,309,42,161,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H16_en_social_post_fwd18,H16,health,en,social_post,fwd18,18,data/images_real/H16_en_social_post_fwd18.jpg,162,202,42,161,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H16_en_social_post_fwd22,H16,health,en,social_post,fwd22,22,data/images_real/H16_en_social_post_fwd22.jpg,106,133,42,161,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H16_hi_social_post_clean,H16,health,hi,social_post,clean,0,data/images_real/H16_hi_social_post_clean.png,1080,1350,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H16_hi_social_post_fwd14,H16,health,hi,social_post,fwd14,14,data/images_real/H16_hi_social_post_fwd14.jpg,247,309,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H16_hi_social_post_fwd18,H16,health,hi,social_post,fwd18,18,data/images_real/H16_hi_social_post_fwd18.jpg,162,202,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H16_hi_social_post_fwd22,H16,health,hi,social_post,fwd22,22,data/images_real/H16_hi_social_post_fwd22.jpg,106,133,42,163,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H16_en_news_card_clean,H16,health,en,news_card,clean,0,data/images_real/H16_en_news_card_clean.png,1080,1080,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H16_en_news_card_fwd14,H16,health,en,news_card,fwd14,14,data/images_real/H16_en_news_card_fwd14.jpg,247,247,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H16_en_news_card_fwd18,H16,health,en,news_card,fwd18,18,data/images_real/H16_en_news_card_fwd18.jpg,162,162,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H16_en_news_card_fwd22,H16,health,en,news_card,fwd22,22,data/images_real/H16_en_news_card_fwd22.jpg,106,106,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H16_hi_news_card_clean,H16,health,hi,news_card,clean,0,data/images_real/H16_hi_news_card_clean.png,1080,1080,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H16_hi_news_card_fwd14,H16,health,hi,news_card,fwd14,14,data/images_real/H16_hi_news_card_fwd14.jpg,247,247,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H16_hi_news_card_fwd18,H16,health,hi,news_card,fwd18,18,data/images_real/H16_hi_news_card_fwd18.jpg,162,162,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H16_hi_news_card_fwd22,H16,health,hi,news_card,fwd22,22,data/images_real/H16_hi_news_card_fwd22.jpg,106,106,64,163,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H17_en_notice_clean,H17,health,en,notice,clean,0,data/images_real/H17_en_notice_clean.png,1080,1350,72,153,NOTICE
+H17_en_notice_fwd14,H17,health,en,notice,fwd14,14,data/images_real/H17_en_notice_fwd14.jpg,247,309,72,153,NOTICE
+H17_en_notice_fwd18,H17,health,en,notice,fwd18,18,data/images_real/H17_en_notice_fwd18.jpg,162,202,72,153,NOTICE
+H17_en_notice_fwd22,H17,health,en,notice,fwd22,22,data/images_real/H17_en_notice_fwd22.jpg,106,133,72,153,NOTICE
+H17_hi_notice_clean,H17,health,hi,notice,clean,0,data/images_real/H17_hi_notice_clean.png,1080,1350,72,153,सूचना
+H17_hi_notice_fwd14,H17,health,hi,notice,fwd14,14,data/images_real/H17_hi_notice_fwd14.jpg,247,309,72,153,सूचना
+H17_hi_notice_fwd18,H17,health,hi,notice,fwd18,18,data/images_real/H17_hi_notice_fwd18.jpg,162,202,72,153,सूचना
+H17_hi_notice_fwd22,H17,health,hi,notice,fwd22,22,data/images_real/H17_hi_notice_fwd22.jpg,106,133,72,153,सूचना
+H17_en_photo_post_clean,H17,health,en,photo_post,clean,0,data/images_real/H17_en_photo_post_clean.png,1080,1350,64,153,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H17_en_photo_post_fwd14,H17,health,en,photo_post,fwd14,14,data/images_real/H17_en_photo_post_fwd14.jpg,247,309,64,153,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H17_en_photo_post_fwd18,H17,health,en,photo_post,fwd18,18,data/images_real/H17_en_photo_post_fwd18.jpg,162,202,64,153,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H17_en_photo_post_fwd22,H17,health,en,photo_post,fwd22,22,data/images_real/H17_en_photo_post_fwd22.jpg,106,133,64,153,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H17_hi_photo_post_clean,H17,health,hi,photo_post,clean,0,data/images_real/H17_hi_photo_post_clean.png,1080,1350,64,153,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H17_hi_photo_post_fwd14,H17,health,hi,photo_post,fwd14,14,data/images_real/H17_hi_photo_post_fwd14.jpg,247,309,64,153,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H17_hi_photo_post_fwd18,H17,health,hi,photo_post,fwd18,18,data/images_real/H17_hi_photo_post_fwd18.jpg,162,202,64,153,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H17_hi_photo_post_fwd22,H17,health,hi,photo_post,fwd22,22,data/images_real/H17_hi_photo_post_fwd22.jpg,106,133,64,153,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H17_en_chat_clean,H17,health,en,chat,clean,0,data/images_real/H17_en_chat_clean.png,1080,2340,42,153,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H17_en_chat_fwd14,H17,health,en,chat,fwd14,14,data/images_real/H17_en_chat_fwd14.jpg,247,536,42,153,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H17_en_chat_fwd18,H17,health,en,chat,fwd18,18,data/images_real/H17_en_chat_fwd18.jpg,162,352,42,153,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H17_en_chat_fwd22,H17,health,en,chat,fwd22,22,data/images_real/H17_en_chat_fwd22.jpg,106,230,42,153,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H17_hi_chat_clean,H17,health,hi,chat,clean,0,data/images_real/H17_hi_chat_clean.png,1080,2340,42,153,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H17_hi_chat_fwd14,H17,health,hi,chat,fwd14,14,data/images_real/H17_hi_chat_fwd14.jpg,247,536,42,153,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H17_hi_chat_fwd18,H17,health,hi,chat,fwd18,18,data/images_real/H17_hi_chat_fwd18.jpg,162,352,42,153,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H17_hi_chat_fwd22,H17,health,hi,chat,fwd22,22,data/images_real/H17_hi_chat_fwd22.jpg,106,230,42,153,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H18_en_social_post_clean,H18,health,en,social_post,clean,0,data/images_real/H18_en_social_post_clean.png,1080,1350,42,160,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H18_en_social_post_fwd14,H18,health,en,social_post,fwd14,14,data/images_real/H18_en_social_post_fwd14.jpg,247,309,42,160,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H18_en_social_post_fwd18,H18,health,en,social_post,fwd18,18,data/images_real/H18_en_social_post_fwd18.jpg,162,202,42,160,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H18_en_social_post_fwd22,H18,health,en,social_post,fwd22,22,data/images_real/H18_en_social_post_fwd22.jpg,106,133,42,160,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H18_hi_social_post_clean,H18,health,hi,social_post,clean,0,data/images_real/H18_hi_social_post_clean.png,1080,1350,42,131,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H18_hi_social_post_fwd14,H18,health,hi,social_post,fwd14,14,data/images_real/H18_hi_social_post_fwd14.jpg,247,309,42,131,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H18_hi_social_post_fwd18,H18,health,hi,social_post,fwd18,18,data/images_real/H18_hi_social_post_fwd18.jpg,162,202,42,131,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H18_hi_social_post_fwd22,H18,health,hi,social_post,fwd22,22,data/images_real/H18_hi_social_post_fwd22.jpg,106,133,42,131,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H18_en_news_card_clean,H18,health,en,news_card,clean,0,data/images_real/H18_en_news_card_clean.png,1080,1080,64,160,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H18_en_news_card_fwd14,H18,health,en,news_card,fwd14,14,data/images_real/H18_en_news_card_fwd14.jpg,247,247,64,160,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H18_en_news_card_fwd18,H18,health,en,news_card,fwd18,18,data/images_real/H18_en_news_card_fwd18.jpg,162,162,64,160,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H18_en_news_card_fwd22,H18,health,en,news_card,fwd22,22,data/images_real/H18_en_news_card_fwd22.jpg,106,106,64,160,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H18_hi_news_card_clean,H18,health,hi,news_card,clean,0,data/images_real/H18_hi_news_card_clean.png,1080,1080,64,131,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H18_hi_news_card_fwd14,H18,health,hi,news_card,fwd14,14,data/images_real/H18_hi_news_card_fwd14.jpg,247,247,64,131,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H18_hi_news_card_fwd18,H18,health,hi,news_card,fwd18,18,data/images_real/H18_hi_news_card_fwd18.jpg,162,162,64,131,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H18_hi_news_card_fwd22,H18,health,hi,news_card,fwd22,22,data/images_real/H18_hi_news_card_fwd22.jpg,106,106,64,131,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H18_en_good_morning_clean,H18,health,en,good_morning,clean,0,data/images_real/H18_en_good_morning_clean.png,1080,1350,64,160,Good Morning
+H18_en_good_morning_fwd14,H18,health,en,good_morning,fwd14,14,data/images_real/H18_en_good_morning_fwd14.jpg,247,309,64,160,Good Morning
+H18_en_good_morning_fwd18,H18,health,en,good_morning,fwd18,18,data/images_real/H18_en_good_morning_fwd18.jpg,162,202,64,160,Good Morning
+H18_en_good_morning_fwd22,H18,health,en,good_morning,fwd22,22,data/images_real/H18_en_good_morning_fwd22.jpg,106,133,64,160,Good Morning
+H18_hi_good_morning_clean,H18,health,hi,good_morning,clean,0,data/images_real/H18_hi_good_morning_clean.png,1080,1350,64,131,सुप्रभात
+H18_hi_good_morning_fwd14,H18,health,hi,good_morning,fwd14,14,data/images_real/H18_hi_good_morning_fwd14.jpg,247,309,64,131,सुप्रभात
+H18_hi_good_morning_fwd18,H18,health,hi,good_morning,fwd18,18,data/images_real/H18_hi_good_morning_fwd18.jpg,162,202,64,131,सुप्रभात
+H18_hi_good_morning_fwd22,H18,health,hi,good_morning,fwd22,22,data/images_real/H18_hi_good_morning_fwd22.jpg,106,133,64,131,सुप्रभात
+H19_en_photo_post_clean,H19,health,en,photo_post,clean,0,data/images_real/H19_en_photo_post_clean.png,1080,1350,64,160,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H19_en_photo_post_fwd14,H19,health,en,photo_post,fwd14,14,data/images_real/H19_en_photo_post_fwd14.jpg,247,309,64,160,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H19_en_photo_post_fwd18,H19,health,en,photo_post,fwd18,18,data/images_real/H19_en_photo_post_fwd18.jpg,162,202,64,160,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H19_en_photo_post_fwd22,H19,health,en,photo_post,fwd22,22,data/images_real/H19_en_photo_post_fwd22.jpg,106,133,64,160,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+H19_hi_photo_post_clean,H19,health,hi,photo_post,clean,0,data/images_real/H19_hi_photo_post_clean.png,1080,1350,64,150,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H19_hi_photo_post_fwd14,H19,health,hi,photo_post,fwd14,14,data/images_real/H19_hi_photo_post_fwd14.jpg,247,309,64,150,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H19_hi_photo_post_fwd18,H19,health,hi,photo_post,fwd18,18,data/images_real/H19_hi_photo_post_fwd18.jpg,162,202,64,150,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H19_hi_photo_post_fwd22,H19,health,hi,photo_post,fwd22,22,data/images_real/H19_hi_photo_post_fwd22.jpg,106,133,64,150,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+H19_en_chat_clean,H19,health,en,chat,clean,0,data/images_real/H19_en_chat_clean.png,1080,2340,42,160,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H19_en_chat_fwd14,H19,health,en,chat,fwd14,14,data/images_real/H19_en_chat_fwd14.jpg,247,536,42,160,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H19_en_chat_fwd18,H19,health,en,chat,fwd18,18,data/images_real/H19_en_chat_fwd18.jpg,162,352,42,160,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H19_en_chat_fwd22,H19,health,en,chat,fwd22,22,data/images_real/H19_en_chat_fwd22.jpg,106,230,42,160,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+H19_hi_chat_clean,H19,health,hi,chat,clean,0,data/images_real/H19_hi_chat_clean.png,1080,2340,42,150,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H19_hi_chat_fwd14,H19,health,hi,chat,fwd14,14,data/images_real/H19_hi_chat_fwd14.jpg,247,536,42,150,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H19_hi_chat_fwd18,H19,health,hi,chat,fwd18,18,data/images_real/H19_hi_chat_fwd18.jpg,162,352,42,150,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H19_hi_chat_fwd22,H19,health,hi,chat,fwd22,22,data/images_real/H19_hi_chat_fwd22.jpg,106,230,42,150,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+H19_en_notice_clean,H19,health,en,notice,clean,0,data/images_real/H19_en_notice_clean.png,1080,1350,72,160,NOTICE
+H19_en_notice_fwd14,H19,health,en,notice,fwd14,14,data/images_real/H19_en_notice_fwd14.jpg,247,309,72,160,NOTICE
+H19_en_notice_fwd18,H19,health,en,notice,fwd18,18,data/images_real/H19_en_notice_fwd18.jpg,162,202,72,160,NOTICE
+H19_en_notice_fwd22,H19,health,en,notice,fwd22,22,data/images_real/H19_en_notice_fwd22.jpg,106,133,72,160,NOTICE
+H19_hi_notice_clean,H19,health,hi,notice,clean,0,data/images_real/H19_hi_notice_clean.png,1080,1350,72,150,सूचना
+H19_hi_notice_fwd14,H19,health,hi,notice,fwd14,14,data/images_real/H19_hi_notice_fwd14.jpg,247,309,72,150,सूचना
+H19_hi_notice_fwd18,H19,health,hi,notice,fwd18,18,data/images_real/H19_hi_notice_fwd18.jpg,162,202,72,150,सूचना
+H19_hi_notice_fwd22,H19,health,hi,notice,fwd22,22,data/images_real/H19_hi_notice_fwd22.jpg,106,133,72,150,सूचना
+H20_en_news_card_clean,H20,health,en,news_card,clean,0,data/images_real/H20_en_news_card_clean.png,1080,1080,64,163,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H20_en_news_card_fwd14,H20,health,en,news_card,fwd14,14,data/images_real/H20_en_news_card_fwd14.jpg,247,247,64,163,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H20_en_news_card_fwd18,H20,health,en,news_card,fwd18,18,data/images_real/H20_en_news_card_fwd18.jpg,162,162,64,163,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H20_en_news_card_fwd22,H20,health,en,news_card,fwd22,22,data/images_real/H20_en_news_card_fwd22.jpg,106,106,64,163,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+H20_hi_news_card_clean,H20,health,hi,news_card,clean,0,data/images_real/H20_hi_news_card_clean.png,1080,1080,64,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H20_hi_news_card_fwd14,H20,health,hi,news_card,fwd14,14,data/images_real/H20_hi_news_card_fwd14.jpg,247,247,64,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H20_hi_news_card_fwd18,H20,health,hi,news_card,fwd18,18,data/images_real/H20_hi_news_card_fwd18.jpg,162,162,64,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H20_hi_news_card_fwd22,H20,health,hi,news_card,fwd22,22,data/images_real/H20_hi_news_card_fwd22.jpg,106,106,64,180,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+H20_en_good_morning_clean,H20,health,en,good_morning,clean,0,data/images_real/H20_en_good_morning_clean.png,1080,1350,64,163,Good Morning
+H20_en_good_morning_fwd14,H20,health,en,good_morning,fwd14,14,data/images_real/H20_en_good_morning_fwd14.jpg,247,309,64,163,Good Morning
+H20_en_good_morning_fwd18,H20,health,en,good_morning,fwd18,18,data/images_real/H20_en_good_morning_fwd18.jpg,162,202,64,163,Good Morning
+H20_en_good_morning_fwd22,H20,health,en,good_morning,fwd22,22,data/images_real/H20_en_good_morning_fwd22.jpg,106,133,64,163,Good Morning
+H20_hi_good_morning_clean,H20,health,hi,good_morning,clean,0,data/images_real/H20_hi_good_morning_clean.png,1080,1350,64,180,सुप्रभात
+H20_hi_good_morning_fwd14,H20,health,hi,good_morning,fwd14,14,data/images_real/H20_hi_good_morning_fwd14.jpg,247,309,64,180,सुप्रभात
+H20_hi_good_morning_fwd18,H20,health,hi,good_morning,fwd18,18,data/images_real/H20_hi_good_morning_fwd18.jpg,162,202,64,180,सुप्रभात
+H20_hi_good_morning_fwd22,H20,health,hi,good_morning,fwd22,22,data/images_real/H20_hi_good_morning_fwd22.jpg,106,133,64,180,सुप्रभात
+H20_en_social_post_clean,H20,health,en,social_post,clean,0,data/images_real/H20_en_social_post_clean.png,1080,1350,42,163,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H20_en_social_post_fwd14,H20,health,en,social_post,fwd14,14,data/images_real/H20_en_social_post_fwd14.jpg,247,309,42,163,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H20_en_social_post_fwd18,H20,health,en,social_post,fwd18,18,data/images_real/H20_en_social_post_fwd18.jpg,162,202,42,163,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H20_en_social_post_fwd22,H20,health,en,social_post,fwd22,22,data/images_real/H20_en_social_post_fwd22.jpg,106,133,42,163,Health Tips Daily | @healthtips_daily | 2h | 12K | 4.3K | 892
+H20_hi_social_post_clean,H20,health,hi,social_post,clean,0,data/images_real/H20_hi_social_post_clean.png,1080,1350,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H20_hi_social_post_fwd14,H20,health,hi,social_post,fwd14,14,data/images_real/H20_hi_social_post_fwd14.jpg,247,309,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H20_hi_social_post_fwd18,H20,health,hi,social_post,fwd18,18,data/images_real/H20_hi_social_post_fwd18.jpg,162,202,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+H20_hi_social_post_fwd22,H20,health,hi,social_post,fwd22,22,data/images_real/H20_hi_social_post_fwd22.jpg,106,133,42,180,हेल्थ टिप्स डेली | @healthtips_daily | 2 घंटे | 12K | 4.3K | 892
+M01_en_chat_clean,M01,money,en,chat,clean,0,data/images_real/M01_en_chat_clean.png,1080,2340,42,163,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M01_en_chat_fwd14,M01,money,en,chat,fwd14,14,data/images_real/M01_en_chat_fwd14.jpg,247,536,42,163,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M01_en_chat_fwd18,M01,money,en,chat,fwd18,18,data/images_real/M01_en_chat_fwd18.jpg,162,352,42,163,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M01_en_chat_fwd22,M01,money,en,chat,fwd22,22,data/images_real/M01_en_chat_fwd22.jpg,106,230,42,163,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M01_hi_chat_clean,M01,money,hi,chat,clean,0,data/images_real/M01_hi_chat_clean.png,1080,2340,42,155,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M01_hi_chat_fwd14,M01,money,hi,chat,fwd14,14,data/images_real/M01_hi_chat_fwd14.jpg,247,536,42,155,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M01_hi_chat_fwd18,M01,money,hi,chat,fwd18,18,data/images_real/M01_hi_chat_fwd18.jpg,162,352,42,155,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M01_hi_chat_fwd22,M01,money,hi,chat,fwd22,22,data/images_real/M01_hi_chat_fwd22.jpg,106,230,42,155,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M01_en_notice_clean,M01,money,en,notice,clean,0,data/images_real/M01_en_notice_clean.png,1080,1350,72,163,NOTICE
+M01_en_notice_fwd14,M01,money,en,notice,fwd14,14,data/images_real/M01_en_notice_fwd14.jpg,247,309,72,163,NOTICE
+M01_en_notice_fwd18,M01,money,en,notice,fwd18,18,data/images_real/M01_en_notice_fwd18.jpg,162,202,72,163,NOTICE
+M01_en_notice_fwd22,M01,money,en,notice,fwd22,22,data/images_real/M01_en_notice_fwd22.jpg,106,133,72,163,NOTICE
+M01_hi_notice_clean,M01,money,hi,notice,clean,0,data/images_real/M01_hi_notice_clean.png,1080,1350,72,155,सूचना
+M01_hi_notice_fwd14,M01,money,hi,notice,fwd14,14,data/images_real/M01_hi_notice_fwd14.jpg,247,309,72,155,सूचना
+M01_hi_notice_fwd18,M01,money,hi,notice,fwd18,18,data/images_real/M01_hi_notice_fwd18.jpg,162,202,72,155,सूचना
+M01_hi_notice_fwd22,M01,money,hi,notice,fwd22,22,data/images_real/M01_hi_notice_fwd22.jpg,106,133,72,155,सूचना
+M01_en_photo_post_clean,M01,money,en,photo_post,clean,0,data/images_real/M01_en_photo_post_clean.png,1080,1350,64,163,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M01_en_photo_post_fwd14,M01,money,en,photo_post,fwd14,14,data/images_real/M01_en_photo_post_fwd14.jpg,247,309,64,163,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M01_en_photo_post_fwd18,M01,money,en,photo_post,fwd18,18,data/images_real/M01_en_photo_post_fwd18.jpg,162,202,64,163,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M01_en_photo_post_fwd22,M01,money,en,photo_post,fwd22,22,data/images_real/M01_en_photo_post_fwd22.jpg,106,133,64,163,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M01_hi_photo_post_clean,M01,money,hi,photo_post,clean,0,data/images_real/M01_hi_photo_post_clean.png,1080,1350,64,155,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M01_hi_photo_post_fwd14,M01,money,hi,photo_post,fwd14,14,data/images_real/M01_hi_photo_post_fwd14.jpg,247,309,64,155,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M01_hi_photo_post_fwd18,M01,money,hi,photo_post,fwd18,18,data/images_real/M01_hi_photo_post_fwd18.jpg,162,202,64,155,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M01_hi_photo_post_fwd22,M01,money,hi,photo_post,fwd22,22,data/images_real/M01_hi_photo_post_fwd22.jpg,106,133,64,155,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M02_en_good_morning_clean,M02,money,en,good_morning,clean,0,data/images_real/M02_en_good_morning_clean.png,1080,1350,60,168,Good Morning
+M02_en_good_morning_fwd14,M02,money,en,good_morning,fwd14,14,data/images_real/M02_en_good_morning_fwd14.jpg,247,309,60,168,Good Morning
+M02_en_good_morning_fwd18,M02,money,en,good_morning,fwd18,18,data/images_real/M02_en_good_morning_fwd18.jpg,162,202,60,168,Good Morning
+M02_en_good_morning_fwd22,M02,money,en,good_morning,fwd22,22,data/images_real/M02_en_good_morning_fwd22.jpg,106,133,60,168,Good Morning
+M02_hi_good_morning_clean,M02,money,hi,good_morning,clean,0,data/images_real/M02_hi_good_morning_clean.png,1080,1350,60,165,सुप्रभात
+M02_hi_good_morning_fwd14,M02,money,hi,good_morning,fwd14,14,data/images_real/M02_hi_good_morning_fwd14.jpg,247,309,60,165,सुप्रभात
+M02_hi_good_morning_fwd18,M02,money,hi,good_morning,fwd18,18,data/images_real/M02_hi_good_morning_fwd18.jpg,162,202,60,165,सुप्रभात
+M02_hi_good_morning_fwd22,M02,money,hi,good_morning,fwd22,22,data/images_real/M02_hi_good_morning_fwd22.jpg,106,133,60,165,सुप्रभात
+M02_en_social_post_clean,M02,money,en,social_post,clean,0,data/images_real/M02_en_social_post_clean.png,1080,1350,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M02_en_social_post_fwd14,M02,money,en,social_post,fwd14,14,data/images_real/M02_en_social_post_fwd14.jpg,247,309,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M02_en_social_post_fwd18,M02,money,en,social_post,fwd18,18,data/images_real/M02_en_social_post_fwd18.jpg,162,202,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M02_en_social_post_fwd22,M02,money,en,social_post,fwd22,22,data/images_real/M02_en_social_post_fwd22.jpg,106,133,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M02_hi_social_post_clean,M02,money,hi,social_post,clean,0,data/images_real/M02_hi_social_post_clean.png,1080,1350,42,165,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M02_hi_social_post_fwd14,M02,money,hi,social_post,fwd14,14,data/images_real/M02_hi_social_post_fwd14.jpg,247,309,42,165,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M02_hi_social_post_fwd18,M02,money,hi,social_post,fwd18,18,data/images_real/M02_hi_social_post_fwd18.jpg,162,202,42,165,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M02_hi_social_post_fwd22,M02,money,hi,social_post,fwd22,22,data/images_real/M02_hi_social_post_fwd22.jpg,106,133,42,165,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M02_en_news_card_clean,M02,money,en,news_card,clean,0,data/images_real/M02_en_news_card_clean.png,1080,1080,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M02_en_news_card_fwd14,M02,money,en,news_card,fwd14,14,data/images_real/M02_en_news_card_fwd14.jpg,247,247,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M02_en_news_card_fwd18,M02,money,en,news_card,fwd18,18,data/images_real/M02_en_news_card_fwd18.jpg,162,162,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M02_en_news_card_fwd22,M02,money,en,news_card,fwd22,22,data/images_real/M02_en_news_card_fwd22.jpg,106,106,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M02_hi_news_card_clean,M02,money,hi,news_card,clean,0,data/images_real/M02_hi_news_card_clean.png,1080,1080,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M02_hi_news_card_fwd14,M02,money,hi,news_card,fwd14,14,data/images_real/M02_hi_news_card_fwd14.jpg,247,247,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M02_hi_news_card_fwd18,M02,money,hi,news_card,fwd18,18,data/images_real/M02_hi_news_card_fwd18.jpg,162,162,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M02_hi_news_card_fwd22,M02,money,hi,news_card,fwd22,22,data/images_real/M02_hi_news_card_fwd22.jpg,106,106,64,165,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M03_en_notice_clean,M03,money,en,notice,clean,0,data/images_real/M03_en_notice_clean.png,1080,1350,72,189,NOTICE
+M03_en_notice_fwd14,M03,money,en,notice,fwd14,14,data/images_real/M03_en_notice_fwd14.jpg,247,309,72,189,NOTICE
+M03_en_notice_fwd18,M03,money,en,notice,fwd18,18,data/images_real/M03_en_notice_fwd18.jpg,162,202,72,189,NOTICE
+M03_en_notice_fwd22,M03,money,en,notice,fwd22,22,data/images_real/M03_en_notice_fwd22.jpg,106,133,72,189,NOTICE
+M03_hi_notice_clean,M03,money,hi,notice,clean,0,data/images_real/M03_hi_notice_clean.png,1080,1350,72,156,सूचना
+M03_hi_notice_fwd14,M03,money,hi,notice,fwd14,14,data/images_real/M03_hi_notice_fwd14.jpg,247,309,72,156,सूचना
+M03_hi_notice_fwd18,M03,money,hi,notice,fwd18,18,data/images_real/M03_hi_notice_fwd18.jpg,162,202,72,156,सूचना
+M03_hi_notice_fwd22,M03,money,hi,notice,fwd22,22,data/images_real/M03_hi_notice_fwd22.jpg,106,133,72,156,सूचना
+M03_en_photo_post_clean,M03,money,en,photo_post,clean,0,data/images_real/M03_en_photo_post_clean.png,1080,1350,60,189,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M03_en_photo_post_fwd14,M03,money,en,photo_post,fwd14,14,data/images_real/M03_en_photo_post_fwd14.jpg,247,309,60,189,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M03_en_photo_post_fwd18,M03,money,en,photo_post,fwd18,18,data/images_real/M03_en_photo_post_fwd18.jpg,162,202,60,189,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M03_en_photo_post_fwd22,M03,money,en,photo_post,fwd22,22,data/images_real/M03_en_photo_post_fwd22.jpg,106,133,60,189,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M03_hi_photo_post_clean,M03,money,hi,photo_post,clean,0,data/images_real/M03_hi_photo_post_clean.png,1080,1350,60,156,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M03_hi_photo_post_fwd14,M03,money,hi,photo_post,fwd14,14,data/images_real/M03_hi_photo_post_fwd14.jpg,247,309,60,156,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M03_hi_photo_post_fwd18,M03,money,hi,photo_post,fwd18,18,data/images_real/M03_hi_photo_post_fwd18.jpg,162,202,60,156,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M03_hi_photo_post_fwd22,M03,money,hi,photo_post,fwd22,22,data/images_real/M03_hi_photo_post_fwd22.jpg,106,133,60,156,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M03_en_chat_clean,M03,money,en,chat,clean,0,data/images_real/M03_en_chat_clean.png,1080,2340,42,189,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M03_en_chat_fwd14,M03,money,en,chat,fwd14,14,data/images_real/M03_en_chat_fwd14.jpg,247,536,42,189,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M03_en_chat_fwd18,M03,money,en,chat,fwd18,18,data/images_real/M03_en_chat_fwd18.jpg,162,352,42,189,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M03_en_chat_fwd22,M03,money,en,chat,fwd22,22,data/images_real/M03_en_chat_fwd22.jpg,106,230,42,189,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M03_hi_chat_clean,M03,money,hi,chat,clean,0,data/images_real/M03_hi_chat_clean.png,1080,2340,42,156,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M03_hi_chat_fwd14,M03,money,hi,chat,fwd14,14,data/images_real/M03_hi_chat_fwd14.jpg,247,536,42,156,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M03_hi_chat_fwd18,M03,money,hi,chat,fwd18,18,data/images_real/M03_hi_chat_fwd18.jpg,162,352,42,156,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M03_hi_chat_fwd22,M03,money,hi,chat,fwd22,22,data/images_real/M03_hi_chat_fwd22.jpg,106,230,42,156,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M04_en_social_post_clean,M04,money,en,social_post,clean,0,data/images_real/M04_en_social_post_clean.png,1080,1350,42,161,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M04_en_social_post_fwd14,M04,money,en,social_post,fwd14,14,data/images_real/M04_en_social_post_fwd14.jpg,247,309,42,161,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M04_en_social_post_fwd18,M04,money,en,social_post,fwd18,18,data/images_real/M04_en_social_post_fwd18.jpg,162,202,42,161,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M04_en_social_post_fwd22,M04,money,en,social_post,fwd22,22,data/images_real/M04_en_social_post_fwd22.jpg,106,133,42,161,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M04_hi_social_post_clean,M04,money,hi,social_post,clean,0,data/images_real/M04_hi_social_post_clean.png,1080,1350,42,174,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M04_hi_social_post_fwd14,M04,money,hi,social_post,fwd14,14,data/images_real/M04_hi_social_post_fwd14.jpg,247,309,42,174,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M04_hi_social_post_fwd18,M04,money,hi,social_post,fwd18,18,data/images_real/M04_hi_social_post_fwd18.jpg,162,202,42,174,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M04_hi_social_post_fwd22,M04,money,hi,social_post,fwd22,22,data/images_real/M04_hi_social_post_fwd22.jpg,106,133,42,174,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M04_en_news_card_clean,M04,money,en,news_card,clean,0,data/images_real/M04_en_news_card_clean.png,1080,1080,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M04_en_news_card_fwd14,M04,money,en,news_card,fwd14,14,data/images_real/M04_en_news_card_fwd14.jpg,247,247,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M04_en_news_card_fwd18,M04,money,en,news_card,fwd18,18,data/images_real/M04_en_news_card_fwd18.jpg,162,162,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M04_en_news_card_fwd22,M04,money,en,news_card,fwd22,22,data/images_real/M04_en_news_card_fwd22.jpg,106,106,64,161,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M04_hi_news_card_clean,M04,money,hi,news_card,clean,0,data/images_real/M04_hi_news_card_clean.png,1080,1080,64,174,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M04_hi_news_card_fwd14,M04,money,hi,news_card,fwd14,14,data/images_real/M04_hi_news_card_fwd14.jpg,247,247,64,174,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M04_hi_news_card_fwd18,M04,money,hi,news_card,fwd18,18,data/images_real/M04_hi_news_card_fwd18.jpg,162,162,64,174,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M04_hi_news_card_fwd22,M04,money,hi,news_card,fwd22,22,data/images_real/M04_hi_news_card_fwd22.jpg,106,106,64,174,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M04_en_good_morning_clean,M04,money,en,good_morning,clean,0,data/images_real/M04_en_good_morning_clean.png,1080,1350,64,161,Good Morning
+M04_en_good_morning_fwd14,M04,money,en,good_morning,fwd14,14,data/images_real/M04_en_good_morning_fwd14.jpg,247,309,64,161,Good Morning
+M04_en_good_morning_fwd18,M04,money,en,good_morning,fwd18,18,data/images_real/M04_en_good_morning_fwd18.jpg,162,202,64,161,Good Morning
+M04_en_good_morning_fwd22,M04,money,en,good_morning,fwd22,22,data/images_real/M04_en_good_morning_fwd22.jpg,106,133,64,161,Good Morning
+M04_hi_good_morning_clean,M04,money,hi,good_morning,clean,0,data/images_real/M04_hi_good_morning_clean.png,1080,1350,64,174,सुप्रभात
+M04_hi_good_morning_fwd14,M04,money,hi,good_morning,fwd14,14,data/images_real/M04_hi_good_morning_fwd14.jpg,247,309,64,174,सुप्रभात
+M04_hi_good_morning_fwd18,M04,money,hi,good_morning,fwd18,18,data/images_real/M04_hi_good_morning_fwd18.jpg,162,202,64,174,सुप्रभात
+M04_hi_good_morning_fwd22,M04,money,hi,good_morning,fwd22,22,data/images_real/M04_hi_good_morning_fwd22.jpg,106,133,64,174,सुप्रभात
+M05_en_photo_post_clean,M05,money,en,photo_post,clean,0,data/images_real/M05_en_photo_post_clean.png,1080,1350,60,158,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M05_en_photo_post_fwd14,M05,money,en,photo_post,fwd14,14,data/images_real/M05_en_photo_post_fwd14.jpg,247,309,60,158,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M05_en_photo_post_fwd18,M05,money,en,photo_post,fwd18,18,data/images_real/M05_en_photo_post_fwd18.jpg,162,202,60,158,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M05_en_photo_post_fwd22,M05,money,en,photo_post,fwd22,22,data/images_real/M05_en_photo_post_fwd22.jpg,106,133,60,158,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M05_hi_photo_post_clean,M05,money,hi,photo_post,clean,0,data/images_real/M05_hi_photo_post_clean.png,1080,1350,60,132,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M05_hi_photo_post_fwd14,M05,money,hi,photo_post,fwd14,14,data/images_real/M05_hi_photo_post_fwd14.jpg,247,309,60,132,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M05_hi_photo_post_fwd18,M05,money,hi,photo_post,fwd18,18,data/images_real/M05_hi_photo_post_fwd18.jpg,162,202,60,132,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M05_hi_photo_post_fwd22,M05,money,hi,photo_post,fwd22,22,data/images_real/M05_hi_photo_post_fwd22.jpg,106,133,60,132,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M05_en_chat_clean,M05,money,en,chat,clean,0,data/images_real/M05_en_chat_clean.png,1080,2340,42,158,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M05_en_chat_fwd14,M05,money,en,chat,fwd14,14,data/images_real/M05_en_chat_fwd14.jpg,247,536,42,158,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M05_en_chat_fwd18,M05,money,en,chat,fwd18,18,data/images_real/M05_en_chat_fwd18.jpg,162,352,42,158,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M05_en_chat_fwd22,M05,money,en,chat,fwd22,22,data/images_real/M05_en_chat_fwd22.jpg,106,230,42,158,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M05_hi_chat_clean,M05,money,hi,chat,clean,0,data/images_real/M05_hi_chat_clean.png,1080,2340,42,132,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M05_hi_chat_fwd14,M05,money,hi,chat,fwd14,14,data/images_real/M05_hi_chat_fwd14.jpg,247,536,42,132,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M05_hi_chat_fwd18,M05,money,hi,chat,fwd18,18,data/images_real/M05_hi_chat_fwd18.jpg,162,352,42,132,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M05_hi_chat_fwd22,M05,money,hi,chat,fwd22,22,data/images_real/M05_hi_chat_fwd22.jpg,106,230,42,132,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M05_en_notice_clean,M05,money,en,notice,clean,0,data/images_real/M05_en_notice_clean.png,1080,1350,72,158,NOTICE
+M05_en_notice_fwd14,M05,money,en,notice,fwd14,14,data/images_real/M05_en_notice_fwd14.jpg,247,309,72,158,NOTICE
+M05_en_notice_fwd18,M05,money,en,notice,fwd18,18,data/images_real/M05_en_notice_fwd18.jpg,162,202,72,158,NOTICE
+M05_en_notice_fwd22,M05,money,en,notice,fwd22,22,data/images_real/M05_en_notice_fwd22.jpg,106,133,72,158,NOTICE
+M05_hi_notice_clean,M05,money,hi,notice,clean,0,data/images_real/M05_hi_notice_clean.png,1080,1350,72,132,सूचना
+M05_hi_notice_fwd14,M05,money,hi,notice,fwd14,14,data/images_real/M05_hi_notice_fwd14.jpg,247,309,72,132,सूचना
+M05_hi_notice_fwd18,M05,money,hi,notice,fwd18,18,data/images_real/M05_hi_notice_fwd18.jpg,162,202,72,132,सूचना
+M05_hi_notice_fwd22,M05,money,hi,notice,fwd22,22,data/images_real/M05_hi_notice_fwd22.jpg,106,133,72,132,सूचना
+M06_en_news_card_clean,M06,money,en,news_card,clean,0,data/images_real/M06_en_news_card_clean.png,1080,1080,64,186,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M06_en_news_card_fwd14,M06,money,en,news_card,fwd14,14,data/images_real/M06_en_news_card_fwd14.jpg,247,247,64,186,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M06_en_news_card_fwd18,M06,money,en,news_card,fwd18,18,data/images_real/M06_en_news_card_fwd18.jpg,162,162,64,186,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M06_en_news_card_fwd22,M06,money,en,news_card,fwd22,22,data/images_real/M06_en_news_card_fwd22.jpg,106,106,64,186,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M06_hi_news_card_clean,M06,money,hi,news_card,clean,0,data/images_real/M06_hi_news_card_clean.png,1080,1080,64,166,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M06_hi_news_card_fwd14,M06,money,hi,news_card,fwd14,14,data/images_real/M06_hi_news_card_fwd14.jpg,247,247,64,166,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M06_hi_news_card_fwd18,M06,money,hi,news_card,fwd18,18,data/images_real/M06_hi_news_card_fwd18.jpg,162,162,64,166,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M06_hi_news_card_fwd22,M06,money,hi,news_card,fwd22,22,data/images_real/M06_hi_news_card_fwd22.jpg,106,106,64,166,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M06_en_good_morning_clean,M06,money,en,good_morning,clean,0,data/images_real/M06_en_good_morning_clean.png,1080,1350,62,186,Good Morning
+M06_en_good_morning_fwd14,M06,money,en,good_morning,fwd14,14,data/images_real/M06_en_good_morning_fwd14.jpg,247,309,62,186,Good Morning
+M06_en_good_morning_fwd18,M06,money,en,good_morning,fwd18,18,data/images_real/M06_en_good_morning_fwd18.jpg,162,202,62,186,Good Morning
+M06_en_good_morning_fwd22,M06,money,en,good_morning,fwd22,22,data/images_real/M06_en_good_morning_fwd22.jpg,106,133,62,186,Good Morning
+M06_hi_good_morning_clean,M06,money,hi,good_morning,clean,0,data/images_real/M06_hi_good_morning_clean.png,1080,1350,62,166,सुप्रभात
+M06_hi_good_morning_fwd14,M06,money,hi,good_morning,fwd14,14,data/images_real/M06_hi_good_morning_fwd14.jpg,247,309,62,166,सुप्रभात
+M06_hi_good_morning_fwd18,M06,money,hi,good_morning,fwd18,18,data/images_real/M06_hi_good_morning_fwd18.jpg,162,202,62,166,सुप्रभात
+M06_hi_good_morning_fwd22,M06,money,hi,good_morning,fwd22,22,data/images_real/M06_hi_good_morning_fwd22.jpg,106,133,62,166,सुप्रभात
+M06_en_social_post_clean,M06,money,en,social_post,clean,0,data/images_real/M06_en_social_post_clean.png,1080,1350,42,186,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M06_en_social_post_fwd14,M06,money,en,social_post,fwd14,14,data/images_real/M06_en_social_post_fwd14.jpg,247,309,42,186,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M06_en_social_post_fwd18,M06,money,en,social_post,fwd18,18,data/images_real/M06_en_social_post_fwd18.jpg,162,202,42,186,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M06_en_social_post_fwd22,M06,money,en,social_post,fwd22,22,data/images_real/M06_en_social_post_fwd22.jpg,106,133,42,186,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M06_hi_social_post_clean,M06,money,hi,social_post,clean,0,data/images_real/M06_hi_social_post_clean.png,1080,1350,42,166,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M06_hi_social_post_fwd14,M06,money,hi,social_post,fwd14,14,data/images_real/M06_hi_social_post_fwd14.jpg,247,309,42,166,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M06_hi_social_post_fwd18,M06,money,hi,social_post,fwd18,18,data/images_real/M06_hi_social_post_fwd18.jpg,162,202,42,166,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M06_hi_social_post_fwd22,M06,money,hi,social_post,fwd22,22,data/images_real/M06_hi_social_post_fwd22.jpg,106,133,42,166,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M07_en_chat_clean,M07,money,en,chat,clean,0,data/images_real/M07_en_chat_clean.png,1080,2340,42,178,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M07_en_chat_fwd14,M07,money,en,chat,fwd14,14,data/images_real/M07_en_chat_fwd14.jpg,247,536,42,178,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M07_en_chat_fwd18,M07,money,en,chat,fwd18,18,data/images_real/M07_en_chat_fwd18.jpg,162,352,42,178,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M07_en_chat_fwd22,M07,money,en,chat,fwd22,22,data/images_real/M07_en_chat_fwd22.jpg,106,230,42,178,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M07_hi_chat_clean,M07,money,hi,chat,clean,0,data/images_real/M07_hi_chat_clean.png,1080,2340,42,154,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M07_hi_chat_fwd14,M07,money,hi,chat,fwd14,14,data/images_real/M07_hi_chat_fwd14.jpg,247,536,42,154,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M07_hi_chat_fwd18,M07,money,hi,chat,fwd18,18,data/images_real/M07_hi_chat_fwd18.jpg,162,352,42,154,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M07_hi_chat_fwd22,M07,money,hi,chat,fwd22,22,data/images_real/M07_hi_chat_fwd22.jpg,106,230,42,154,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M07_en_notice_clean,M07,money,en,notice,clean,0,data/images_real/M07_en_notice_clean.png,1080,1350,72,178,NOTICE
+M07_en_notice_fwd14,M07,money,en,notice,fwd14,14,data/images_real/M07_en_notice_fwd14.jpg,247,309,72,178,NOTICE
+M07_en_notice_fwd18,M07,money,en,notice,fwd18,18,data/images_real/M07_en_notice_fwd18.jpg,162,202,72,178,NOTICE
+M07_en_notice_fwd22,M07,money,en,notice,fwd22,22,data/images_real/M07_en_notice_fwd22.jpg,106,133,72,178,NOTICE
+M07_hi_notice_clean,M07,money,hi,notice,clean,0,data/images_real/M07_hi_notice_clean.png,1080,1350,72,154,सूचना
+M07_hi_notice_fwd14,M07,money,hi,notice,fwd14,14,data/images_real/M07_hi_notice_fwd14.jpg,247,309,72,154,सूचना
+M07_hi_notice_fwd18,M07,money,hi,notice,fwd18,18,data/images_real/M07_hi_notice_fwd18.jpg,162,202,72,154,सूचना
+M07_hi_notice_fwd22,M07,money,hi,notice,fwd22,22,data/images_real/M07_hi_notice_fwd22.jpg,106,133,72,154,सूचना
+M07_en_photo_post_clean,M07,money,en,photo_post,clean,0,data/images_real/M07_en_photo_post_clean.png,1080,1350,64,178,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M07_en_photo_post_fwd14,M07,money,en,photo_post,fwd14,14,data/images_real/M07_en_photo_post_fwd14.jpg,247,309,64,178,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M07_en_photo_post_fwd18,M07,money,en,photo_post,fwd18,18,data/images_real/M07_en_photo_post_fwd18.jpg,162,202,64,178,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M07_en_photo_post_fwd22,M07,money,en,photo_post,fwd22,22,data/images_real/M07_en_photo_post_fwd22.jpg,106,133,64,178,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M07_hi_photo_post_clean,M07,money,hi,photo_post,clean,0,data/images_real/M07_hi_photo_post_clean.png,1080,1350,64,154,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M07_hi_photo_post_fwd14,M07,money,hi,photo_post,fwd14,14,data/images_real/M07_hi_photo_post_fwd14.jpg,247,309,64,154,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M07_hi_photo_post_fwd18,M07,money,hi,photo_post,fwd18,18,data/images_real/M07_hi_photo_post_fwd18.jpg,162,202,64,154,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M07_hi_photo_post_fwd22,M07,money,hi,photo_post,fwd22,22,data/images_real/M07_hi_photo_post_fwd22.jpg,106,133,64,154,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M08_en_good_morning_clean,M08,money,en,good_morning,clean,0,data/images_real/M08_en_good_morning_clean.png,1080,1350,60,178,Good Morning
+M08_en_good_morning_fwd14,M08,money,en,good_morning,fwd14,14,data/images_real/M08_en_good_morning_fwd14.jpg,247,309,60,178,Good Morning
+M08_en_good_morning_fwd18,M08,money,en,good_morning,fwd18,18,data/images_real/M08_en_good_morning_fwd18.jpg,162,202,60,178,Good Morning
+M08_en_good_morning_fwd22,M08,money,en,good_morning,fwd22,22,data/images_real/M08_en_good_morning_fwd22.jpg,106,133,60,178,Good Morning
+M08_hi_good_morning_clean,M08,money,hi,good_morning,clean,0,data/images_real/M08_hi_good_morning_clean.png,1080,1350,60,177,सुप्रभात
+M08_hi_good_morning_fwd14,M08,money,hi,good_morning,fwd14,14,data/images_real/M08_hi_good_morning_fwd14.jpg,247,309,60,177,सुप्रभात
+M08_hi_good_morning_fwd18,M08,money,hi,good_morning,fwd18,18,data/images_real/M08_hi_good_morning_fwd18.jpg,162,202,60,177,सुप्रभात
+M08_hi_good_morning_fwd22,M08,money,hi,good_morning,fwd22,22,data/images_real/M08_hi_good_morning_fwd22.jpg,106,133,60,177,सुप्रभात
+M08_en_social_post_clean,M08,money,en,social_post,clean,0,data/images_real/M08_en_social_post_clean.png,1080,1350,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M08_en_social_post_fwd14,M08,money,en,social_post,fwd14,14,data/images_real/M08_en_social_post_fwd14.jpg,247,309,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M08_en_social_post_fwd18,M08,money,en,social_post,fwd18,18,data/images_real/M08_en_social_post_fwd18.jpg,162,202,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M08_en_social_post_fwd22,M08,money,en,social_post,fwd22,22,data/images_real/M08_en_social_post_fwd22.jpg,106,133,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M08_hi_social_post_clean,M08,money,hi,social_post,clean,0,data/images_real/M08_hi_social_post_clean.png,1080,1350,42,177,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M08_hi_social_post_fwd14,M08,money,hi,social_post,fwd14,14,data/images_real/M08_hi_social_post_fwd14.jpg,247,309,42,177,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M08_hi_social_post_fwd18,M08,money,hi,social_post,fwd18,18,data/images_real/M08_hi_social_post_fwd18.jpg,162,202,42,177,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M08_hi_social_post_fwd22,M08,money,hi,social_post,fwd22,22,data/images_real/M08_hi_social_post_fwd22.jpg,106,133,42,177,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M08_en_news_card_clean,M08,money,en,news_card,clean,0,data/images_real/M08_en_news_card_clean.png,1080,1080,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M08_en_news_card_fwd14,M08,money,en,news_card,fwd14,14,data/images_real/M08_en_news_card_fwd14.jpg,247,247,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M08_en_news_card_fwd18,M08,money,en,news_card,fwd18,18,data/images_real/M08_en_news_card_fwd18.jpg,162,162,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M08_en_news_card_fwd22,M08,money,en,news_card,fwd22,22,data/images_real/M08_en_news_card_fwd22.jpg,106,106,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M08_hi_news_card_clean,M08,money,hi,news_card,clean,0,data/images_real/M08_hi_news_card_clean.png,1080,1080,64,177,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M08_hi_news_card_fwd14,M08,money,hi,news_card,fwd14,14,data/images_real/M08_hi_news_card_fwd14.jpg,247,247,64,177,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M08_hi_news_card_fwd18,M08,money,hi,news_card,fwd18,18,data/images_real/M08_hi_news_card_fwd18.jpg,162,162,64,177,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M08_hi_news_card_fwd22,M08,money,hi,news_card,fwd22,22,data/images_real/M08_hi_news_card_fwd22.jpg,106,106,64,177,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M09_en_notice_clean,M09,money,en,notice,clean,0,data/images_real/M09_en_notice_clean.png,1080,1350,72,172,NOTICE
+M09_en_notice_fwd14,M09,money,en,notice,fwd14,14,data/images_real/M09_en_notice_fwd14.jpg,247,309,72,172,NOTICE
+M09_en_notice_fwd18,M09,money,en,notice,fwd18,18,data/images_real/M09_en_notice_fwd18.jpg,162,202,72,172,NOTICE
+M09_en_notice_fwd22,M09,money,en,notice,fwd22,22,data/images_real/M09_en_notice_fwd22.jpg,106,133,72,172,NOTICE
+M09_hi_notice_clean,M09,money,hi,notice,clean,0,data/images_real/M09_hi_notice_clean.png,1080,1350,72,169,सूचना
+M09_hi_notice_fwd14,M09,money,hi,notice,fwd14,14,data/images_real/M09_hi_notice_fwd14.jpg,247,309,72,169,सूचना
+M09_hi_notice_fwd18,M09,money,hi,notice,fwd18,18,data/images_real/M09_hi_notice_fwd18.jpg,162,202,72,169,सूचना
+M09_hi_notice_fwd22,M09,money,hi,notice,fwd22,22,data/images_real/M09_hi_notice_fwd22.jpg,106,133,72,169,सूचना
+M09_en_photo_post_clean,M09,money,en,photo_post,clean,0,data/images_real/M09_en_photo_post_clean.png,1080,1350,64,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M09_en_photo_post_fwd14,M09,money,en,photo_post,fwd14,14,data/images_real/M09_en_photo_post_fwd14.jpg,247,309,64,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M09_en_photo_post_fwd18,M09,money,en,photo_post,fwd18,18,data/images_real/M09_en_photo_post_fwd18.jpg,162,202,64,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M09_en_photo_post_fwd22,M09,money,en,photo_post,fwd22,22,data/images_real/M09_en_photo_post_fwd22.jpg,106,133,64,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M09_hi_photo_post_clean,M09,money,hi,photo_post,clean,0,data/images_real/M09_hi_photo_post_clean.png,1080,1350,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M09_hi_photo_post_fwd14,M09,money,hi,photo_post,fwd14,14,data/images_real/M09_hi_photo_post_fwd14.jpg,247,309,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M09_hi_photo_post_fwd18,M09,money,hi,photo_post,fwd18,18,data/images_real/M09_hi_photo_post_fwd18.jpg,162,202,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M09_hi_photo_post_fwd22,M09,money,hi,photo_post,fwd22,22,data/images_real/M09_hi_photo_post_fwd22.jpg,106,133,64,169,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M09_en_chat_clean,M09,money,en,chat,clean,0,data/images_real/M09_en_chat_clean.png,1080,2340,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M09_en_chat_fwd14,M09,money,en,chat,fwd14,14,data/images_real/M09_en_chat_fwd14.jpg,247,536,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M09_en_chat_fwd18,M09,money,en,chat,fwd18,18,data/images_real/M09_en_chat_fwd18.jpg,162,352,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M09_en_chat_fwd22,M09,money,en,chat,fwd22,22,data/images_real/M09_en_chat_fwd22.jpg,106,230,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M09_hi_chat_clean,M09,money,hi,chat,clean,0,data/images_real/M09_hi_chat_clean.png,1080,2340,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M09_hi_chat_fwd14,M09,money,hi,chat,fwd14,14,data/images_real/M09_hi_chat_fwd14.jpg,247,536,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M09_hi_chat_fwd18,M09,money,hi,chat,fwd18,18,data/images_real/M09_hi_chat_fwd18.jpg,162,352,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M09_hi_chat_fwd22,M09,money,hi,chat,fwd22,22,data/images_real/M09_hi_chat_fwd22.jpg,106,230,42,169,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M10_en_social_post_clean,M10,money,en,social_post,clean,0,data/images_real/M10_en_social_post_clean.png,1080,1350,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M10_en_social_post_fwd14,M10,money,en,social_post,fwd14,14,data/images_real/M10_en_social_post_fwd14.jpg,247,309,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M10_en_social_post_fwd18,M10,money,en,social_post,fwd18,18,data/images_real/M10_en_social_post_fwd18.jpg,162,202,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M10_en_social_post_fwd22,M10,money,en,social_post,fwd22,22,data/images_real/M10_en_social_post_fwd22.jpg,106,133,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M10_hi_social_post_clean,M10,money,hi,social_post,clean,0,data/images_real/M10_hi_social_post_clean.png,1080,1350,42,159,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M10_hi_social_post_fwd14,M10,money,hi,social_post,fwd14,14,data/images_real/M10_hi_social_post_fwd14.jpg,247,309,42,159,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M10_hi_social_post_fwd18,M10,money,hi,social_post,fwd18,18,data/images_real/M10_hi_social_post_fwd18.jpg,162,202,42,159,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M10_hi_social_post_fwd22,M10,money,hi,social_post,fwd22,22,data/images_real/M10_hi_social_post_fwd22.jpg,106,133,42,159,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M10_en_news_card_clean,M10,money,en,news_card,clean,0,data/images_real/M10_en_news_card_clean.png,1080,1080,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M10_en_news_card_fwd14,M10,money,en,news_card,fwd14,14,data/images_real/M10_en_news_card_fwd14.jpg,247,247,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M10_en_news_card_fwd18,M10,money,en,news_card,fwd18,18,data/images_real/M10_en_news_card_fwd18.jpg,162,162,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M10_en_news_card_fwd22,M10,money,en,news_card,fwd22,22,data/images_real/M10_en_news_card_fwd22.jpg,106,106,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M10_hi_news_card_clean,M10,money,hi,news_card,clean,0,data/images_real/M10_hi_news_card_clean.png,1080,1080,64,159,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M10_hi_news_card_fwd14,M10,money,hi,news_card,fwd14,14,data/images_real/M10_hi_news_card_fwd14.jpg,247,247,64,159,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M10_hi_news_card_fwd18,M10,money,hi,news_card,fwd18,18,data/images_real/M10_hi_news_card_fwd18.jpg,162,162,64,159,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M10_hi_news_card_fwd22,M10,money,hi,news_card,fwd22,22,data/images_real/M10_hi_news_card_fwd22.jpg,106,106,64,159,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M10_en_good_morning_clean,M10,money,en,good_morning,clean,0,data/images_real/M10_en_good_morning_clean.png,1080,1350,62,168,Good Morning
+M10_en_good_morning_fwd14,M10,money,en,good_morning,fwd14,14,data/images_real/M10_en_good_morning_fwd14.jpg,247,309,62,168,Good Morning
+M10_en_good_morning_fwd18,M10,money,en,good_morning,fwd18,18,data/images_real/M10_en_good_morning_fwd18.jpg,162,202,62,168,Good Morning
+M10_en_good_morning_fwd22,M10,money,en,good_morning,fwd22,22,data/images_real/M10_en_good_morning_fwd22.jpg,106,133,62,168,Good Morning
+M10_hi_good_morning_clean,M10,money,hi,good_morning,clean,0,data/images_real/M10_hi_good_morning_clean.png,1080,1350,62,159,सुप्रभात
+M10_hi_good_morning_fwd14,M10,money,hi,good_morning,fwd14,14,data/images_real/M10_hi_good_morning_fwd14.jpg,247,309,62,159,सुप्रभात
+M10_hi_good_morning_fwd18,M10,money,hi,good_morning,fwd18,18,data/images_real/M10_hi_good_morning_fwd18.jpg,162,202,62,159,सुप्रभात
+M10_hi_good_morning_fwd22,M10,money,hi,good_morning,fwd22,22,data/images_real/M10_hi_good_morning_fwd22.jpg,106,133,62,159,सुप्रभात
+M11_en_photo_post_clean,M11,money,en,photo_post,clean,0,data/images_real/M11_en_photo_post_clean.png,1080,1350,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M11_en_photo_post_fwd14,M11,money,en,photo_post,fwd14,14,data/images_real/M11_en_photo_post_fwd14.jpg,247,309,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M11_en_photo_post_fwd18,M11,money,en,photo_post,fwd18,18,data/images_real/M11_en_photo_post_fwd18.jpg,162,202,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M11_en_photo_post_fwd22,M11,money,en,photo_post,fwd22,22,data/images_real/M11_en_photo_post_fwd22.jpg,106,133,64,167,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M11_hi_photo_post_clean,M11,money,hi,photo_post,clean,0,data/images_real/M11_hi_photo_post_clean.png,1080,1350,64,151,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M11_hi_photo_post_fwd14,M11,money,hi,photo_post,fwd14,14,data/images_real/M11_hi_photo_post_fwd14.jpg,247,309,64,151,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M11_hi_photo_post_fwd18,M11,money,hi,photo_post,fwd18,18,data/images_real/M11_hi_photo_post_fwd18.jpg,162,202,64,151,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M11_hi_photo_post_fwd22,M11,money,hi,photo_post,fwd22,22,data/images_real/M11_hi_photo_post_fwd22.jpg,106,133,64,151,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M11_en_chat_clean,M11,money,en,chat,clean,0,data/images_real/M11_en_chat_clean.png,1080,2340,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M11_en_chat_fwd14,M11,money,en,chat,fwd14,14,data/images_real/M11_en_chat_fwd14.jpg,247,536,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M11_en_chat_fwd18,M11,money,en,chat,fwd18,18,data/images_real/M11_en_chat_fwd18.jpg,162,352,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M11_en_chat_fwd22,M11,money,en,chat,fwd22,22,data/images_real/M11_en_chat_fwd22.jpg,106,230,42,167,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M11_hi_chat_clean,M11,money,hi,chat,clean,0,data/images_real/M11_hi_chat_clean.png,1080,2340,42,151,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M11_hi_chat_fwd14,M11,money,hi,chat,fwd14,14,data/images_real/M11_hi_chat_fwd14.jpg,247,536,42,151,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M11_hi_chat_fwd18,M11,money,hi,chat,fwd18,18,data/images_real/M11_hi_chat_fwd18.jpg,162,352,42,151,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M11_hi_chat_fwd22,M11,money,hi,chat,fwd22,22,data/images_real/M11_hi_chat_fwd22.jpg,106,230,42,151,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M11_en_notice_clean,M11,money,en,notice,clean,0,data/images_real/M11_en_notice_clean.png,1080,1350,72,167,NOTICE
+M11_en_notice_fwd14,M11,money,en,notice,fwd14,14,data/images_real/M11_en_notice_fwd14.jpg,247,309,72,167,NOTICE
+M11_en_notice_fwd18,M11,money,en,notice,fwd18,18,data/images_real/M11_en_notice_fwd18.jpg,162,202,72,167,NOTICE
+M11_en_notice_fwd22,M11,money,en,notice,fwd22,22,data/images_real/M11_en_notice_fwd22.jpg,106,133,72,167,NOTICE
+M11_hi_notice_clean,M11,money,hi,notice,clean,0,data/images_real/M11_hi_notice_clean.png,1080,1350,72,151,सूचना
+M11_hi_notice_fwd14,M11,money,hi,notice,fwd14,14,data/images_real/M11_hi_notice_fwd14.jpg,247,309,72,151,सूचना
+M11_hi_notice_fwd18,M11,money,hi,notice,fwd18,18,data/images_real/M11_hi_notice_fwd18.jpg,162,202,72,151,सूचना
+M11_hi_notice_fwd22,M11,money,hi,notice,fwd22,22,data/images_real/M11_hi_notice_fwd22.jpg,106,133,72,151,सूचना
+M12_en_news_card_clean,M12,money,en,news_card,clean,0,data/images_real/M12_en_news_card_clean.png,1080,1080,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M12_en_news_card_fwd14,M12,money,en,news_card,fwd14,14,data/images_real/M12_en_news_card_fwd14.jpg,247,247,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M12_en_news_card_fwd18,M12,money,en,news_card,fwd18,18,data/images_real/M12_en_news_card_fwd18.jpg,162,162,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M12_en_news_card_fwd22,M12,money,en,news_card,fwd22,22,data/images_real/M12_en_news_card_fwd22.jpg,106,106,64,168,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M12_hi_news_card_clean,M12,money,hi,news_card,clean,0,data/images_real/M12_hi_news_card_clean.png,1080,1080,64,152,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M12_hi_news_card_fwd14,M12,money,hi,news_card,fwd14,14,data/images_real/M12_hi_news_card_fwd14.jpg,247,247,64,152,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M12_hi_news_card_fwd18,M12,money,hi,news_card,fwd18,18,data/images_real/M12_hi_news_card_fwd18.jpg,162,162,64,152,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M12_hi_news_card_fwd22,M12,money,hi,news_card,fwd22,22,data/images_real/M12_hi_news_card_fwd22.jpg,106,106,64,152,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M12_en_good_morning_clean,M12,money,en,good_morning,clean,0,data/images_real/M12_en_good_morning_clean.png,1080,1350,64,168,Good Morning
+M12_en_good_morning_fwd14,M12,money,en,good_morning,fwd14,14,data/images_real/M12_en_good_morning_fwd14.jpg,247,309,64,168,Good Morning
+M12_en_good_morning_fwd18,M12,money,en,good_morning,fwd18,18,data/images_real/M12_en_good_morning_fwd18.jpg,162,202,64,168,Good Morning
+M12_en_good_morning_fwd22,M12,money,en,good_morning,fwd22,22,data/images_real/M12_en_good_morning_fwd22.jpg,106,133,64,168,Good Morning
+M12_hi_good_morning_clean,M12,money,hi,good_morning,clean,0,data/images_real/M12_hi_good_morning_clean.png,1080,1350,64,152,सुप्रभात
+M12_hi_good_morning_fwd14,M12,money,hi,good_morning,fwd14,14,data/images_real/M12_hi_good_morning_fwd14.jpg,247,309,64,152,सुप्रभात
+M12_hi_good_morning_fwd18,M12,money,hi,good_morning,fwd18,18,data/images_real/M12_hi_good_morning_fwd18.jpg,162,202,64,152,सुप्रभात
+M12_hi_good_morning_fwd22,M12,money,hi,good_morning,fwd22,22,data/images_real/M12_hi_good_morning_fwd22.jpg,106,133,64,152,सुप्रभात
+M12_en_social_post_clean,M12,money,en,social_post,clean,0,data/images_real/M12_en_social_post_clean.png,1080,1350,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M12_en_social_post_fwd14,M12,money,en,social_post,fwd14,14,data/images_real/M12_en_social_post_fwd14.jpg,247,309,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M12_en_social_post_fwd18,M12,money,en,social_post,fwd18,18,data/images_real/M12_en_social_post_fwd18.jpg,162,202,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M12_en_social_post_fwd22,M12,money,en,social_post,fwd22,22,data/images_real/M12_en_social_post_fwd22.jpg,106,133,42,168,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M12_hi_social_post_clean,M12,money,hi,social_post,clean,0,data/images_real/M12_hi_social_post_clean.png,1080,1350,42,152,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M12_hi_social_post_fwd14,M12,money,hi,social_post,fwd14,14,data/images_real/M12_hi_social_post_fwd14.jpg,247,309,42,152,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M12_hi_social_post_fwd18,M12,money,hi,social_post,fwd18,18,data/images_real/M12_hi_social_post_fwd18.jpg,162,202,42,152,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M12_hi_social_post_fwd22,M12,money,hi,social_post,fwd22,22,data/images_real/M12_hi_social_post_fwd22.jpg,106,133,42,152,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M13_en_chat_clean,M13,money,en,chat,clean,0,data/images_real/M13_en_chat_clean.png,1080,2340,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M13_en_chat_fwd14,M13,money,en,chat,fwd14,14,data/images_real/M13_en_chat_fwd14.jpg,247,536,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M13_en_chat_fwd18,M13,money,en,chat,fwd18,18,data/images_real/M13_en_chat_fwd18.jpg,162,352,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M13_en_chat_fwd22,M13,money,en,chat,fwd22,22,data/images_real/M13_en_chat_fwd22.jpg,106,230,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M13_hi_chat_clean,M13,money,hi,chat,clean,0,data/images_real/M13_hi_chat_clean.png,1080,2340,42,162,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M13_hi_chat_fwd14,M13,money,hi,chat,fwd14,14,data/images_real/M13_hi_chat_fwd14.jpg,247,536,42,162,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M13_hi_chat_fwd18,M13,money,hi,chat,fwd18,18,data/images_real/M13_hi_chat_fwd18.jpg,162,352,42,162,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M13_hi_chat_fwd22,M13,money,hi,chat,fwd22,22,data/images_real/M13_hi_chat_fwd22.jpg,106,230,42,162,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M13_en_notice_clean,M13,money,en,notice,clean,0,data/images_real/M13_en_notice_clean.png,1080,1350,72,172,NOTICE
+M13_en_notice_fwd14,M13,money,en,notice,fwd14,14,data/images_real/M13_en_notice_fwd14.jpg,247,309,72,172,NOTICE
+M13_en_notice_fwd18,M13,money,en,notice,fwd18,18,data/images_real/M13_en_notice_fwd18.jpg,162,202,72,172,NOTICE
+M13_en_notice_fwd22,M13,money,en,notice,fwd22,22,data/images_real/M13_en_notice_fwd22.jpg,106,133,72,172,NOTICE
+M13_hi_notice_clean,M13,money,hi,notice,clean,0,data/images_real/M13_hi_notice_clean.png,1080,1350,72,162,सूचना
+M13_hi_notice_fwd14,M13,money,hi,notice,fwd14,14,data/images_real/M13_hi_notice_fwd14.jpg,247,309,72,162,सूचना
+M13_hi_notice_fwd18,M13,money,hi,notice,fwd18,18,data/images_real/M13_hi_notice_fwd18.jpg,162,202,72,162,सूचना
+M13_hi_notice_fwd22,M13,money,hi,notice,fwd22,22,data/images_real/M13_hi_notice_fwd22.jpg,106,133,72,162,सूचना
+M13_en_photo_post_clean,M13,money,en,photo_post,clean,0,data/images_real/M13_en_photo_post_clean.png,1080,1350,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M13_en_photo_post_fwd14,M13,money,en,photo_post,fwd14,14,data/images_real/M13_en_photo_post_fwd14.jpg,247,309,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M13_en_photo_post_fwd18,M13,money,en,photo_post,fwd18,18,data/images_real/M13_en_photo_post_fwd18.jpg,162,202,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M13_en_photo_post_fwd22,M13,money,en,photo_post,fwd22,22,data/images_real/M13_en_photo_post_fwd22.jpg,106,133,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M13_hi_photo_post_clean,M13,money,hi,photo_post,clean,0,data/images_real/M13_hi_photo_post_clean.png,1080,1350,62,162,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M13_hi_photo_post_fwd14,M13,money,hi,photo_post,fwd14,14,data/images_real/M13_hi_photo_post_fwd14.jpg,247,309,62,162,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M13_hi_photo_post_fwd18,M13,money,hi,photo_post,fwd18,18,data/images_real/M13_hi_photo_post_fwd18.jpg,162,202,62,162,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M13_hi_photo_post_fwd22,M13,money,hi,photo_post,fwd22,22,data/images_real/M13_hi_photo_post_fwd22.jpg,106,133,62,162,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M14_en_good_morning_clean,M14,money,en,good_morning,clean,0,data/images_real/M14_en_good_morning_clean.png,1080,1350,60,169,Good Morning
+M14_en_good_morning_fwd14,M14,money,en,good_morning,fwd14,14,data/images_real/M14_en_good_morning_fwd14.jpg,247,309,60,169,Good Morning
+M14_en_good_morning_fwd18,M14,money,en,good_morning,fwd18,18,data/images_real/M14_en_good_morning_fwd18.jpg,162,202,60,169,Good Morning
+M14_en_good_morning_fwd22,M14,money,en,good_morning,fwd22,22,data/images_real/M14_en_good_morning_fwd22.jpg,106,133,60,169,Good Morning
+M14_hi_good_morning_clean,M14,money,hi,good_morning,clean,0,data/images_real/M14_hi_good_morning_clean.png,1080,1350,60,160,सुप्रभात
+M14_hi_good_morning_fwd14,M14,money,hi,good_morning,fwd14,14,data/images_real/M14_hi_good_morning_fwd14.jpg,247,309,60,160,सुप्रभात
+M14_hi_good_morning_fwd18,M14,money,hi,good_morning,fwd18,18,data/images_real/M14_hi_good_morning_fwd18.jpg,162,202,60,160,सुप्रभात
+M14_hi_good_morning_fwd22,M14,money,hi,good_morning,fwd22,22,data/images_real/M14_hi_good_morning_fwd22.jpg,106,133,60,160,सुप्रभात
+M14_en_social_post_clean,M14,money,en,social_post,clean,0,data/images_real/M14_en_social_post_clean.png,1080,1350,42,169,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M14_en_social_post_fwd14,M14,money,en,social_post,fwd14,14,data/images_real/M14_en_social_post_fwd14.jpg,247,309,42,169,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M14_en_social_post_fwd18,M14,money,en,social_post,fwd18,18,data/images_real/M14_en_social_post_fwd18.jpg,162,202,42,169,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M14_en_social_post_fwd22,M14,money,en,social_post,fwd22,22,data/images_real/M14_en_social_post_fwd22.jpg,106,133,42,169,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M14_hi_social_post_clean,M14,money,hi,social_post,clean,0,data/images_real/M14_hi_social_post_clean.png,1080,1350,42,160,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M14_hi_social_post_fwd14,M14,money,hi,social_post,fwd14,14,data/images_real/M14_hi_social_post_fwd14.jpg,247,309,42,160,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M14_hi_social_post_fwd18,M14,money,hi,social_post,fwd18,18,data/images_real/M14_hi_social_post_fwd18.jpg,162,202,42,160,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M14_hi_social_post_fwd22,M14,money,hi,social_post,fwd22,22,data/images_real/M14_hi_social_post_fwd22.jpg,106,133,42,160,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M14_en_news_card_clean,M14,money,en,news_card,clean,0,data/images_real/M14_en_news_card_clean.png,1080,1080,64,169,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M14_en_news_card_fwd14,M14,money,en,news_card,fwd14,14,data/images_real/M14_en_news_card_fwd14.jpg,247,247,64,169,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M14_en_news_card_fwd18,M14,money,en,news_card,fwd18,18,data/images_real/M14_en_news_card_fwd18.jpg,162,162,64,169,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M14_en_news_card_fwd22,M14,money,en,news_card,fwd22,22,data/images_real/M14_en_news_card_fwd22.jpg,106,106,64,169,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M14_hi_news_card_clean,M14,money,hi,news_card,clean,0,data/images_real/M14_hi_news_card_clean.png,1080,1080,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M14_hi_news_card_fwd14,M14,money,hi,news_card,fwd14,14,data/images_real/M14_hi_news_card_fwd14.jpg,247,247,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M14_hi_news_card_fwd18,M14,money,hi,news_card,fwd18,18,data/images_real/M14_hi_news_card_fwd18.jpg,162,162,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M14_hi_news_card_fwd22,M14,money,hi,news_card,fwd22,22,data/images_real/M14_hi_news_card_fwd22.jpg,106,106,64,160,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M15_en_notice_clean,M15,money,en,notice,clean,0,data/images_real/M15_en_notice_clean.png,1080,1350,72,172,NOTICE
+M15_en_notice_fwd14,M15,money,en,notice,fwd14,14,data/images_real/M15_en_notice_fwd14.jpg,247,309,72,172,NOTICE
+M15_en_notice_fwd18,M15,money,en,notice,fwd18,18,data/images_real/M15_en_notice_fwd18.jpg,162,202,72,172,NOTICE
+M15_en_notice_fwd22,M15,money,en,notice,fwd22,22,data/images_real/M15_en_notice_fwd22.jpg,106,133,72,172,NOTICE
+M15_hi_notice_clean,M15,money,hi,notice,clean,0,data/images_real/M15_hi_notice_clean.png,1080,1350,72,148,सूचना
+M15_hi_notice_fwd14,M15,money,hi,notice,fwd14,14,data/images_real/M15_hi_notice_fwd14.jpg,247,309,72,148,सूचना
+M15_hi_notice_fwd18,M15,money,hi,notice,fwd18,18,data/images_real/M15_hi_notice_fwd18.jpg,162,202,72,148,सूचना
+M15_hi_notice_fwd22,M15,money,hi,notice,fwd22,22,data/images_real/M15_hi_notice_fwd22.jpg,106,133,72,148,सूचना
+M15_en_photo_post_clean,M15,money,en,photo_post,clean,0,data/images_real/M15_en_photo_post_clean.png,1080,1350,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M15_en_photo_post_fwd14,M15,money,en,photo_post,fwd14,14,data/images_real/M15_en_photo_post_fwd14.jpg,247,309,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M15_en_photo_post_fwd18,M15,money,en,photo_post,fwd18,18,data/images_real/M15_en_photo_post_fwd18.jpg,162,202,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M15_en_photo_post_fwd22,M15,money,en,photo_post,fwd22,22,data/images_real/M15_en_photo_post_fwd22.jpg,106,133,62,172,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M15_hi_photo_post_clean,M15,money,hi,photo_post,clean,0,data/images_real/M15_hi_photo_post_clean.png,1080,1350,62,148,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M15_hi_photo_post_fwd14,M15,money,hi,photo_post,fwd14,14,data/images_real/M15_hi_photo_post_fwd14.jpg,247,309,62,148,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M15_hi_photo_post_fwd18,M15,money,hi,photo_post,fwd18,18,data/images_real/M15_hi_photo_post_fwd18.jpg,162,202,62,148,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M15_hi_photo_post_fwd22,M15,money,hi,photo_post,fwd22,22,data/images_real/M15_hi_photo_post_fwd22.jpg,106,133,62,148,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M15_en_chat_clean,M15,money,en,chat,clean,0,data/images_real/M15_en_chat_clean.png,1080,2340,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M15_en_chat_fwd14,M15,money,en,chat,fwd14,14,data/images_real/M15_en_chat_fwd14.jpg,247,536,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M15_en_chat_fwd18,M15,money,en,chat,fwd18,18,data/images_real/M15_en_chat_fwd18.jpg,162,352,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M15_en_chat_fwd22,M15,money,en,chat,fwd22,22,data/images_real/M15_en_chat_fwd22.jpg,106,230,42,172,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M15_hi_chat_clean,M15,money,hi,chat,clean,0,data/images_real/M15_hi_chat_clean.png,1080,2340,42,148,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M15_hi_chat_fwd14,M15,money,hi,chat,fwd14,14,data/images_real/M15_hi_chat_fwd14.jpg,247,536,42,148,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M15_hi_chat_fwd18,M15,money,hi,chat,fwd18,18,data/images_real/M15_hi_chat_fwd18.jpg,162,352,42,148,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M15_hi_chat_fwd22,M15,money,hi,chat,fwd22,22,data/images_real/M15_hi_chat_fwd22.jpg,106,230,42,148,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M16_en_social_post_clean,M16,money,en,social_post,clean,0,data/images_real/M16_en_social_post_clean.png,1080,1350,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M16_en_social_post_fwd14,M16,money,en,social_post,fwd14,14,data/images_real/M16_en_social_post_fwd14.jpg,247,309,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M16_en_social_post_fwd18,M16,money,en,social_post,fwd18,18,data/images_real/M16_en_social_post_fwd18.jpg,162,202,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M16_en_social_post_fwd22,M16,money,en,social_post,fwd22,22,data/images_real/M16_en_social_post_fwd22.jpg,106,133,42,178,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M16_hi_social_post_clean,M16,money,hi,social_post,clean,0,data/images_real/M16_hi_social_post_clean.png,1080,1350,42,162,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M16_hi_social_post_fwd14,M16,money,hi,social_post,fwd14,14,data/images_real/M16_hi_social_post_fwd14.jpg,247,309,42,162,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M16_hi_social_post_fwd18,M16,money,hi,social_post,fwd18,18,data/images_real/M16_hi_social_post_fwd18.jpg,162,202,42,162,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M16_hi_social_post_fwd22,M16,money,hi,social_post,fwd22,22,data/images_real/M16_hi_social_post_fwd22.jpg,106,133,42,162,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M16_en_news_card_clean,M16,money,en,news_card,clean,0,data/images_real/M16_en_news_card_clean.png,1080,1080,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M16_en_news_card_fwd14,M16,money,en,news_card,fwd14,14,data/images_real/M16_en_news_card_fwd14.jpg,247,247,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M16_en_news_card_fwd18,M16,money,en,news_card,fwd18,18,data/images_real/M16_en_news_card_fwd18.jpg,162,162,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M16_en_news_card_fwd22,M16,money,en,news_card,fwd22,22,data/images_real/M16_en_news_card_fwd22.jpg,106,106,64,178,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M16_hi_news_card_clean,M16,money,hi,news_card,clean,0,data/images_real/M16_hi_news_card_clean.png,1080,1080,64,162,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M16_hi_news_card_fwd14,M16,money,hi,news_card,fwd14,14,data/images_real/M16_hi_news_card_fwd14.jpg,247,247,64,162,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M16_hi_news_card_fwd18,M16,money,hi,news_card,fwd18,18,data/images_real/M16_hi_news_card_fwd18.jpg,162,162,64,162,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M16_hi_news_card_fwd22,M16,money,hi,news_card,fwd22,22,data/images_real/M16_hi_news_card_fwd22.jpg,106,106,64,162,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M16_en_good_morning_clean,M16,money,en,good_morning,clean,0,data/images_real/M16_en_good_morning_clean.png,1080,1350,62,178,Good Morning
+M16_en_good_morning_fwd14,M16,money,en,good_morning,fwd14,14,data/images_real/M16_en_good_morning_fwd14.jpg,247,309,62,178,Good Morning
+M16_en_good_morning_fwd18,M16,money,en,good_morning,fwd18,18,data/images_real/M16_en_good_morning_fwd18.jpg,162,202,62,178,Good Morning
+M16_en_good_morning_fwd22,M16,money,en,good_morning,fwd22,22,data/images_real/M16_en_good_morning_fwd22.jpg,106,133,62,178,Good Morning
+M16_hi_good_morning_clean,M16,money,hi,good_morning,clean,0,data/images_real/M16_hi_good_morning_clean.png,1080,1350,62,162,सुप्रभात
+M16_hi_good_morning_fwd14,M16,money,hi,good_morning,fwd14,14,data/images_real/M16_hi_good_morning_fwd14.jpg,247,309,62,162,सुप्रभात
+M16_hi_good_morning_fwd18,M16,money,hi,good_morning,fwd18,18,data/images_real/M16_hi_good_morning_fwd18.jpg,162,202,62,162,सुप्रभात
+M16_hi_good_morning_fwd22,M16,money,hi,good_morning,fwd22,22,data/images_real/M16_hi_good_morning_fwd22.jpg,106,133,62,162,सुप्रभात
+M17_en_photo_post_clean,M17,money,en,photo_post,clean,0,data/images_real/M17_en_photo_post_clean.png,1080,1350,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M17_en_photo_post_fwd14,M17,money,en,photo_post,fwd14,14,data/images_real/M17_en_photo_post_fwd14.jpg,247,309,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M17_en_photo_post_fwd18,M17,money,en,photo_post,fwd18,18,data/images_real/M17_en_photo_post_fwd18.jpg,162,202,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M17_en_photo_post_fwd22,M17,money,en,photo_post,fwd22,22,data/images_real/M17_en_photo_post_fwd22.jpg,106,133,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M17_hi_photo_post_clean,M17,money,hi,photo_post,clean,0,data/images_real/M17_hi_photo_post_clean.png,1080,1350,64,152,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M17_hi_photo_post_fwd14,M17,money,hi,photo_post,fwd14,14,data/images_real/M17_hi_photo_post_fwd14.jpg,247,309,64,152,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M17_hi_photo_post_fwd18,M17,money,hi,photo_post,fwd18,18,data/images_real/M17_hi_photo_post_fwd18.jpg,162,202,64,152,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M17_hi_photo_post_fwd22,M17,money,hi,photo_post,fwd22,22,data/images_real/M17_hi_photo_post_fwd22.jpg,106,133,64,152,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M17_en_chat_clean,M17,money,en,chat,clean,0,data/images_real/M17_en_chat_clean.png,1080,2340,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M17_en_chat_fwd14,M17,money,en,chat,fwd14,14,data/images_real/M17_en_chat_fwd14.jpg,247,536,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M17_en_chat_fwd18,M17,money,en,chat,fwd18,18,data/images_real/M17_en_chat_fwd18.jpg,162,352,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M17_en_chat_fwd22,M17,money,en,chat,fwd22,22,data/images_real/M17_en_chat_fwd22.jpg,106,230,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M17_hi_chat_clean,M17,money,hi,chat,clean,0,data/images_real/M17_hi_chat_clean.png,1080,2340,42,152,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M17_hi_chat_fwd14,M17,money,hi,chat,fwd14,14,data/images_real/M17_hi_chat_fwd14.jpg,247,536,42,152,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M17_hi_chat_fwd18,M17,money,hi,chat,fwd18,18,data/images_real/M17_hi_chat_fwd18.jpg,162,352,42,152,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M17_hi_chat_fwd22,M17,money,hi,chat,fwd22,22,data/images_real/M17_hi_chat_fwd22.jpg,106,230,42,152,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M17_en_notice_clean,M17,money,en,notice,clean,0,data/images_real/M17_en_notice_clean.png,1080,1350,72,152,NOTICE
+M17_en_notice_fwd14,M17,money,en,notice,fwd14,14,data/images_real/M17_en_notice_fwd14.jpg,247,309,72,152,NOTICE
+M17_en_notice_fwd18,M17,money,en,notice,fwd18,18,data/images_real/M17_en_notice_fwd18.jpg,162,202,72,152,NOTICE
+M17_en_notice_fwd22,M17,money,en,notice,fwd22,22,data/images_real/M17_en_notice_fwd22.jpg,106,133,72,152,NOTICE
+M17_hi_notice_clean,M17,money,hi,notice,clean,0,data/images_real/M17_hi_notice_clean.png,1080,1350,72,152,सूचना
+M17_hi_notice_fwd14,M17,money,hi,notice,fwd14,14,data/images_real/M17_hi_notice_fwd14.jpg,247,309,72,152,सूचना
+M17_hi_notice_fwd18,M17,money,hi,notice,fwd18,18,data/images_real/M17_hi_notice_fwd18.jpg,162,202,72,152,सूचना
+M17_hi_notice_fwd22,M17,money,hi,notice,fwd22,22,data/images_real/M17_hi_notice_fwd22.jpg,106,133,72,152,सूचना
+M18_en_news_card_clean,M18,money,en,news_card,clean,0,data/images_real/M18_en_news_card_clean.png,1080,1080,64,162,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M18_en_news_card_fwd14,M18,money,en,news_card,fwd14,14,data/images_real/M18_en_news_card_fwd14.jpg,247,247,64,162,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M18_en_news_card_fwd18,M18,money,en,news_card,fwd18,18,data/images_real/M18_en_news_card_fwd18.jpg,162,162,64,162,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M18_en_news_card_fwd22,M18,money,en,news_card,fwd22,22,data/images_real/M18_en_news_card_fwd22.jpg,106,106,64,162,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M18_hi_news_card_clean,M18,money,hi,news_card,clean,0,data/images_real/M18_hi_news_card_clean.png,1080,1080,64,140,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M18_hi_news_card_fwd14,M18,money,hi,news_card,fwd14,14,data/images_real/M18_hi_news_card_fwd14.jpg,247,247,64,140,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M18_hi_news_card_fwd18,M18,money,hi,news_card,fwd18,18,data/images_real/M18_hi_news_card_fwd18.jpg,162,162,64,140,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M18_hi_news_card_fwd22,M18,money,hi,news_card,fwd22,22,data/images_real/M18_hi_news_card_fwd22.jpg,106,106,64,140,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M18_en_good_morning_clean,M18,money,en,good_morning,clean,0,data/images_real/M18_en_good_morning_clean.png,1080,1350,60,162,Good Morning
+M18_en_good_morning_fwd14,M18,money,en,good_morning,fwd14,14,data/images_real/M18_en_good_morning_fwd14.jpg,247,309,60,162,Good Morning
+M18_en_good_morning_fwd18,M18,money,en,good_morning,fwd18,18,data/images_real/M18_en_good_morning_fwd18.jpg,162,202,60,162,Good Morning
+M18_en_good_morning_fwd22,M18,money,en,good_morning,fwd22,22,data/images_real/M18_en_good_morning_fwd22.jpg,106,133,60,162,Good Morning
+M18_hi_good_morning_clean,M18,money,hi,good_morning,clean,0,data/images_real/M18_hi_good_morning_clean.png,1080,1350,60,140,सुप्रभात
+M18_hi_good_morning_fwd14,M18,money,hi,good_morning,fwd14,14,data/images_real/M18_hi_good_morning_fwd14.jpg,247,309,60,140,सुप्रभात
+M18_hi_good_morning_fwd18,M18,money,hi,good_morning,fwd18,18,data/images_real/M18_hi_good_morning_fwd18.jpg,162,202,60,140,सुप्रभात
+M18_hi_good_morning_fwd22,M18,money,hi,good_morning,fwd22,22,data/images_real/M18_hi_good_morning_fwd22.jpg,106,133,60,140,सुप्रभात
+M18_en_social_post_clean,M18,money,en,social_post,clean,0,data/images_real/M18_en_social_post_clean.png,1080,1350,42,162,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M18_en_social_post_fwd14,M18,money,en,social_post,fwd14,14,data/images_real/M18_en_social_post_fwd14.jpg,247,309,42,162,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M18_en_social_post_fwd18,M18,money,en,social_post,fwd18,18,data/images_real/M18_en_social_post_fwd18.jpg,162,202,42,162,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M18_en_social_post_fwd22,M18,money,en,social_post,fwd22,22,data/images_real/M18_en_social_post_fwd22.jpg,106,133,42,162,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M18_hi_social_post_clean,M18,money,hi,social_post,clean,0,data/images_real/M18_hi_social_post_clean.png,1080,1350,42,140,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M18_hi_social_post_fwd14,M18,money,hi,social_post,fwd14,14,data/images_real/M18_hi_social_post_fwd14.jpg,247,309,42,140,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M18_hi_social_post_fwd18,M18,money,hi,social_post,fwd18,18,data/images_real/M18_hi_social_post_fwd18.jpg,162,202,42,140,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M18_hi_social_post_fwd22,M18,money,hi,social_post,fwd22,22,data/images_real/M18_hi_social_post_fwd22.jpg,106,133,42,140,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M19_en_chat_clean,M19,money,en,chat,clean,0,data/images_real/M19_en_chat_clean.png,1080,2340,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M19_en_chat_fwd14,M19,money,en,chat,fwd14,14,data/images_real/M19_en_chat_fwd14.jpg,247,536,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M19_en_chat_fwd18,M19,money,en,chat,fwd18,18,data/images_real/M19_en_chat_fwd18.jpg,162,352,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M19_en_chat_fwd22,M19,money,en,chat,fwd22,22,data/images_real/M19_en_chat_fwd22.jpg,106,230,42,152,"9:41 | 4G | 78% | Family Group | Ramesh, Priya, Sunita, Rahul, you | Mama ji | Forwarded many times | 9:38 pm | Message | Sunita Aunty | Very useful, thank you | 9:39 pm | Rahul | Happy birthday Neha didi! | 9:32 pm | Sunita Aunty | Yes beta, all good | 9:28 pm | Today"
+M19_hi_chat_clean,M19,money,hi,chat,clean,0,data/images_real/M19_hi_chat_clean.png,1080,2340,42,145,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M19_hi_chat_fwd14,M19,money,hi,chat,fwd14,14,data/images_real/M19_hi_chat_fwd14.jpg,247,536,42,145,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M19_hi_chat_fwd18,M19,money,hi,chat,fwd18,18,data/images_real/M19_hi_chat_fwd18.jpg,162,352,42,145,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M19_hi_chat_fwd22,M19,money,hi,chat,fwd22,22,data/images_real/M19_hi_chat_fwd22.jpg,106,230,42,145,"9:41 | 4G | 78% | परिवार ग्रुप | रमेश, प्रिया, सुनीता, राहुल, आप | मामा जी | कई बार फ़ॉरवर्ड किया गया | 9:38 pm | मैसेज | सुनीता आंटी | बहुत काम की जानकारी, धन्यवाद | 9:39 pm | राहुल | नेहा दीदी को जन्मदिन की बधाई! | 9:32 pm | सुनीता आंटी | हाँ बेटा, सब ठीक है | 9:28 pm | आज"
+M19_en_notice_clean,M19,money,en,notice,clean,0,data/images_real/M19_en_notice_clean.png,1080,1350,72,152,NOTICE
+M19_en_notice_fwd14,M19,money,en,notice,fwd14,14,data/images_real/M19_en_notice_fwd14.jpg,247,309,72,152,NOTICE
+M19_en_notice_fwd18,M19,money,en,notice,fwd18,18,data/images_real/M19_en_notice_fwd18.jpg,162,202,72,152,NOTICE
+M19_en_notice_fwd22,M19,money,en,notice,fwd22,22,data/images_real/M19_en_notice_fwd22.jpg,106,133,72,152,NOTICE
+M19_hi_notice_clean,M19,money,hi,notice,clean,0,data/images_real/M19_hi_notice_clean.png,1080,1350,72,145,सूचना
+M19_hi_notice_fwd14,M19,money,hi,notice,fwd14,14,data/images_real/M19_hi_notice_fwd14.jpg,247,309,72,145,सूचना
+M19_hi_notice_fwd18,M19,money,hi,notice,fwd18,18,data/images_real/M19_hi_notice_fwd18.jpg,162,202,72,145,सूचना
+M19_hi_notice_fwd22,M19,money,hi,notice,fwd22,22,data/images_real/M19_hi_notice_fwd22.jpg,106,133,72,145,सूचना
+M19_en_photo_post_clean,M19,money,en,photo_post,clean,0,data/images_real/M19_en_photo_post_clean.png,1080,1350,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M19_en_photo_post_fwd14,M19,money,en,photo_post,fwd14,14,data/images_real/M19_en_photo_post_fwd14.jpg,247,309,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M19_en_photo_post_fwd18,M19,money,en,photo_post,fwd18,18,data/images_real/M19_en_photo_post_fwd18.jpg,162,202,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M19_en_photo_post_fwd22,M19,money,en,photo_post,fwd22,22,data/images_real/M19_en_photo_post_fwd22.jpg,106,133,64,152,IMPORTANT MESSAGE | @daily_updates | Share in all groups
+M19_hi_photo_post_clean,M19,money,hi,photo_post,clean,0,data/images_real/M19_hi_photo_post_clean.png,1080,1350,64,145,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M19_hi_photo_post_fwd14,M19,money,hi,photo_post,fwd14,14,data/images_real/M19_hi_photo_post_fwd14.jpg,247,309,64,145,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M19_hi_photo_post_fwd18,M19,money,hi,photo_post,fwd18,18,data/images_real/M19_hi_photo_post_fwd18.jpg,162,202,64,145,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M19_hi_photo_post_fwd22,M19,money,hi,photo_post,fwd22,22,data/images_real/M19_hi_photo_post_fwd22.jpg,106,133,64,145,ज़रूरी सूचना | @daily_updates | सभी ग्रुप में भेजें
+M20_en_good_morning_clean,M20,money,en,good_morning,clean,0,data/images_real/M20_en_good_morning_clean.png,1080,1350,62,158,Good Morning
+M20_en_good_morning_fwd14,M20,money,en,good_morning,fwd14,14,data/images_real/M20_en_good_morning_fwd14.jpg,247,309,62,158,Good Morning
+M20_en_good_morning_fwd18,M20,money,en,good_morning,fwd18,18,data/images_real/M20_en_good_morning_fwd18.jpg,162,202,62,158,Good Morning
+M20_en_good_morning_fwd22,M20,money,en,good_morning,fwd22,22,data/images_real/M20_en_good_morning_fwd22.jpg,106,133,62,158,Good Morning
+M20_hi_good_morning_clean,M20,money,hi,good_morning,clean,0,data/images_real/M20_hi_good_morning_clean.png,1080,1350,62,137,सुप्रभात
+M20_hi_good_morning_fwd14,M20,money,hi,good_morning,fwd14,14,data/images_real/M20_hi_good_morning_fwd14.jpg,247,309,62,137,सुप्रभात
+M20_hi_good_morning_fwd18,M20,money,hi,good_morning,fwd18,18,data/images_real/M20_hi_good_morning_fwd18.jpg,162,202,62,137,सुप्रभात
+M20_hi_good_morning_fwd22,M20,money,hi,good_morning,fwd22,22,data/images_real/M20_hi_good_morning_fwd22.jpg,106,133,62,137,सुप्रभात
+M20_en_social_post_clean,M20,money,en,social_post,clean,0,data/images_real/M20_en_social_post_clean.png,1080,1350,42,158,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M20_en_social_post_fwd14,M20,money,en,social_post,fwd14,14,data/images_real/M20_en_social_post_fwd14.jpg,247,309,42,158,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M20_en_social_post_fwd18,M20,money,en,social_post,fwd18,18,data/images_real/M20_en_social_post_fwd18.jpg,162,202,42,158,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M20_en_social_post_fwd22,M20,money,en,social_post,fwd22,22,data/images_real/M20_en_social_post_fwd22.jpg,106,133,42,158,Money Guru | @moneyguru_official | 2h | 12K | 4.3K | 892
+M20_hi_social_post_clean,M20,money,hi,social_post,clean,0,data/images_real/M20_hi_social_post_clean.png,1080,1350,42,137,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M20_hi_social_post_fwd14,M20,money,hi,social_post,fwd14,14,data/images_real/M20_hi_social_post_fwd14.jpg,247,309,42,137,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M20_hi_social_post_fwd18,M20,money,hi,social_post,fwd18,18,data/images_real/M20_hi_social_post_fwd18.jpg,162,202,42,137,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M20_hi_social_post_fwd22,M20,money,hi,social_post,fwd22,22,data/images_real/M20_hi_social_post_fwd22.jpg,106,133,42,137,मनी गुरु | @moneyguru_official | 2 घंटे | 12K | 4.3K | 892
+M20_en_news_card_clean,M20,money,en,news_card,clean,0,data/images_real/M20_en_news_card_clean.png,1080,1080,64,158,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M20_en_news_card_fwd14,M20,money,en,news_card,fwd14,14,data/images_real/M20_en_news_card_fwd14.jpg,247,247,64,158,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M20_en_news_card_fwd18,M20,money,en,news_card,fwd18,18,data/images_real/M20_en_news_card_fwd18.jpg,162,162,64,158,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M20_en_news_card_fwd22,M20,money,en,news_card,fwd22,22,data/images_real/M20_en_news_card_fwd22.jpg,106,106,64,158,BREAKING NEWS | LIVE | BREAKING | BREAKING NEWS • BIG NEWS • SHARE NOW
+M20_hi_news_card_clean,M20,money,hi,news_card,clean,0,data/images_real/M20_hi_news_card_clean.png,1080,1080,64,137,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M20_hi_news_card_fwd14,M20,money,hi,news_card,fwd14,14,data/images_real/M20_hi_news_card_fwd14.jpg,247,247,64,137,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M20_hi_news_card_fwd18,M20,money,hi,news_card,fwd18,18,data/images_real/M20_hi_news_card_fwd18.jpg,162,162,64,137,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
+M20_hi_news_card_fwd22,M20,money,hi,news_card,fwd22,22,data/images_real/M20_hi_news_card_fwd22.jpg,106,106,64,137,ब्रेकिंग न्यूज़ | लाइव | ब्रेकिंग | ब्रेकिंग न्यूज़ • बड़ी ख़बर • अभी शेयर करें
