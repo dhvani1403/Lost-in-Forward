@@ -1,0 +1,66 @@
+model,check,n_claims,hi_minus_en,lo,hi
+Tesseract,baseline,40,0.0951,0.0785,0.1128
+Tesseract,strict_cer,40,0.0962,0.0788,0.1126
+Tesseract,no_repair,40,0.0951,0.0783,0.1118
+Tesseract,health,20,0.0930,0.0715,0.1145
+Tesseract,money,20,0.0972,0.0710,0.1272
+Tesseract,long,18,0.0879,0.0665,0.1104
+Tesseract,short,22,0.1010,0.0755,0.1270
+Tesseract,only_notice,20,0.1641,0.1033,0.2265
+Tesseract,only_news_card,20,0.1655,0.1043,0.2245
+Tesseract,only_good_morning,20,0.1433,0.0989,0.2026
+Tesseract,only_photo_post,20,0.0795,0.0106,0.1396
+Tesseract,only_social_post,20,0.0121,0.0025,0.0215
+Tesseract,only_chat,20,0.0061,-0.0036,0.0149
+Gemma 3 27B,baseline,40,0.4547,0.4285,0.4814
+Gemma 3 27B,strict_cer,40,0.4623,0.4365,0.4890
+Gemma 3 27B,no_repair,40,0.4547,0.4273,0.4810
+Gemma 3 27B,health,20,0.4818,0.4465,0.5187
+Gemma 3 27B,money,20,0.4275,0.3898,0.4652
+Gemma 3 27B,long,18,0.4764,0.4506,0.5005
+Gemma 3 27B,short,22,0.4369,0.3944,0.4800
+Gemma 3 27B,only_notice,20,0.1597,0.1076,0.2160
+Gemma 3 27B,only_news_card,20,0.1965,0.1581,0.2378
+Gemma 3 27B,only_good_morning,20,0.3805,0.3206,0.4368
+Gemma 3 27B,only_photo_post,20,0.4003,0.3099,0.5017
+Gemma 3 27B,only_social_post,20,0.7769,0.7340,0.8199
+Gemma 3 27B,only_chat,20,0.8141,0.7614,0.8656
+Qwen3-VL 30B,baseline,40,0.4816,0.4511,0.5125
+Qwen3-VL 30B,strict_cer,40,0.4882,0.4601,0.5190
+Qwen3-VL 30B,no_repair,40,0.4816,0.4518,0.5129
+Qwen3-VL 30B,health,20,0.5051,0.4615,0.5480
+Qwen3-VL 30B,money,20,0.4582,0.4197,0.4982
+Qwen3-VL 30B,long,18,0.5093,0.4742,0.5491
+Qwen3-VL 30B,short,22,0.4589,0.4145,0.5033
+Qwen3-VL 30B,only_notice,20,0.2005,0.1510,0.2645
+Qwen3-VL 30B,only_news_card,20,0.2900,0.2454,0.3354
+Qwen3-VL 30B,only_good_morning,20,0.4148,0.3575,0.4729
+Qwen3-VL 30B,only_photo_post,20,0.3822,0.2998,0.4812
+Qwen3-VL 30B,only_social_post,20,0.7705,0.7318,0.8158
+Qwen3-VL 30B,only_chat,20,0.8317,0.7793,0.8880
+Gemini 3.5 Flash-Lite,baseline,40,0.2100,0.1652,0.2535
+Gemini 3.5 Flash-Lite,strict_cer,40,0.2218,0.1788,0.2655
+Gemini 3.5 Flash-Lite,no_repair,40,0.2100,0.1661,0.2534
+Gemini 3.5 Flash-Lite,health,20,0.1715,0.1107,0.2326
+Gemini 3.5 Flash-Lite,money,20,0.2485,0.1873,0.3062
+Gemini 3.5 Flash-Lite,long,18,0.1886,0.1208,0.2553
+Gemini 3.5 Flash-Lite,short,22,0.2274,0.1702,0.2815
+Gemini 3.5 Flash-Lite,only_notice,20,0.0067,0.0021,0.0116
+Gemini 3.5 Flash-Lite,only_news_card,20,0.0097,0.0039,0.0163
+Gemini 3.5 Flash-Lite,only_good_morning,20,0.0129,0.0063,0.0203
+Gemini 3.5 Flash-Lite,only_photo_post,20,0.0095,0.0040,0.0156
+Gemini 3.5 Flash-Lite,only_social_post,20,0.5173,0.3260,0.7003
+Gemini 3.5 Flash-Lite,only_chat,20,0.7038,0.5217,0.8745
+Claude Haiku 5.5,baseline,40,0.4248,0.3836,0.4695
+Claude Haiku 5.5,strict_cer,40,0.4319,0.3917,0.4741
+Claude Haiku 5.5,no_repair,40,0.4248,0.3843,0.4665
+Claude Haiku 5.5,health,20,0.4385,0.3821,0.4924
+Claude Haiku 5.5,money,20,0.4110,0.3525,0.4718
+Claude Haiku 5.5,long,18,0.4645,0.4093,0.5229
+Claude Haiku 5.5,short,22,0.3923,0.3386,0.4510
+Claude Haiku 5.5,only_notice,20,0.0983,0.0383,0.1722
+Claude Haiku 5.5,only_news_card,20,0.2893,0.2067,0.3767
+Claude Haiku 5.5,only_good_morning,20,0.2983,0.1971,0.4016
+Claude Haiku 5.5,only_photo_post,20,0.2421,0.1528,0.3400
+Claude Haiku 5.5,only_social_post,20,0.7820,0.6958,0.8552
+Claude Haiku 5.5,only_chat,20,0.8387,0.8018,0.8753

@@ -1,0 +1,11 @@
+{
+  "images": 960,
+  "models": 4,
+  "systems": 5,
+  "languages": 2,
+  "templates": 6,
+  "claims": 40,
+  "answers": 3840,
+  "judged": 3823,
+  "cost_usd": 1.88
+}

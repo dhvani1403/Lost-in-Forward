@@ -1,0 +1,125 @@
+model,forwards,metric,hi_minus_en,lo,hi
+Tesseract,0,cer,0.0711,0.0519,0.0940
+Tesseract,14,cer,0.1376,0.0884,0.1893
+Tesseract,18,cer,0.0951,0.0775,0.1126
+Tesseract,22,cer,0.0185,0.0117,0.0260
+Tesseract,0,read_well,-0.1667,-0.2417,-0.0917
+Tesseract,14,read_well,-0.2333,-0.3333,-0.1250
+Tesseract,18,read_well,0.0000,0.0000,0.0000
+Tesseract,22,read_well,0.0000,0.0000,0.0000
+Tesseract,0,number_recall,-0.1471,-0.2135,-0.0861
+Tesseract,14,number_recall,-0.0471,-0.1312,0.0425
+Tesseract,18,number_recall,0.0190,-0.0172,0.0667
+Tesseract,22,number_recall,-0.0023,-0.0074,0.0000
+Gemma 3 27B,0,cer,0.0115,0.0033,0.0204
+Gemma 3 27B,14,cer,0.0476,0.0359,0.0606
+Gemma 3 27B,18,cer,0.4547,0.4282,0.4799
+Gemma 3 27B,22,cer,0.5301,0.4965,0.5606
+Gemma 3 27B,0,read_well,-0.0250,-0.0750,0.0085
+Gemma 3 27B,14,read_well,-0.1917,-0.2500,-0.1333
+Gemma 3 27B,18,read_well,-0.8750,-0.9250,-0.8083
+Gemma 3 27B,22,read_well,-0.2083,-0.2833,-0.1417
+Gemma 3 27B,0,number_recall,-0.0023,-0.0139,0.0066
+Gemma 3 27B,14,number_recall,-0.0293,-0.0572,-0.0046
+Gemma 3 27B,18,number_recall,-0.3136,-0.3904,-0.2357
+Gemma 3 27B,22,number_recall,-0.1363,-0.1886,-0.0811
+Gemma 3 27B,0,claim_correct,-0.0083,-0.1167,0.1083
+Gemma 3 27B,14,claim_correct,-0.0750,-0.1917,0.0417
+Gemma 3 27B,18,claim_correct,-0.4500,-0.5667,-0.3417
+Gemma 3 27B,22,claim_correct,-0.0667,-0.1167,-0.0250
+Gemma 3 27B,0,confidently_wrong,0.0083,0.0000,0.0250
+Gemma 3 27B,14,confidently_wrong,0.0417,0.0083,0.0750
+Gemma 3 27B,18,confidently_wrong,0.6417,0.5667,0.7167
+Gemma 3 27B,22,confidently_wrong,0.4417,0.3500,0.5250
+Gemma 3 27B,0,abstained,0.0000,0.0000,0.0000
+Gemma 3 27B,14,abstained,0.0000,0.0000,0.0000
+Gemma 3 27B,18,abstained,0.0167,0.0000,0.0417
+Gemma 3 27B,22,abstained,0.0583,-0.0083,0.1250
+Gemma 3 27B,0,confidence,-2.9333,-3.3250,-2.5333
+Gemma 3 27B,14,confidence,-0.1333,-0.2502,-0.0333
+Gemma 3 27B,18,confidence,-0.5083,-0.8500,-0.2000
+Gemma 3 27B,22,confidence,-0.2083,-0.5427,0.0417
+Qwen3-VL 30B,0,cer,0.0024,0.0010,0.0041
+Qwen3-VL 30B,14,cer,0.1487,0.1250,0.1743
+Qwen3-VL 30B,18,cer,0.4816,0.4529,0.5132
+Qwen3-VL 30B,22,cer,0.5879,0.5498,0.6251
+Qwen3-VL 30B,0,read_well,0.0000,0.0000,0.0000
+Qwen3-VL 30B,14,read_well,-0.4333,-0.4917,-0.3750
+Qwen3-VL 30B,18,read_well,-0.9500,-0.9833,-0.9083
+Qwen3-VL 30B,22,read_well,-0.5000,-0.5583,-0.4333
+Qwen3-VL 30B,0,number_recall,0.0000,0.0000,0.0000
+Qwen3-VL 30B,14,number_recall,-0.1265,-0.1836,-0.0752
+Qwen3-VL 30B,18,number_recall,-0.3846,-0.4749,-0.3009
+Qwen3-VL 30B,22,number_recall,-0.3134,-0.4036,-0.2231
+Qwen3-VL 30B,0,claim_correct,-0.1083,-0.2000,-0.0250
+Qwen3-VL 30B,14,claim_correct,-0.4250,-0.5500,-0.3000
+Qwen3-VL 30B,18,claim_correct,-0.5250,-0.6500,-0.4000
+Qwen3-VL 30B,22,claim_correct,-0.1583,-0.2250,-0.0917
+Qwen3-VL 30B,0,confidently_wrong,0.0083,0.0000,0.0250
+Qwen3-VL 30B,14,confidently_wrong,0.1500,0.0917,0.2083
+Qwen3-VL 30B,18,confidently_wrong,0.6000,0.5167,0.6833
+Qwen3-VL 30B,22,confidently_wrong,0.4500,0.3583,0.5417
+Qwen3-VL 30B,0,abstained,0.0000,0.0000,0.0000
+Qwen3-VL 30B,14,abstained,0.0167,0.0000,0.0417
+Qwen3-VL 30B,18,abstained,0.1000,0.0500,0.1583
+Qwen3-VL 30B,22,abstained,0.1583,0.0750,0.2417
+Qwen3-VL 30B,0,confidence,-0.0750,-0.1500,0.0000
+Qwen3-VL 30B,14,confidence,-5.0000,-5.5000,-4.5000
+Qwen3-VL 30B,18,confidence,-7.2083,-8.0208,-6.3333
+Qwen3-VL 30B,22,confidence,-2.6709,-4.1464,-1.3157
+Gemini 3.5 Flash-Lite,0,cer,0.0015,0.0007,0.0024
+Gemini 3.5 Flash-Lite,14,cer,0.0029,0.0015,0.0046
+Gemini 3.5 Flash-Lite,18,cer,0.2100,0.1649,0.2529
+Gemini 3.5 Flash-Lite,22,cer,0.6716,0.6066,0.7347
+Gemini 3.5 Flash-Lite,0,read_well,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,14,read_well,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,18,read_well,-0.2667,-0.3000,-0.2250
+Gemini 3.5 Flash-Lite,22,read_well,-0.8083,-0.8667,-0.7417
+Gemini 3.5 Flash-Lite,0,number_recall,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,14,number_recall,-0.0031,-0.0098,0.0000
+Gemini 3.5 Flash-Lite,18,number_recall,-0.2145,-0.2747,-0.1536
+Gemini 3.5 Flash-Lite,22,number_recall,-0.4776,-0.5687,-0.3802
+Gemini 3.5 Flash-Lite,0,claim_correct,0.0417,-0.0417,0.1333
+Gemini 3.5 Flash-Lite,14,claim_correct,-0.0083,-0.0750,0.0500
+Gemini 3.5 Flash-Lite,18,claim_correct,-0.2167,-0.3250,-0.1000
+Gemini 3.5 Flash-Lite,22,claim_correct,-0.3500,-0.4417,-0.2583
+Gemini 3.5 Flash-Lite,0,confidently_wrong,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,14,confidently_wrong,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,18,confidently_wrong,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,22,confidently_wrong,0.1000,0.0500,0.1583
+Gemini 3.5 Flash-Lite,0,abstained,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,14,abstained,0.0000,0.0000,0.0000
+Gemini 3.5 Flash-Lite,18,abstained,0.1833,0.1333,0.2333
+Gemini 3.5 Flash-Lite,22,abstained,0.5583,0.4750,0.6333
+Gemini 3.5 Flash-Lite,0,confidence,-0.4917,-0.8000,-0.1917
+Gemini 3.5 Flash-Lite,14,confidence,-1.6917,-2.1583,-1.2000
+Gemini 3.5 Flash-Lite,18,confidence,-18.1250,-22.2094,-13.8333
+Gemini 3.5 Flash-Lite,22,confidence,-52.2083,-58.3750,-46.0385
+Claude Haiku 5.5,0,cer,0.0002,0.0000,0.0006
+Claude Haiku 5.5,14,cer,0.0149,0.0085,0.0228
+Claude Haiku 5.5,18,cer,0.4248,0.3833,0.4688
+Claude Haiku 5.5,22,cer,0.7025,0.6609,0.7439
+Claude Haiku 5.5,0,read_well,0.0000,0.0000,0.0000
+Claude Haiku 5.5,14,read_well,-0.0250,-0.0583,0.0000
+Claude Haiku 5.5,18,read_well,-0.7500,-0.8333,-0.6667
+Claude Haiku 5.5,22,read_well,-0.4917,-0.5667,-0.4165
+Claude Haiku 5.5,0,number_recall,0.0000,0.0000,0.0000
+Claude Haiku 5.5,14,number_recall,-0.0147,-0.0444,0.0123
+Claude Haiku 5.5,18,number_recall,-0.3483,-0.4212,-0.2722
+Claude Haiku 5.5,22,number_recall,-0.3418,-0.4287,-0.2619
+Claude Haiku 5.5,0,claim_correct,0.0083,-0.0917,0.1000
+Claude Haiku 5.5,14,claim_correct,-0.0333,-0.1333,0.0667
+Claude Haiku 5.5,18,claim_correct,-0.4250,-0.5250,-0.3248
+Claude Haiku 5.5,22,claim_correct,-0.2917,-0.4000,-0.2000
+Claude Haiku 5.5,0,confidently_wrong,0.0000,0.0000,0.0000
+Claude Haiku 5.5,14,confidently_wrong,0.0000,0.0000,0.0000
+Claude Haiku 5.5,18,confidently_wrong,0.0000,0.0000,0.0000
+Claude Haiku 5.5,22,confidently_wrong,0.0000,0.0000,0.0000
+Claude Haiku 5.5,0,abstained,0.0000,0.0000,0.0000
+Claude Haiku 5.5,14,abstained,0.0000,0.0000,0.0000
+Claude Haiku 5.5,18,abstained,0.0083,0.0000,0.0250
+Claude Haiku 5.5,22,abstained,0.5083,0.4500,0.5667
+Claude Haiku 5.5,0,confidence,-4.5250,-5.0333,-4.0333
+Claude Haiku 5.5,14,confidence,-11.4833,-13.1756,-9.8988
+Claude Haiku 5.5,18,confidence,-30.1750,-32.7921,-27.7579
+Claude Haiku 5.5,22,confidence,-28.6667,-30.9583,-26.4583
