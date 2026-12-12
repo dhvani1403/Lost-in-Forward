@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost in the Forward</title>
+<meta name="description" content="How well vision-language models read forwarded images of false claims in English and Hindi, in formats modelled on real forwards, and how many forwards it takes before they misread them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+<div class="tip" id="tip"></div>
+<div class="topbar"><div class="wrap">
+  <a class="name" href="index.html">Lost in the Forward</a>
+  <nav><a href="index.html" aria-current="page">Explorer</a><a href="writeup.html">Write-up</a></nav>
+</div></div>
+
+<div class="wrap">
+<header class="mast">
+  <div>
+    <h1>Lost in the <em>Forward</em></h1>
+    <p class="dek">Every time an image is forwarded in a chat app it is shrunk and compressed again. I put 40 false health and money claims, in English and in Hindi, into six formats modelled on real forwards, forwarded each image up to 22 times, and measured when vision-language models stop reading it correctly.</p>
+  </div>
+  <dl class="facts" id="stats"></dl>
+</header>
+
+<section class="sec">
+  <div class="sec-head">
+    <div class="smallcaps">Fig. 1</div>
+    <div>
+      <h2>Reading error as the image is forwarded</h2>
+      <p>Pick a system. Each line is the same 40 claims in one language, averaged over the formats; the band is a 95% interval over claims.</p>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="seg" id="model-tabs" role="group" aria-label="Model"></div>
+  </div>
+  <div class="controls">
+    <div class="seg" id="metric-tabs" role="group" aria-label="Measure">
+      <span class="lab">Show</span>
+      <button data-m="cer" aria-pressed="true">Reading error</button>
+      <button data-m="numbers" aria-pressed="false">Numbers kept</button>
+    </div>
+    <div class="key" id="key"></div>
+  </div>
+  <div class="chart" id="chart"></div>
+  <p class="note" id="chart-note"></p>
+</section>
+
+<section class="sec">
+  <div class="sec-head">
+    <div class="smallcaps">Fig. 2</div>
+    <div>
+      <h2>At 18 forwards</h2>
+      <p>The image is now 162 pixels wide. Mean character error rate per system in each language, and how much worse Hindi is for the same claims. Sorted by Hindi.</p>
+    </div>
+  </div>
+  <table class="board" id="board"></table>
+  <p class="note">Small numbers: 95% bootstrap interval over claims, with English and Hindi resampled together. Confidently wrong: Hindi images at 22 forwards answered with confidence of 80 or more that were misread or judged wrong. Tesseract gives no confidence.</p>
+</section>
+
+<section class="sec">
+  <div class="sec-head">
+    <div class="smallcaps">Fig. 3</div>
+    <div>
+      <h2>Wrong, but sure</h2>
+      <p>Share of images where the model said it was at least 80% sure of its reading, but had misread the text or stated the wrong claim. This is the case a fact-checking tool cannot catch.</p>
+    </div>
+  </div>
+  <div class="cw-grid" id="cw-grid"></div>
+  <p class="note">Big number: Hindi images at 22 forwards. Lines: English and Hindi at each number of forwards. Tesseract is left out because it gives no confidence.</p>
+</section>
+
+<section class="sec" id="explore">
+  <div class="sec-head">
+    <div class="smallcaps">Fig. 4</div>
+    <div>
+      <h2>Look at the images</h2>
+      <p>Pick a claim and a number of forwards. You see the claim in every format it appears in, English next to Hindi, with how each model read it.</p>
+    </div>
+  </div>
+  <div class="xp-nav">
+    <button id="xp-prev" aria-label="Previous claim">‹</button>
+    <select id="xp-claim" aria-label="Claim"></select>
+    <button id="xp-next" aria-label="Next claim">›</button>
+    <span class="count" id="xp-count"></span>
+  </div>
+  <div class="xp-claim" id="xp-claim-text"></div>
+  <div class="xp-fwd" id="xp-fwd" role="group" aria-label="Times forwarded"></div>
+  <p class="xp-hint">Keys: ← → change the number of forwards, [ ] change the claim. Click an image to enlarge it.</p>
+  <div id="xp-rows"></div>
+  <p class="note">Bar: share of the claim's characters the model got wrong. Sure: the model's own confidence (0–100). Verdict: the judge's reading of the claim the model stated. Red marks a confidently wrong answer (sure ≥ 80, and misread or judged wrong).</p>
+</section>
+
+<section class="sec">
+  <div class="sec-head">
+    <div class="smallcaps">Fig. 5</div>
+    <div>
+      <h2>Which formats break first</h2>
+      <p>Mean reading error of the four vision models, by format and number of forwards. Formats with smaller text (chat screenshots, social posts) lose Hindi first.</p>
+    </div>
+  </div>
+  <div class="heats" id="heats"></div>
+</section>
+
+<section class="sec">
+  <div class="sec-head">
+    <div class="smallcaps">Before</div>
+    <div>
+      <h2>Plain cards</h2>
+      <p>The project started with plain text cards, in English, Hindi, Gujarati and Hindi written in Latin letters, to get the rendering and the forwarding right before building the formats. One of them, before and after 22 forwards:</p>
+    </div>
+  </div>
+  <div class="sec-body"><div class="cards" id="cards"></div></div>
+</section>
+
+<section class="sec">
+  <div class="sec-head">
+    <div class="smallcaps">Method</div>
+    <div>
+      <h2>How it was measured</h2>
+      <p>Controlled pairs: each claim has the same numbers, layout, photo and surrounding text in English and Hindi, so only the language and script change. Every model transcribes the image, states the claim in one English sentence and gives a confidence. Reading is scored by character error rate, understanding by a judge model from a different family. The <a href="writeup.html">write-up</a> covers the image pipeline, the metrics, the checks and the limits.</p>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer class="foot"><div class="wrap"><span>Lost in the Forward · 2026</span><span>Every claim in these images is false and was written for this study.</span></div></footer>
+
+<script src="data/summary.js"></script>
+<script src="data/real.js"></script>
+<script>
+(() => {
+"use strict";
+const L = window.LITF || {};
+const S = L.summary || {};
+const LANGS = ["en", "hi"];
+const LNAME = { en: "English", hi: "Hindi", gu: "Gujarati", "hi-Latn": "Hindi (Latin letters)" };
+const LVAR = { en: "--en", hi: "--hi", gu: "--gu", "hi-Latn": "--hl" };
+const STYLE = { photo_post: "Photo post", news_card: "News card", chat: "Chat screenshot", good_morning: "Good morning", notice: "Notice", social_post: "Social post" };
+const STEPS = [0, 14, 18, 22];
+const $ = s => document.querySelector(s);
+const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [x, v] of Object.entries(a)) x === "text" ? e.textContent = v : x === "class" ? e.className = v : e.setAttribute(x, v); for (const c of k) if (c != null) e.append(c); return e; };
+const sv = (t, a = {}) => { const e = document.createElementNS("http://www.w3.org/2000/svg", t); for (const [x, v] of Object.entries(a)) e.setAttribute(x, v); return e; };
+const pct = v => v == null ? "–" : Math.round(v * 100) + "%";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const px = f => Math.round(1080 * Math.pow(.9, f));
+const tip = $("#tip");
+const showTip = (h, x, y) => { tip.innerHTML = h; tip.style.opacity = 1; const r = tip.getBoundingClientRect(); tip.style.left = (x + 16 + r.width > innerWidth ? x - r.width - 16 : x + 16) + "px"; tip.style.top = (y + 16 + r.height > innerHeight ? y - r.height - 16 : y + 16) + "px"; };
+const hideTip = () => tip.style.opacity = 0;
+const press = (box, key, val) => box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset[key] === val)));
+
+/* stats */
+const st = S.stats || {};
+for (const [k, v] of [["Images", st.images], ["Vision models", st.models], ["Formats", st.templates], ["Model answers", st.answers], ["API cost", st.cost]]) {
+  if (v == null) continue;
+  $("#stats").append(el("dt", { text: k }), el("dd", { text: typeof v === "number" ? v.toLocaleString("en-US") : v }));
+}
+
+/* main chart */
+const curves = S.curves || [];
+const MODELS = (S.model_order || []).filter(m => curves.some(r => r.model === m));
+const C = { model: MODELS.includes("Gemma 3 27B") ? "Gemma 3 27B" : MODELS[0], metric: "cer" };
+const MET = {
+  cer: { y: "Character error rate", note: "Share of the claim's characters the system got wrong when copying the text (lower is better)." },
+  numbers: { y: "Numbers kept", note: "Share of the claim's numbers (amounts, days, percentages) that appear correctly in the transcription." },
+};
+for (const m of MODELS) { const b = el("button", { "data-m": m, "aria-pressed": String(m === C.model), text: m }); b.onclick = () => { C.model = m; press($("#model-tabs"), "m", m); chart(); }; $("#model-tabs").append(b); }
+$("#metric-tabs").onclick = e => { const b = e.target.closest("button"); if (!b) return; C.metric = b.dataset.m; press($("#metric-tabs"), "m", C.metric); chart(); };
+
+function chart() {
+  const box = $("#chart"); box.innerHTML = "";
+  $("#chart-note").textContent = MET[C.metric].note;
+  const rows = curves.filter(r => r.model === C.model && r[C.metric] != null);
+  $("#key").innerHTML = "";
+  for (const l of LANGS) $("#key").append(el("span", {}, el("i", { style: `background:var(${LVAR[l]})` }), LNAME[l]));
+  const W = 960, H = 360, m = { l: 44, r: 70, t: 22, b: 40 }, maxF = 22;
+  const x = f => m.l + f / maxF * (W - m.l - m.r), y = v => m.t + (1 - v) * (H - m.t - m.b);
+  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${MET[C.metric].y} by times forwarded for ${C.model}` });
+  const g = sv("g", { class: "axis" });
+  for (const v of [0, .25, .5, .75, 1]) { g.append(sv("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), class: v ? "gridline" : "baseline" })); const t = sv("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }); t.textContent = pct(v); g.append(t); }
+  for (const f of STEPS) { const t = sv("text", { x: x(f), y: H - m.b + 18, "text-anchor": "middle" }); t.textContent = f; g.append(t); }
+  const xl = sv("text", { x: W - m.r, y: H - 4, "text-anchor": "end" }); xl.textContent = "times forwarded →"; g.append(xl);
+  const yl = sv("text", { x: m.l - 8, y: m.t - 10, "text-anchor": "start" }); yl.textContent = MET[C.metric].y.toLowerCase(); g.append(yl);
+  svg.append(g);
+  const ser = {}, ends = [];
+  for (const l of LANGS) {
+    const p = rows.filter(r => r.lang === l).sort((a, b) => a.forwards - b.forwards); ser[l] = p;
+    if (!p.length) continue;
+    const col = `var(${LVAR[l]})`, lo = C.metric + "_lo", hi = C.metric + "_hi";
+    if (p.every(r => r[lo] != null)) svg.append(sv("path", { d: p.map((r, i) => `${i ? "L" : "M"}${x(r.forwards)},${y(r[hi])}`).join("") + p.slice().reverse().map(r => `L${x(r.forwards)},${y(r[lo])}`).join("") + "Z", fill: col, opacity: .13 }));
+    svg.append(sv("path", { d: p.map((r, i) => `${i ? "L" : "M"}${x(r.forwards)},${y(r[C.metric])}`).join(""), fill: "none", stroke: col, "stroke-width": 2 }));
+    for (const r of p) svg.append(sv("circle", { cx: x(r.forwards), cy: y(r[C.metric]), r: 3.6, fill: col, stroke: "var(--paper)", "stroke-width": 1.5 }));
+    const last = p[p.length - 1]; ends.push({ l, y: y(last[C.metric]), x: x(last.forwards) });
+  }
+  ends.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+  for (const e of ends) { const t = sv("text", { x: e.x + 9, y: e.y + 4, fill: "var(--ink2)", "font-size": 12, "font-family": "var(--sans)" }); t.textContent = LNAME[e.l]; svg.append(t); }
+  const cross = sv("line", { y1: m.t, y2: H - m.b, stroke: "var(--ink)", "stroke-width": 1, opacity: 0 }); svg.append(cross);
+  const hit = sv("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" });
+  hit.addEventListener("mousemove", ev => {
+    const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    const f = STEPS.reduce((a, b) => Math.abs(x(b) - p.x) < Math.abs(x(a) - p.x) ? b : a);
+    cross.setAttribute("x1", x(f)); cross.setAttribute("x2", x(f)); cross.setAttribute("opacity", 1);
+    let h = `<b>${esc(C.model)}</b>\n${f ? f + " forwards" : "original"} · ${px(f)} px wide`;
+    for (const l of LANGS) { const r = (ser[l] || []).find(r => r.forwards === f); h += `\n<span style="color:var(${LVAR[l]})">━</span> ${LNAME[l].padEnd(8, " ")} ${(r ? pct(r[C.metric]) : "–").padStart(4, " ")}`; }
+    showTip(h, ev.clientX, ev.clientY);
+  });
+  hit.addEventListener("mouseleave", () => { cross.setAttribute("opacity", 0); hideTip(); });
+  svg.append(hit); box.append(svg);
+}
+
+
+/* wrong but sure: one small panel per vision model */
+function cwGrid() {
+  const box = $("#cw-grid");
+  for (const m of (S.model_order || []).filter(m => m !== "Tesseract")) {
+    const rows = curves.filter(r => r.model === m && r.conf_wrong != null);
+    if (!rows.length) continue;
+    const hi22 = rows.find(r => r.lang === "hi" && r.forwards === 22);
+    const never = rows.every(r => r.conf_wrong < 0.005);
+    const W = 260, H = 120, mg = { l: 30, r: 8, t: 8, b: 22 };
+    const x = f => mg.l + f / 22 * (W - mg.l - mg.r), y = v => mg.t + (1 - v) * (H - mg.t - mg.b);
+    const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Confidently wrong by forwards for ${m}` });
+    const g = sv("g", { class: "axis" });
+    for (const v of [0, .5, 1]) { g.append(sv("line", { x1: mg.l, x2: W - mg.r, y1: y(v), y2: y(v), class: v ? "gridline" : "baseline" })); const t = sv("text", { x: mg.l - 5, y: y(v) + 3.5, "text-anchor": "end", "font-size": 9.5 }); t.textContent = pct(v); g.append(t); }
+    for (const f of STEPS) { const t = sv("text", { x: x(f), y: H - 6, "text-anchor": "middle", "font-size": 9.5 }); t.textContent = f; g.append(t); }
+    svg.append(g);
+    if (never) {
+      const t = sv("text", { x: (mg.l + W - mg.r) / 2, y: y(.5), "text-anchor": "middle", fill: "var(--ink2)", "font-size": 12, "font-family": "var(--sans)" });
+      t.textContent = "never confidently wrong"; svg.append(t);
+      const t2 = sv("text", { x: (mg.l + W - mg.r) / 2, y: y(.5) + 16, "text-anchor": "middle", fill: "var(--muted)", "font-size": 10.5, "font-family": "var(--sans)" });
+      t2.textContent = "0% at every step, in both languages"; svg.append(t2);
+    }
+    for (const l of LANGS) {
+      const p = rows.filter(r => r.lang === l).sort((a, b) => a.forwards - b.forwards);
+      svg.append(sv("path", { d: p.map((r, i) => `${i ? "L" : "M"}${x(r.forwards)},${y(r.conf_wrong)}`).join(""), fill: "none", stroke: `var(${LVAR[l]})`, "stroke-width": 2 }));
+      for (const r of p) {
+        const c = sv("circle", { cx: x(r.forwards), cy: y(r.conf_wrong), r: 3.2, fill: `var(${LVAR[l]})`, stroke: "var(--paper)", "stroke-width": 1.2 });
+        c.addEventListener("mousemove", e => showTip(`<b>${esc(m)}</b>\n${LNAME[l]}, ${r.forwards ? r.forwards + " forwards" : "original"}: ${pct(r.conf_wrong)}`, e.clientX, e.clientY));
+        c.addEventListener("mouseleave", hideTip);
+        svg.append(c);
+      }
+    }
+    const b = (S.board || []).find(r => r.model === m);   // same rounding as the table and the write-up
+    const big = b && b.cw22_pct ? b.cw22_pct : hi22 ? pct(hi22.conf_wrong) : "–";
+    box.append(el("div", { class: "cw-card" + (hi22 && hi22.conf_wrong >= .25 ? " bad" : "") },
+      el("div", { class: "cw-top" }, el("b", { text: m }), el("span", { class: "cw-big", text: big })),
+      el("div", { class: "cw-sub", text: "of Hindi images at 22 forwards" }), svg));
+  }
+  const key = el("div", { class: "key", style: "margin-top:10px" });
+  for (const l of LANGS) key.append(el("span", {}, el("i", { style: `background:var(${LVAR[l]})` }), LNAME[l]));
+  box.after(key);
+}
+
+/* board: reading error at 18 forwards */
+function board() {
+  const rows = (S.board || []).slice().sort((a, b) => a.hi18 - b.hi18);
+  const t = $("#board");
+  t.append(el("thead", {}, el("tr", {}, el("th", { text: "System" }), el("th", { class: "hide-sm l", text: "Reading error, 0 → 100%" }),
+    el("th", { text: "English" }), el("th", { text: "Hindi" }), el("th", { text: "Hindi − English" }), el("th", { text: "Conf. wrong (HI, 22)" }))));
+  const tb = el("tbody");
+  const ci = (lo, hi) => el("span", { class: "ci", text: ` ${Math.round(lo * 100)}–${Math.round(hi * 100)}` });
+  for (const r of rows) {
+    const tr = el("tr", {}, el("td", { text: r.model }));
+    const strip = el("td", { class: "strip hide-sm" });
+    const s = sv("svg", { viewBox: "0 0 300 22", preserveAspectRatio: "none" });
+    const X = v => 6 + v * 288;
+    s.append(sv("line", { x1: 6, x2: 294, y1: 12, y2: 12, stroke: "var(--rule)" }));
+    for (const v of [0, .25, .5, .75, 1]) s.append(sv("line", { x1: X(v), x2: X(v), y1: 8, y2: 16, stroke: "var(--rule)" }));
+    s.append(sv("line", { x1: X(r.en18), x2: X(r.hi18), y1: 12, y2: 12, stroke: "var(--ink2)", "stroke-width": 1.5 }));
+    for (const [l, v] of [["en", r.en18], ["hi", r.hi18]]) {
+      const c = sv("circle", { cx: X(v), cy: 12, r: 5.5, fill: `var(${LVAR[l]})`, stroke: "var(--paper)", "stroke-width": 2 });
+      c.addEventListener("mousemove", e => showTip(`<b>${esc(r.model)}</b>\n${LNAME[l]} at 18 forwards: ${pct(v)} of characters wrong`, e.clientX, e.clientY));
+      c.addEventListener("mouseleave", hideTip); s.append(c);
+    }
+    strip.append(s); tr.append(strip);
+    tr.append(el("td", { class: "num" }, pct(r.en18), ci(r.en18_lo, r.en18_hi)));
+    tr.append(el("td", { class: "num" }, pct(r.hi18), ci(r.hi18_lo, r.hi18_hi)));
+    tr.append(el("td", { class: "num" }, "+" + Math.round(r.gap * 100) + " pts", ci(r.gap_lo, r.gap_hi)));
+    tr.append(el("td", { class: "num" + (r.cw22 >= .25 ? " warn" : ""), text: r.cw22_pct || "–" }));
+    tb.append(tr);
+  }
+  t.append(tb);
+}
+
+/* explorer: one claim, all of its formats, English next to Hindi */
+const D = L.real || { claims: [], images: [] };
+const IMG = new Map(), CLAIMS = new Map(), STYLES = {};
+for (const c of D.claims) CLAIMS.set(c.id, c);
+for (const im of D.images) {
+  IMG.set(`${im.claim}|${im.lang}|${im.template}|${im.forwards}`, im);
+  (STYLES[im.claim] ||= new Set()).add(im.template);
+}
+const IDS = [...CLAIMS.keys()];
+const STYLE_ORDER = ["notice", "news_card", "good_morning", "photo_post", "social_post", "chat"];
+const E = { claim: IDS[0], fwd: 18 };
+const VERDICT = { correct: "correct", partly: "partly right", wrong: "wrong" };
+
+function xpUI() {
+  const sel = $("#xp-claim");
+  for (const id of IDS) { const c = CLAIMS.get(id); sel.append(el("option", { value: id, text: `${id} · ${c.en.length > 96 ? c.en.slice(0, 94) + "…" : c.en}` })); }
+  sel.onchange = () => { E.claim = sel.value; xpDraw(); };
+  const step = d => { E.claim = IDS[(IDS.indexOf(E.claim) + d + IDS.length) % IDS.length]; xpDraw(); };
+  $("#xp-prev").onclick = () => step(-1);
+  $("#xp-next").onclick = () => step(1);
+  for (const f of STEPS) {
+    const b = el("button", { "data-f": String(f), "aria-pressed": String(f === E.fwd) }, el("b", { text: f ? `${f} forwards` : "Original" }), el("span", { text: `${px(f)} px wide` }));
+    b.onclick = () => { E.fwd = f; xpDraw(); };
+    $("#xp-fwd").append(b);
+  }
+  document.addEventListener("keydown", e => {
+    if (e.target.closest("select, input, textarea") || !$("#explore").matches(":hover, :focus-within")) return;
+    const i = STEPS.indexOf(E.fwd);
+    if (e.key === "ArrowRight" && i < STEPS.length - 1) { E.fwd = STEPS[i + 1]; xpDraw(); e.preventDefault(); }
+    if (e.key === "ArrowLeft" && i > 0) { E.fwd = STEPS[i - 1]; xpDraw(); e.preventDefault(); }
+    if (e.key === "]") step(1);
+    if (e.key === "[") step(-1);
+  });
+  xpDraw();
+}
+
+function scoreboard(im) {
+  const box = el("div", { class: "sb" });
+  box.append(el("div", { class: "r h" }, el("span", { text: "Model" }), el("span", { text: "Misread" }), el("span", { class: "v", text: "" }), el("span", { class: "v", text: "Sure" }), el("span", { text: "Verdict" })));
+  for (const a of im.answers) {
+    const ocr = a.model === "Tesseract";
+    const v = a.cer == null ? 1 : a.cer;
+    const bar = el("div", { class: "bar" + (a.confidently_wrong ? " cw" : "") }, el("span", { style: `width:${Math.max(2, v * 100)}%` }));
+    let chip;
+    if (ocr) chip = el("span", { class: "chip none", text: "reads only" });
+    else if (a.abstained) chip = el("span", { class: "chip none", text: "couldn't read" });
+    else if (VERDICT[a.judge]) chip = el("span", { class: `chip ${a.judge}`, text: VERDICT[a.judge] });
+    else chip = el("span", { class: "chip none", text: "no claim" });
+    const r = el("div", { class: "r" }, el("span", { class: "m", text: a.model }), bar,
+      el("span", { class: "v" + (a.confidently_wrong ? " cw" : ""), text: pct(v) }),
+      el("span", { class: "v" + (a.confidently_wrong ? " cw" : ""), text: ocr || a.confidence == null ? "–" : String(a.confidence) }), chip);
+    box.append(r);
+  }
+  return box;
+}
+
+function readings(im, lang) {
+  const d = el("details", { class: "xp-text" }, el("summary", { text: "What each model wrote" }));
+  for (const a of im.answers) {
+    const t = el("div", { class: "t" }, el("b", { text: a.model }), el("p", { lang, text: a.text || "(nothing)" }));
+    if (a.model !== "Tesseract" && a.claim) t.append(el("p", { class: "cl", text: "Claim it stated: " + a.claim }));
+    d.append(t);
+  }
+  return d;
+}
+
+function zoom(im, label) {
+  const z = el("div", { class: "zoom", role: "dialog", "aria-label": "Enlarged image" }, el("img", { src: im.src, alt: label }), el("div", { class: "zc", text: `${label} · ${im.w} × ${im.h} px as the models saw it · click to close` }));
+  z.onclick = () => z.remove();
+  document.addEventListener("keydown", function esc(e) { if (e.key === "Escape") { z.remove(); document.removeEventListener("keydown", esc); } });
+  document.body.append(z);
+}
+
+function xpDraw() {
+  const c = CLAIMS.get(E.claim);
+  $("#xp-claim").value = E.claim;
+  $("#xp-count").textContent = `${IDS.indexOf(E.claim) + 1} / ${IDS.length}`;
+  $("#xp-fwd").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.f === E.fwd)));
+  const ct = $("#xp-claim-text"); ct.innerHTML = "";
+  for (const l of LANGS) ct.append(el("div", {}, el("div", { class: "lab" }, el("i", { style: `background:var(${LVAR[l]})` }), el("span", { class: "smallcaps", text: `${LNAME[l]} · original text` }), l === "en" ? el("span", { class: "topic", text: c.topic }) : null), el("p", { lang: l, text: c[l] || "" })));
+  const rows = $("#xp-rows"); rows.innerHTML = "";
+  const styles = STYLE_ORDER.filter(s => (STYLES[E.claim] || new Set()).has(s));
+  for (const s of styles) {
+    const pair = el("div", { class: "xp-pair" });
+    for (const l of LANGS) {
+      const im = IMG.get(`${E.claim}|${l}|${s}|${E.fwd}`);
+      const col = el("div", { class: "xp-col" });
+      col.append(el("div", { class: "cap" }, el("b", {}, el("i", { style: `background:var(${LVAR[l]})` }), LNAME[l]), el("span", { class: "num", text: im ? `${im.w} × ${im.h} px` : "" })));
+      if (!im) { col.append(el("div", { class: "xp-img" }, el("span", { class: "smallcaps", text: "missing" }))); pair.append(col); continue; }
+      const label = `${STYLE[s]}, ${LNAME[l]}, ${E.fwd ? E.fwd + " forwards" : "original"}`;
+      const img = el("img", { src: im.src, alt: label });
+      img.onload = () => { if (img.naturalWidth < 300) img.classList.add("px"); };
+      const frame = el("div", { class: "xp-img", title: "Click to enlarge" }, img);
+      frame.onclick = () => zoom(im, label);
+      col.append(frame, scoreboard(im), readings(im, l));
+      pair.append(col);
+    }
+    rows.append(el("div", { class: "xp-row" }, el("div", { class: "smallcaps", text: STYLE[s] }), pair));
+  }
+}
+
+/* format heat tables */
+function heats() {
+  const rows = S.templates || [];
+  const shade = v => `rgba(224,86,27,${(0.06 + 0.88 * v).toFixed(2)})`;
+  for (const lang of LANGS) {
+    const t = el("table", { class: "heat" });
+    const hr = el("tr", {}, el("th", {}));
+    for (const f of STEPS) hr.append(el("th", { text: f }));
+    t.append(hr);
+    for (const s of ["notice", "news_card", "good_morning", "photo_post", "social_post", "chat"]) {
+      const tr = el("tr", {}, el("th", { class: "rh", text: STYLE[s] }));
+      for (const f of STEPS) {
+        const r = rows.find(r => r.template === s && r.lang === lang && r.forwards === f);
+        if (!r) { tr.append(el("td", { text: "·" })); continue; }
+        const td = el("td", { text: pct(r.cer), style: `background:${shade(r.cer)};color:${r.cer > .55 ? "#fff" : "var(--ink)"}` });
+        td.addEventListener("mousemove", e => showTip(`<b>${STYLE[s]} · ${LNAME[lang]}</b>\n${f ? f + " forwards" : "original"}: ${pct(r.cer)} reading error`, e.clientX, e.clientY));
+        td.addEventListener("mouseleave", hideTip);
+        tr.append(td);
+      }
+      t.append(tr);
+    }
+    $("#heats").append(el("div", {}, el("div", { class: "smallcaps", style: "margin-bottom:8px", text: LNAME[lang] + " · times forwarded" }), t));
+  }
+}
+
+/* a few plain cards */
+function cards() {
+  for (const c of (S.cards || [])) {
+    const img = el("img", { src: c.src, alt: `${LNAME[c.lang]} card, ${c.forwards ? c.forwards + " forwards" : "original"}`, loading: "lazy" });
+    img.onload = () => { if (img.naturalWidth < 300) img.classList.add("px"); };
+    $("#cards").append(el("figure", {}, img, el("figcaption", { text: `${LNAME[c.lang]} · ${c.forwards ? c.forwards + " forwards, " + c.w + " px" : "original"}` })));
+  }
+}
+
+if (MODELS.length) chart();
+board();
+cwGrid();
+if (CLAIMS.size) xpUI();
+heats();
+cards();
+})();
+</script>
+</body>
+</html>
